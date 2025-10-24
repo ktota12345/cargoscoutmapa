@@ -1,0 +1,9054 @@
+{
+  "AL50": {
+    "region_id": 76,
+    "distance_km": 112.67
+  },
+  "AL83": {
+    "region_id": 76,
+    "distance_km": 74.18
+  },
+  "AL80": {
+    "region_id": 76,
+    "distance_km": 50.85
+  },
+  "AL20": {
+    "region_id": 76,
+    "distance_km": 27.25
+  },
+  "AL30": {
+    "region_id": 76,
+    "distance_km": 79.44
+  },
+  "AL34": {
+    "region_id": 76,
+    "distance_km": 95.4
+  },
+  "AL93": {
+    "region_id": 76,
+    "distance_km": 109.65
+  },
+  "AL90": {
+    "region_id": 76,
+    "distance_km": 83.52
+  },
+  "AL60": {
+    "region_id": 76,
+    "distance_km": 199.26
+  },
+  "AL70": {
+    "region_id": 76,
+    "distance_km": 165.94
+  },
+  "AL87": {
+    "region_id": 76,
+    "distance_km": 91.26
+  },
+  "AL47": {
+    "region_id": 76,
+    "distance_km": 14.98
+  },
+  "AL40": {
+    "region_id": 76,
+    "distance_km": 51.7
+  },
+  "AL10": {
+    "region_id": 76,
+    "distance_km": 40.07
+  },
+  "AL25": {
+    "region_id": 76,
+    "distance_km": 65.03
+  },
+  "AL17": {
+    "region_id": 76,
+    "distance_km": 41.99
+  },
+  "AL97": {
+    "region_id": 76,
+    "distance_km": 194.43
+  },
+  "PL07": {
+    "region_id": 82,
+    "distance_km": 109.13
+  },
+  "PL05": {
+    "region_id": 79,
+    "distance_km": 103.5
+  },
+  "PL09": {
+    "region_id": 82,
+    "distance_km": 123.27
+  },
+  "PL06": {
+    "region_id": 82,
+    "distance_km": 64.92
+  },
+  "PL26": {
+    "region_id": 79,
+    "distance_km": 93.88
+  },
+  "PL27": {
+    "region_id": 79,
+    "distance_km": 55.02
+  },
+  "PL08": {
+    "region_id": 79,
+    "distance_km": 100.4
+  },
+  "PL96": {
+    "region_id": 79,
+    "distance_km": 154.32
+  },
+  "PL00": {
+    "region_id": 79,
+    "distance_km": 123.73
+  },
+  "PL01": {
+    "region_id": 79,
+    "distance_km": 125.39
+  },
+  "PL02": {
+    "region_id": 79,
+    "distance_km": 122.31
+  },
+  "PL22": {
+    "region_id": 79,
+    "distance_km": 109.21
+  },
+  "PL20": {
+    "region_id": 79,
+    "distance_km": 40.15
+  },
+  "PL66": {
+    "region_id": 87,
+    "distance_km": 96.66
+  },
+  "PL67": {
+    "region_id": 83,
+    "distance_km": 184.63
+  },
+  "PL69": {
+    "region_id": 87,
+    "distance_km": 95.63
+  },
+  "PL68": {
+    "region_id": 83,
+    "distance_km": 162.32
+  },
+  "PL65": {
+    "region_id": 87,
+    "distance_km": 174.54
+  },
+  "PL32": {
+    "region_id": 78,
+    "distance_km": 111.53
+  },
+  "PL33": {
+    "region_id": 78,
+    "distance_km": 141.13
+  },
+  "PL38": {
+    "region_id": 85,
+    "distance_km": 124.44
+  },
+  "PL34": {
+    "region_id": 78,
+    "distance_km": 134.25
+  },
+  "PL30": {
+    "region_id": 78,
+    "distance_km": 73.65
+  },
+  "PL31": {
+    "region_id": 78,
+    "distance_km": 76.5
+  },
+  "PL37": {
+    "region_id": 91,
+    "distance_km": 135.22
+  },
+  "PL39": {
+    "region_id": 79,
+    "distance_km": 122.65
+  },
+  "PL36": {
+    "region_id": 79,
+    "distance_km": 148.27
+  },
+  "PL35": {
+    "region_id": 79,
+    "distance_km": 140.92
+  },
+  "PL16": {
+    "region_id": 33,
+    "distance_km": 109.8
+  },
+  "PL18": {
+    "region_id": 82,
+    "distance_km": 164.07
+  },
+  "PL17": {
+    "region_id": 81,
+    "distance_km": 154.25
+  },
+  "PL19": {
+    "region_id": 82,
+    "distance_km": 113.46
+  },
+  "PL15": {
+    "region_id": 81,
+    "distance_km": 155.35
+  },
+  "PL81": {
+    "region_id": 86,
+    "distance_km": 129.92
+  },
+  "PL76": {
+    "region_id": 86,
+    "distance_km": 105.85
+  },
+  "PL42": {
+    "region_id": 78,
+    "distance_km": 16.65
+  },
+  "PL43": {
+    "region_id": 78,
+    "distance_km": 51.55
+  },
+  "PL44": {
+    "region_id": 78,
+    "distance_km": 40.97
+  },
+  "PL47": {
+    "region_id": 78,
+    "distance_km": 54.36
+  },
+  "PL40": {
+    "region_id": 78,
+    "distance_km": 12.07
+  },
+  "PL41": {
+    "region_id": 78,
+    "distance_km": 15.68
+  },
+  "PL28": {
+    "region_id": 79,
+    "distance_km": 122.42
+  },
+  "PL25": {
+    "region_id": 78,
+    "distance_km": 100.11
+  },
+  "PL29": {
+    "region_id": 78,
+    "distance_km": 104.39
+  },
+  "PL77": {
+    "region_id": 86,
+    "distance_km": 95.2
+  },
+  "PL89": {
+    "region_id": 86,
+    "distance_km": 41.2
+  },
+  "PL83": {
+    "region_id": 86,
+    "distance_km": 126.32
+  },
+  "PL82": {
+    "region_id": 86,
+    "distance_km": 104.15
+  },
+  "PL84": {
+    "region_id": 86,
+    "distance_km": 123.96
+  },
+  "PL80": {
+    "region_id": 86,
+    "distance_km": 120.57
+  },
+  "PL03": {
+    "region_id": 79,
+    "distance_km": 133.85
+  },
+  "PL04": {
+    "region_id": 79,
+    "distance_km": 122.01
+  },
+  "PL49": {
+    "region_id": 78,
+    "distance_km": 126.91
+  },
+  "PL48": {
+    "region_id": 78,
+    "distance_km": 80.46
+  },
+  "PL46": {
+    "region_id": 78,
+    "distance_km": 101.67
+  },
+  "PL45": {
+    "region_id": 78,
+    "distance_km": 82.65
+  },
+  "PL23": {
+    "region_id": 79,
+    "distance_km": 58.16
+  },
+  "PL21": {
+    "region_id": 79,
+    "distance_km": 67.74
+  },
+  "PL24": {
+    "region_id": 79,
+    "distance_km": 25.5
+  },
+  "CH32": {
+    "region_id": 14,
+    "distance_km": 119.27
+  },
+  "CH41": {
+    "region_id": 14,
+    "distance_km": 129.8
+  },
+  "CH46": {
+    "region_id": 14,
+    "distance_km": 154.79
+  },
+  "CH45": {
+    "region_id": 14,
+    "distance_km": 126.04
+  },
+  "CH88": {
+    "region_id": 35,
+    "distance_km": 169.82
+  },
+  "CH85": {
+    "region_id": 35,
+    "distance_km": 131.69
+  },
+  "CH82": {
+    "region_id": 35,
+    "distance_km": 113.52
+  },
+  "CH83": {
+    "region_id": 35,
+    "distance_km": 135.29
+  },
+  "CH95": {
+    "region_id": 35,
+    "distance_km": 132.56
+  },
+  "CH92": {
+    "region_id": 35,
+    "distance_km": 132.22
+  },
+  "CH65": {
+    "region_id": 11,
+    "distance_km": 179.12
+  },
+  "CH67": {
+    "region_id": 11,
+    "distance_km": 207.42
+  },
+  "CH68": {
+    "region_id": 11,
+    "distance_km": 165.51
+  },
+  "CH69": {
+    "region_id": 11,
+    "distance_km": 154.84
+  },
+  "CH64": {
+    "region_id": 35,
+    "distance_km": 196.45
+  },
+  "CH18": {
+    "region_id": 14,
+    "distance_km": 132.63
+  },
+  "CH15": {
+    "region_id": 14,
+    "distance_km": 92.4
+  },
+  "CH13": {
+    "region_id": 14,
+    "distance_km": 69.7
+  },
+  "CH14": {
+    "region_id": 14,
+    "distance_km": 75.77
+  },
+  "CH10": {
+    "region_id": 14,
+    "distance_km": 92.96
+  },
+  "CH11": {
+    "region_id": 14,
+    "distance_km": 88.32
+  },
+  "CH12": {
+    "region_id": 14,
+    "distance_km": 84.39
+  },
+  "CH39": {
+    "region_id": 11,
+    "distance_km": 174.7
+  },
+  "CH19": {
+    "region_id": 14,
+    "distance_km": 158.08
+  },
+  "CH63": {
+    "region_id": 35,
+    "distance_km": 170.85
+  },
+  "CH81": {
+    "region_id": 35,
+    "distance_km": 154.58
+  },
+  "CH89": {
+    "region_id": 35,
+    "distance_km": 165.2
+  },
+  "CH84": {
+    "region_id": 35,
+    "distance_km": 126.34
+  },
+  "CH80": {
+    "region_id": 35,
+    "distance_km": 148.54
+  },
+  "ES04": {
+    "region_id": 3,
+    "distance_km": 158.11
+  },
+  "ES11": {
+    "region_id": 69,
+    "distance_km": 94.11
+  },
+  "ES14": {
+    "region_id": 69,
+    "distance_km": 47.78
+  },
+  "ES18": {
+    "region_id": 69,
+    "distance_km": 127.98
+  },
+  "ES21": {
+    "region_id": 1,
+    "distance_km": 114.84
+  },
+  "ES23": {
+    "region_id": 3,
+    "distance_km": 160.85
+  },
+  "ES29": {
+    "region_id": 69,
+    "distance_km": 87.9
+  },
+  "ES41": {
+    "region_id": 69,
+    "distance_km": 113.5
+  },
+  "ES22": {
+    "region_id": 6,
+    "distance_km": 113.19
+  },
+  "ES44": {
+    "region_id": 43,
+    "distance_km": 73.7
+  },
+  "ES50": {
+    "region_id": 6,
+    "distance_km": 151.95
+  },
+  "ES33": {
+    "region_id": 71,
+    "distance_km": 152.02
+  },
+  "ES42": {
+    "region_id": 7,
+    "distance_km": 136.14
+  },
+  "ES47": {
+    "region_id": 59,
+    "distance_km": 19.49
+  },
+  "ES49": {
+    "region_id": 59,
+    "distance_km": 49.45
+  },
+  "ES02": {
+    "region_id": 3,
+    "distance_km": 94.71
+  },
+  "ES13": {
+    "region_id": 43,
+    "distance_km": 213.27
+  },
+  "ES16": {
+    "region_id": 43,
+    "distance_km": 37.01
+  },
+  "ES19": {
+    "region_id": 43,
+    "distance_km": 58.95
+  },
+  "ES28": {
+    "region_id": 43,
+    "distance_km": 88.32
+  },
+  "ES45": {
+    "region_id": 43,
+    "distance_km": 138.86
+  },
+  "ES35": {
+    "region_id": 1,
+    "distance_km": 1273.1
+  },
+  "ES37": {
+    "region_id": 59,
+    "distance_km": 152.48
+  },
+  "ES40": {
+    "region_id": 59,
+    "distance_km": 115.96
+  },
+  "LT86": {
+    "region_id": 33,
+    "distance_km": 82.01
+  },
+  "LT83": {
+    "region_id": 33,
+    "distance_km": 132.03
+  },
+  "LT82": {
+    "region_id": 33,
+    "distance_km": 110.83
+  },
+  "LT76": {
+    "region_id": 33,
+    "distance_km": 117.46
+  },
+  "LT80": {
+    "region_id": 33,
+    "distance_km": 117.31
+  },
+  "LT81": {
+    "region_id": 53,
+    "distance_km": 108.99
+  },
+  "LT99": {
+    "region_id": 33,
+    "distance_km": 84.1
+  },
+  "LT72": {
+    "region_id": 33,
+    "distance_km": 57.89
+  },
+  "LT73": {
+    "region_id": 33,
+    "distance_km": 49.8
+  },
+  "LT75": {
+    "region_id": 33,
+    "distance_km": 82.5
+  },
+  "LT74": {
+    "region_id": 33,
+    "distance_km": 31.39
+  },
+  "LT89": {
+    "region_id": 53,
+    "distance_km": 68.13
+  },
+  "LT90": {
+    "region_id": 53,
+    "distance_km": 117.47
+  },
+  "LT88": {
+    "region_id": 33,
+    "distance_km": 114.43
+  },
+  "LT29": {
+    "region_id": 33,
+    "distance_km": 152.86
+  },
+  "LT32": {
+    "region_id": 88,
+    "distance_km": 205.79
+  },
+  "MK14": {
+    "region_id": 74,
+    "distance_km": 138.27
+  },
+  "MK24": {
+    "region_id": 74,
+    "distance_km": 103.18
+  },
+  "MK72": {
+    "region_id": 76,
+    "distance_km": 141.92
+  },
+  "MTBR": {
+    "region_id": 61,
+    "distance_km": 493.04
+  },
+  "MTHM": {
+    "region_id": 61,
+    "distance_km": 493.92
+  },
+  "MTND": {
+    "region_id": 61,
+    "distance_km": 482.45
+  },
+  "MDMD": {
+    "region_id": 92,
+    "distance_km": 149.35
+  },
+  "MK12": {
+    "region_id": 76,
+    "distance_km": 118.37
+  },
+  "MK13": {
+    "region_id": 36,
+    "distance_km": 199.01
+  },
+  "LT17": {
+    "region_id": 81,
+    "distance_km": 151.77
+  },
+  "LT18": {
+    "region_id": 88,
+    "distance_km": 199.56
+  },
+  "LT19": {
+    "region_id": 33,
+    "distance_km": 129.55
+  },
+  "LUL-": {
+    "region_id": 73,
+    "distance_km": 40.11
+  },
+  "PL87": {
+    "region_id": 86,
+    "distance_km": 162.25
+  },
+  "PL88": {
+    "region_id": 86,
+    "distance_km": 74.88
+  },
+  "PL85": {
+    "region_id": 86,
+    "distance_km": 59.94
+  },
+  "PL97": {
+    "region_id": 78,
+    "distance_km": 120.03
+  },
+  "PL99": {
+    "region_id": 82,
+    "distance_km": 178.88
+  },
+  "PL98": {
+    "region_id": 78,
+    "distance_km": 139.87
+  },
+  "PL92": {
+    "region_id": 78,
+    "distance_km": 170.05
+  },
+  "PL95": {
+    "region_id": 78,
+    "distance_km": 148.73
+  },
+  "PL93": {
+    "region_id": 78,
+    "distance_km": 83.85
+  },
+  "PL90": {
+    "region_id": 78,
+    "distance_km": 160.13
+  },
+  "PL91": {
+    "region_id": 78,
+    "distance_km": 161.44
+  },
+  "PL94": {
+    "region_id": 78,
+    "distance_km": 159.43
+  },
+  "PL59": {
+    "region_id": 83,
+    "distance_km": 137.72
+  },
+  "PL56": {
+    "region_id": 83,
+    "distance_km": 197.86
+  },
+  "PL58": {
+    "region_id": 83,
+    "distance_km": 95.62
+  },
+  "PL57": {
+    "region_id": 83,
+    "distance_km": 107.77
+  },
+  "PL53": {
+    "region_id": 83,
+    "distance_km": 180.59
+  },
+  "PL55": {
+    "region_id": 78,
+    "distance_km": 142.76
+  },
+  "PL50": {
+    "region_id": 78,
+    "distance_km": 172.05
+  },
+  "PL52": {
+    "region_id": 78,
+    "distance_km": 152.8
+  },
+  "PL51": {
+    "region_id": 78,
+    "distance_km": 162.35
+  },
+  "PL54": {
+    "region_id": 83,
+    "distance_km": 159.47
+  },
+  "PL86": {
+    "region_id": 86,
+    "distance_km": 34.55
+  },
+  "LVLV": {
+    "region_id": 80,
+    "distance_km": 121.45
+  },
+  "MC98": {
+    "region_id": 11,
+    "distance_km": 119.02
+  },
+  "NL78": {
+    "region_id": 34,
+    "distance_km": 62.73
+  },
+  "NL77": {
+    "region_id": 34,
+    "distance_km": 53.66
+  },
+  "NL96": {
+    "region_id": 34,
+    "distance_km": 67.19
+  },
+  "NL94": {
+    "region_id": 34,
+    "distance_km": 79.83
+  },
+  "NL44": {
+    "region_id": 16,
+    "distance_km": 85.78
+  },
+  "NL43": {
+    "region_id": 16,
+    "distance_km": 96.4
+  },
+  "NL29": {
+    "region_id": 16,
+    "distance_km": 9.71
+  },
+  "NL26": {
+    "region_id": 16,
+    "distance_km": 31.88
+  },
+  "NL28": {
+    "region_id": 16,
+    "distance_km": 14.88
+  },
+  "NL25": {
+    "region_id": 16,
+    "distance_km": 38.35
+  },
+  "NL33": {
+    "region_id": 16,
+    "distance_km": 6.62
+  },
+  "NL30": {
+    "region_id": 16,
+    "distance_km": 27.56
+  },
+  "NL31": {
+    "region_id": 16,
+    "distance_km": 31.75
+  },
+  "NL27": {
+    "region_id": 16,
+    "distance_km": 20.0
+  },
+  "NL22": {
+    "region_id": 16,
+    "distance_km": 39.8
+  },
+  "NL21": {
+    "region_id": 16,
+    "distance_km": 42.07
+  },
+  "NL24": {
+    "region_id": 16,
+    "distance_km": 38.24
+  },
+  "NL32": {
+    "region_id": 16,
+    "distance_km": 23.35
+  },
+  "NL76": {
+    "region_id": 34,
+    "distance_km": 93.4
+  },
+  "NL74": {
+    "region_id": 16,
+    "distance_km": 101.64
+  },
+  "NL75": {
+    "region_id": 34,
+    "distance_km": 96.03
+  },
+  "NL82": {
+    "region_id": 16,
+    "distance_km": 105.47
+  },
+  "NL81": {
+    "region_id": 16,
+    "distance_km": 112.95
+  },
+  "NL83": {
+    "region_id": 34,
+    "distance_km": 118.01
+  },
+  "NL13": {
+    "region_id": 16,
+    "distance_km": 61.58
+  },
+  "NL38": {
+    "region_id": 16,
+    "distance_km": 70.66
+  },
+  "NO13": {
+    "region_id": 44,
+    "distance_km": 80.71
+  },
+  "NO20": {
+    "region_id": 44,
+    "distance_km": 108.33
+  },
+  "NO14": {
+    "region_id": 44,
+    "distance_km": 71.76
+  },
+  "NO15": {
+    "region_id": 44,
+    "distance_km": 74.88
+  },
+  "NO19": {
+    "region_id": 44,
+    "distance_km": 129.28
+  },
+  "NO21": {
+    "region_id": 45,
+    "distance_km": 116.32
+  },
+  "NO30": {
+    "region_id": 44,
+    "distance_km": 55.78
+  },
+  "NO35": {
+    "region_id": 44,
+    "distance_km": 134.1
+  },
+  "NO95": {
+    "region_id": 21,
+    "distance_km": 19.98
+  },
+  "NO96": {
+    "region_id": 21,
+    "distance_km": 99.32
+  },
+  "NO97": {
+    "region_id": 47,
+    "distance_km": 67.44
+  },
+  "NO99": {
+    "region_id": 20,
+    "distance_km": 149.07
+  },
+  "NO60": {
+    "region_id": 66,
+    "distance_km": 51.44
+  },
+  "NO61": {
+    "region_id": 66,
+    "distance_km": 61.11
+  },
+  "NO63": {
+    "region_id": 66,
+    "distance_km": 27.56
+  },
+  "NO66": {
+    "region_id": 66,
+    "distance_km": 70.73
+  },
+  "NO80": {
+    "region_id": 18,
+    "distance_km": 47.22
+  },
+  "NO85": {
+    "region_id": 19,
+    "distance_km": 78.88
+  },
+  "NO86": {
+    "region_id": 65,
+    "distance_km": 178.59
+  },
+  "NO88": {
+    "region_id": 65,
+    "distance_km": 181.77
+  },
+  "NO87": {
+    "region_id": 18,
+    "distance_km": 142.47
+  },
+  "NO81": {
+    "region_id": 18,
+    "distance_km": 144.97
+  },
+  "NO82": {
+    "region_id": 18,
+    "distance_km": 18.43
+  },
+  "NO83": {
+    "region_id": 18,
+    "distance_km": 115.24
+  },
+  "NO84": {
+    "region_id": 18,
+    "distance_km": 147.15
+  },
+  "NO01": {
+    "region_id": 44,
+    "distance_km": 91.95
+  },
+  "NO02": {
+    "region_id": 44,
+    "distance_km": 91.95
+  },
+  "NO03": {
+    "region_id": 44,
+    "distance_km": 91.95
+  },
+  "NO04": {
+    "region_id": 44,
+    "distance_km": 91.95
+  },
+  "NO05": {
+    "region_id": 44,
+    "distance_km": 91.95
+  },
+  "NO06": {
+    "region_id": 44,
+    "distance_km": 91.95
+  },
+  "NO07": {
+    "region_id": 44,
+    "distance_km": 91.95
+  },
+  "NO08": {
+    "region_id": 44,
+    "distance_km": 91.95
+  },
+  "NO09": {
+    "region_id": 44,
+    "distance_km": 91.95
+  },
+  "NO10": {
+    "region_id": 44,
+    "distance_km": 91.95
+  },
+  "NO11": {
+    "region_id": 44,
+    "distance_km": 91.95
+  },
+  "NO12": {
+    "region_id": 44,
+    "distance_km": 91.95
+  },
+  "NO17": {
+    "region_id": 44,
+    "distance_km": 112.71
+  },
+  "NO16": {
+    "region_id": 44,
+    "distance_km": 92.69
+  },
+  "NO18": {
+    "region_id": 44,
+    "distance_km": 91.27
+  },
+  "NO43": {
+    "region_id": 42,
+    "distance_km": 103.74
+  },
+  "NO55": {
+    "region_id": 42,
+    "distance_km": 51.7
+  },
+  "NO42": {
+    "region_id": 42,
+    "distance_km": 70.05
+  },
+  "NO39": {
+    "region_id": 44,
+    "distance_km": 33.2
+  },
+  "NO37": {
+    "region_id": 44,
+    "distance_km": 22.83
+  },
+  "NO38": {
+    "region_id": 44,
+    "distance_km": 17.11
+  },
+  "NO36": {
+    "region_id": 44,
+    "distance_km": 59.43
+  },
+  "NO92": {
+    "region_id": 19,
+    "distance_km": 74.72
+  },
+  "NO93": {
+    "region_id": 19,
+    "distance_km": 27.12
+  },
+  "NO91": {
+    "region_id": 21,
+    "distance_km": 99.97
+  },
+  "NO31": {
+    "region_id": 44,
+    "distance_km": 55.2
+  },
+  "NO32": {
+    "region_id": 44,
+    "distance_km": 51.01
+  },
+  "NO70": {
+    "region_id": 65,
+    "distance_km": 120.86
+  },
+  "NO74": {
+    "region_id": 65,
+    "distance_km": 120.86
+  },
+  "NO72": {
+    "region_id": 65,
+    "distance_km": 146.09
+  },
+  "NO77": {
+    "region_id": 65,
+    "distance_km": 45.47
+  },
+  "NO73": {
+    "region_id": 66,
+    "distance_km": 144.15
+  },
+  "NO75": {
+    "region_id": 65,
+    "distance_km": 117.54
+  },
+  "NO78": {
+    "region_id": 65,
+    "distance_km": 111.23
+  },
+  "NO79": {
+    "region_id": 65,
+    "distance_km": 54.65
+  },
+  "NO23": {
+    "region_id": 45,
+    "distance_km": 101.01
+  },
+  "NO26": {
+    "region_id": 67,
+    "distance_km": 111.46
+  },
+  "NO28": {
+    "region_id": 45,
+    "distance_km": 118.8
+  },
+  "NO22": {
+    "region_id": 45,
+    "distance_km": 148.04
+  },
+  "NO24": {
+    "region_id": 45,
+    "distance_km": 73.31
+  },
+  "NO48": {
+    "region_id": 44,
+    "distance_km": 114.61
+  },
+  "NO46": {
+    "region_id": 44,
+    "distance_km": 162.51
+  },
+  "NO45": {
+    "region_id": 42,
+    "distance_km": 155.06
+  },
+  "NO44": {
+    "region_id": 42,
+    "distance_km": 150.37
+  },
+  "NO49": {
+    "region_id": 44,
+    "distance_km": 91.86
+  },
+  "NO50": {
+    "region_id": 42,
+    "distance_km": 99.27
+  },
+  "NO51": {
+    "region_id": 42,
+    "distance_km": 109.54
+  },
+  "NO52": {
+    "region_id": 42,
+    "distance_km": 91.43
+  },
+  "NO58": {
+    "region_id": 42,
+    "distance_km": 99.27
+  },
+  "NO54": {
+    "region_id": 42,
+    "distance_km": 56.77
+  },
+  "NO56": {
+    "region_id": 42,
+    "distance_km": 58.75
+  },
+  "NO57": {
+    "region_id": 42,
+    "distance_km": 38.26
+  },
+  "NO53": {
+    "region_id": 42,
+    "distance_km": 110.0
+  },
+  "NO59": {
+    "region_id": 42,
+    "distance_km": 116.35
+  },
+  "NO69": {
+    "region_id": 42,
+    "distance_km": 182.54
+  },
+  "NO68": {
+    "region_id": 67,
+    "distance_km": 116.74
+  },
+  "NO67": {
+    "region_id": 66,
+    "distance_km": 105.04
+  },
+  "NL93": {
+    "region_id": 34,
+    "distance_km": 93.42
+  },
+  "NL89": {
+    "region_id": 34,
+    "distance_km": 133.17
+  },
+  "NL84": {
+    "region_id": 34,
+    "distance_km": 99.72
+  },
+  "NL92": {
+    "region_id": 34,
+    "distance_km": 114.96
+  },
+  "NL88": {
+    "region_id": 16,
+    "distance_km": 157.91
+  },
+  "NL91": {
+    "region_id": 34,
+    "distance_km": 129.44
+  },
+  "NL86": {
+    "region_id": 34,
+    "distance_km": 136.57
+  },
+  "NL87": {
+    "region_id": 16,
+    "distance_km": 135.29
+  },
+  "NL85": {
+    "region_id": 34,
+    "distance_km": 132.4
+  },
+  "NL90": {
+    "region_id": 34,
+    "distance_km": 143.43
+  },
+  "NL73": {
+    "region_id": 16,
+    "distance_km": 88.48
+  },
+  "NL66": {
+    "region_id": 16,
+    "distance_km": 55.81
+  },
+  "NL67": {
+    "region_id": 16,
+    "distance_km": 56.13
+  },
+  "NL80": {
+    "region_id": 16,
+    "distance_km": 95.81
+  },
+  "NL72": {
+    "region_id": 16,
+    "distance_km": 102.1
+  },
+  "NL40": {
+    "region_id": 16,
+    "distance_km": 42.71
+  },
+  "NL71": {
+    "region_id": 34,
+    "distance_km": 122.32
+  },
+  "NL69": {
+    "region_id": 16,
+    "distance_km": 89.86
+  },
+  "NL65": {
+    "region_id": 16,
+    "distance_km": 78.1
+  },
+  "NL41": {
+    "region_id": 16,
+    "distance_km": 33.97
+  },
+  "NL97": {
+    "region_id": 34,
+    "distance_km": 91.42
+  },
+  "NL99": {
+    "region_id": 34,
+    "distance_km": 103.37
+  },
+  "NL98": {
+    "region_id": 34,
+    "distance_km": 106.44
+  },
+  "NL59": {
+    "region_id": 16,
+    "distance_km": 110.15
+  },
+  "NL58": {
+    "region_id": 16,
+    "distance_km": 88.32
+  },
+  "NL64": {
+    "region_id": 16,
+    "distance_km": 140.96
+  },
+  "NL60": {
+    "region_id": 16,
+    "distance_km": 103.5
+  },
+  "NL62": {
+    "region_id": 16,
+    "distance_km": 143.14
+  },
+  "NL61": {
+    "region_id": 16,
+    "distance_km": 124.14
+  },
+  "NL46": {
+    "region_id": 16,
+    "distance_km": 55.53
+  },
+  "NL56": {
+    "region_id": 16,
+    "distance_km": 58.54
+  },
+  "NL54": {
+    "region_id": 16,
+    "distance_km": 71.53
+  },
+  "NL48": {
+    "region_id": 16,
+    "distance_km": 35.0
+  },
+  "NL52": {
+    "region_id": 16,
+    "distance_km": 41.59
+  },
+  "NL51": {
+    "region_id": 16,
+    "distance_km": 30.18
+  },
+  "NL50": {
+    "region_id": 16,
+    "distance_km": 43.26
+  },
+  "NL49": {
+    "region_id": 16,
+    "distance_km": 27.9
+  },
+  "NL53": {
+    "region_id": 16,
+    "distance_km": 54.81
+  },
+  "NL55": {
+    "region_id": 16,
+    "distance_km": 67.42
+  },
+  "NL57": {
+    "region_id": 16,
+    "distance_km": 71.54
+  },
+  "NL47": {
+    "region_id": 16,
+    "distance_km": 25.34
+  },
+  "NL14": {
+    "region_id": 16,
+    "distance_km": 73.48
+  },
+  "NL11": {
+    "region_id": 16,
+    "distance_km": 47.15
+  },
+  "NL10": {
+    "region_id": 16,
+    "distance_km": 54.02
+  },
+  "NL17": {
+    "region_id": 16,
+    "distance_km": 118.94
+  },
+  "NL16": {
+    "region_id": 16,
+    "distance_km": 97.08
+  },
+  "NL19": {
+    "region_id": 16,
+    "distance_km": 63.08
+  },
+  "NL15": {
+    "region_id": 16,
+    "distance_km": 67.11
+  },
+  "NL12": {
+    "region_id": 16,
+    "distance_km": 41.04
+  },
+  "NL35": {
+    "region_id": 16,
+    "distance_km": 33.38
+  },
+  "NL39": {
+    "region_id": 16,
+    "distance_km": 47.76
+  },
+  "NL34": {
+    "region_id": 16,
+    "distance_km": 21.36
+  },
+  "NL36": {
+    "region_id": 16,
+    "distance_km": 33.1
+  },
+  "LI94": {
+    "region_id": 35,
+    "distance_km": 175.51
+  },
+  "LT67": {
+    "region_id": 33,
+    "distance_km": 109.21
+  },
+  "LT62": {
+    "region_id": 33,
+    "distance_km": 89.25
+  },
+  "LT64": {
+    "region_id": 33,
+    "distance_km": 106.22
+  },
+  "LT65": {
+    "region_id": 33,
+    "distance_km": 125.18
+  },
+  "LT59": {
+    "region_id": 33,
+    "distance_km": 75.57
+  },
+  "LT48": {
+    "region_id": 33,
+    "distance_km": 60.1
+  },
+  "LT55": {
+    "region_id": 33,
+    "distance_km": 86.84
+  },
+  "LT56": {
+    "region_id": 33,
+    "distance_km": 77.71
+  },
+  "LT53": {
+    "region_id": 33,
+    "distance_km": 51.75
+  },
+  "LT54": {
+    "region_id": 33,
+    "distance_km": 57.08
+  },
+  "LT57": {
+    "region_id": 33,
+    "distance_km": 77.88
+  },
+  "LT58": {
+    "region_id": 33,
+    "distance_km": 68.08
+  },
+  "LT21": {
+    "region_id": 33,
+    "distance_km": 127.54
+  },
+  "LT25": {
+    "region_id": 33,
+    "distance_km": 143.61
+  },
+  "LT20": {
+    "region_id": 33,
+    "distance_km": 120.54
+  },
+  "LT97": {
+    "region_id": 53,
+    "distance_km": 122.16
+  },
+  "LT98": {
+    "region_id": 53,
+    "distance_km": 89.93
+  },
+  "LT68": {
+    "region_id": 33,
+    "distance_km": 44.41
+  },
+  "LT69": {
+    "region_id": 33,
+    "distance_km": 44.01
+  },
+  "LT70": {
+    "region_id": 33,
+    "distance_km": 27.61
+  },
+  "LT71": {
+    "region_id": 33,
+    "distance_km": 35.37
+  },
+  "LT41": {
+    "region_id": 53,
+    "distance_km": 167.62
+  },
+  "LT40": {
+    "region_id": 33,
+    "distance_km": 164.1
+  },
+  "LT35": {
+    "region_id": 33,
+    "distance_km": 130.16
+  },
+  "LT38": {
+    "region_id": 33,
+    "distance_km": 128.03
+  },
+  "LT39": {
+    "region_id": 33,
+    "distance_km": 158.09
+  },
+  "LT42": {
+    "region_id": 80,
+    "distance_km": 188.89
+  },
+  "LT79": {
+    "region_id": 33,
+    "distance_km": 117.46
+  },
+  "LT85": {
+    "region_id": 53,
+    "distance_km": 75.83
+  },
+  "LT84": {
+    "region_id": 53,
+    "distance_km": 108.73
+  },
+  "LT60": {
+    "region_id": 33,
+    "distance_km": 58.76
+  },
+  "LT91": {
+    "region_id": 33,
+    "distance_km": 148.07
+  },
+  "LT96": {
+    "region_id": 33,
+    "distance_km": 133.96
+  },
+  "LT30": {
+    "region_id": 88,
+    "distance_km": 201.12
+  },
+  "LT33": {
+    "region_id": 33,
+    "distance_km": 160.84
+  },
+  "LT28": {
+    "region_id": 33,
+    "distance_km": 180.46
+  },
+  "LT01": {
+    "region_id": 33,
+    "distance_km": 150.81
+  },
+  "LT02": {
+    "region_id": 33,
+    "distance_km": 150.48
+  },
+  "LT03": {
+    "region_id": 33,
+    "distance_km": 148.4
+  },
+  "LT04": {
+    "region_id": 33,
+    "distance_km": 146.19
+  },
+  "LT05": {
+    "region_id": 33,
+    "distance_km": 146.91
+  },
+  "LT06": {
+    "region_id": 33,
+    "distance_km": 146.34
+  },
+  "LT07": {
+    "region_id": 33,
+    "distance_km": 147.74
+  },
+  "LT08": {
+    "region_id": 33,
+    "distance_km": 150.48
+  },
+  "LT09": {
+    "region_id": 33,
+    "distance_km": 151.79
+  },
+  "LT10": {
+    "region_id": 33,
+    "distance_km": 152.25
+  },
+  "LT11": {
+    "region_id": 33,
+    "distance_km": 150.48
+  },
+  "LT12": {
+    "region_id": 33,
+    "distance_km": 150.48
+  },
+  "LT14": {
+    "region_id": 33,
+    "distance_km": 150.48
+  },
+  "LT13": {
+    "region_id": 33,
+    "distance_km": 159.74
+  },
+  "LT15": {
+    "region_id": 33,
+    "distance_km": 163.27
+  },
+  "PT38": {
+    "region_id": 70,
+    "distance_km": 34.85
+  },
+  "PT37": {
+    "region_id": 70,
+    "distance_km": 68.48
+  },
+  "PT76": {
+    "region_id": 1,
+    "distance_km": 16.71
+  },
+  "PT77": {
+    "region_id": 1,
+    "distance_km": 25.03
+  },
+  "PT79": {
+    "region_id": 1,
+    "distance_km": 58.76
+  },
+  "PT72": {
+    "region_id": 1,
+    "distance_km": 108.48
+  },
+  "PT78": {
+    "region_id": 1,
+    "distance_km": 37.65
+  },
+  "PT47": {
+    "region_id": 71,
+    "distance_km": 140.98
+  },
+  "PL62": {
+    "region_id": 86,
+    "distance_km": 97.78
+  },
+  "PL64": {
+    "region_id": 86,
+    "distance_km": 173.26
+  },
+  "PL60": {
+    "region_id": 86,
+    "distance_km": 132.35
+  },
+  "PL61": {
+    "region_id": 86,
+    "distance_km": 126.25
+  },
+  "PL78": {
+    "region_id": 86,
+    "distance_km": 108.03
+  },
+  "PL73": {
+    "region_id": 87,
+    "distance_km": 125.15
+  },
+  "PL72": {
+    "region_id": 87,
+    "distance_km": 104.4
+  },
+  "PL74": {
+    "region_id": 87,
+    "distance_km": 70.28
+  },
+  "PL71": {
+    "region_id": 87,
+    "distance_km": 86.49
+  },
+  "PL75": {
+    "region_id": 86,
+    "distance_km": 109.22
+  },
+  "PL70": {
+    "region_id": 87,
+    "distance_km": 83.28
+  },
+  "PL11": {
+    "region_id": 82,
+    "distance_km": 83.49
+  },
+  "PL14": {
+    "region_id": 82,
+    "distance_km": 102.24
+  },
+  "PL13": {
+    "region_id": 82,
+    "distance_km": 47.7
+  },
+  "PL10": {
+    "region_id": 82,
+    "distance_km": 26.22
+  },
+  "PL12": {
+    "region_id": 82,
+    "distance_km": 86.91
+  },
+  "PL63": {
+    "region_id": 86,
+    "distance_km": 184.59
+  },
+  "IT23": {
+    "region_id": 11,
+    "distance_km": 147.73
+  },
+  "IT26": {
+    "region_id": 11,
+    "distance_km": 127.5
+  },
+  "IT20": {
+    "region_id": 11,
+    "distance_km": 136.2
+  },
+  "IT46": {
+    "region_id": 60,
+    "distance_km": 61.33
+  },
+  "IT27": {
+    "region_id": 11,
+    "distance_km": 84.22
+  },
+  "IT21": {
+    "region_id": 11,
+    "distance_km": 131.16
+  },
+  "IT60": {
+    "region_id": 62,
+    "distance_km": 117.42
+  },
+  "IT63": {
+    "region_id": 62,
+    "distance_km": 72.19
+  },
+  "IT62": {
+    "region_id": 62,
+    "distance_km": 70.8
+  },
+  "IT61": {
+    "region_id": 62,
+    "distance_km": 133.18
+  },
+  "IT86": {
+    "region_id": 62,
+    "distance_km": 183.01
+  },
+  "IT15": {
+    "region_id": 11,
+    "distance_km": 39.21
+  },
+  "IT14": {
+    "region_id": 11,
+    "distance_km": 25.53
+  },
+  "IT13": {
+    "region_id": 11,
+    "distance_km": 101.1
+  },
+  "IT12": {
+    "region_id": 11,
+    "distance_km": 57.9
+  },
+  "IT28": {
+    "region_id": 11,
+    "distance_km": 114.67
+  },
+  "IT10": {
+    "region_id": 11,
+    "distance_km": 83.8
+  },
+  "IT70": {
+    "region_id": 61,
+    "distance_km": 117.58
+  },
+  "IT72": {
+    "region_id": 61,
+    "distance_km": 129.64
+  },
+  "IT71": {
+    "region_id": 61,
+    "distance_km": 195.25
+  },
+  "IT73": {
+    "region_id": 61,
+    "distance_km": 139.48
+  },
+  "IT09": {
+    "region_id": 62,
+    "distance_km": 502.08
+  },
+  "IT08": {
+    "region_id": 62,
+    "distance_km": 422.95
+  },
+  "IT33": {
+    "region_id": 39,
+    "distance_km": 68.27
+  },
+  "IT03": {
+    "region_id": 62,
+    "distance_km": 97.2
+  },
+  "IT04": {
+    "region_id": 62,
+    "distance_km": 121.88
+  },
+  "IT02": {
+    "region_id": 62,
+    "distance_km": 33.57
+  },
+  "IT00": {
+    "region_id": 62,
+    "distance_km": 73.86
+  },
+  "IT01": {
+    "region_id": 62,
+    "distance_km": 57.88
+  },
+  "IT16": {
+    "region_id": 11,
+    "distance_km": 75.33
+  },
+  "IT18": {
+    "region_id": 11,
+    "distance_km": 101.69
+  },
+  "IT19": {
+    "region_id": 11,
+    "distance_km": 138.16
+  },
+  "IT17": {
+    "region_id": 11,
+    "distance_km": 45.34
+  },
+  "IT24": {
+    "region_id": 60,
+    "distance_km": 137.44
+  },
+  "IT25": {
+    "region_id": 60,
+    "distance_km": 71.54
+  },
+  "IT22": {
+    "region_id": 60,
+    "distance_km": 176.31
+  },
+  "IT67": {
+    "region_id": 62,
+    "distance_km": 88.39
+  },
+  "IT66": {
+    "region_id": 62,
+    "distance_km": 114.89
+  },
+  "IT65": {
+    "region_id": 62,
+    "distance_km": 104.55
+  },
+  "IT64": {
+    "region_id": 62,
+    "distance_km": 87.85
+  },
+  "IT75": {
+    "region_id": 61,
+    "distance_km": 35.83
+  },
+  "IT85": {
+    "region_id": 61,
+    "distance_km": 54.86
+  },
+  "IT87": {
+    "region_id": 61,
+    "distance_km": 64.03
+  },
+  "IT88": {
+    "region_id": 61,
+    "distance_km": 144.24
+  },
+  "IT89": {
+    "region_id": 61,
+    "distance_km": 212.05
+  },
+  "IT83": {
+    "region_id": 61,
+    "distance_km": 152.55
+  },
+  "IT82": {
+    "region_id": 61,
+    "distance_km": 161.39
+  },
+  "IT81": {
+    "region_id": 62,
+    "distance_km": 172.38
+  },
+  "IT80": {
+    "region_id": 61,
+    "distance_km": 182.53
+  },
+  "IT84": {
+    "region_id": 61,
+    "distance_km": 149.03
+  },
+  "IT40": {
+    "region_id": 60,
+    "distance_km": 91.22
+  },
+  "IT47": {
+    "region_id": 60,
+    "distance_km": 157.79
+  },
+  "IT44": {
+    "region_id": 60,
+    "distance_km": 108.45
+  },
+  "IT41": {
+    "region_id": 60,
+    "distance_km": 71.75
+  },
+  "IT29": {
+    "region_id": 60,
+    "distance_km": 130.15
+  },
+  "IT43": {
+    "region_id": 60,
+    "distance_km": 107.9
+  },
+  "IT48": {
+    "region_id": 60,
+    "distance_km": 120.38
+  },
+  "IT42": {
+    "region_id": 60,
+    "distance_km": 100.64
+  },
+  "IT34": {
+    "region_id": 39,
+    "distance_km": 42.64
+  },
+  "IT07": {
+    "region_id": 62,
+    "distance_km": 326.42
+  },
+  "IT95": {
+    "region_id": 61,
+    "distance_km": 278.62
+  },
+  "IT94": {
+    "region_id": 61,
+    "distance_km": 306.12
+  },
+  "IT98": {
+    "region_id": 61,
+    "distance_km": 242.18
+  },
+  "IT90": {
+    "region_id": 61,
+    "distance_km": 319.39
+  },
+  "IT96": {
+    "region_id": 61,
+    "distance_km": 348.37
+  },
+  "IT91": {
+    "region_id": 61,
+    "distance_km": 413.65
+  },
+  "IT52": {
+    "region_id": 62,
+    "distance_km": 145.67
+  },
+  "IT50": {
+    "region_id": 60,
+    "distance_km": 182.2
+  },
+  "IT58": {
+    "region_id": 62,
+    "distance_km": 176.2
+  },
+  "IT57": {
+    "region_id": 62,
+    "distance_km": 217.82
+  },
+  "IT55": {
+    "region_id": 60,
+    "distance_km": 175.91
+  },
+  "IT54": {
+    "region_id": 11,
+    "distance_km": 155.71
+  },
+  "IT56": {
+    "region_id": 60,
+    "distance_km": 194.94
+  },
+  "IT59": {
+    "region_id": 60,
+    "distance_km": 165.33
+  },
+  "IT51": {
+    "region_id": 60,
+    "distance_km": 171.63
+  },
+  "IT53": {
+    "region_id": 62,
+    "distance_km": 146.42
+  },
+  "IT39": {
+    "region_id": 60,
+    "distance_km": 141.57
+  },
+  "IT38": {
+    "region_id": 60,
+    "distance_km": 100.32
+  },
+  "IT06": {
+    "region_id": 62,
+    "distance_km": 102.8
+  },
+  "IT32": {
+    "region_id": 60,
+    "distance_km": 117.3
+  },
+  "IT35": {
+    "region_id": 60,
+    "distance_km": 41.32
+  },
+  "IT45": {
+    "region_id": 60,
+    "distance_km": 80.07
+  },
+  "IT31": {
+    "region_id": 60,
+    "distance_km": 100.88
+  },
+  "IT30": {
+    "region_id": 60,
+    "distance_km": 66.23
+  },
+  "IT36": {
+    "region_id": 60,
+    "distance_km": 56.71
+  },
+  "IT37": {
+    "region_id": 60,
+    "distance_km": 55.15
+  },
+  "AT47": {
+    "region_id": 38,
+    "distance_km": 165.57
+  },
+  "AT49": {
+    "region_id": 38,
+    "distance_km": 182.77
+  },
+  "AT41": {
+    "region_id": 38,
+    "distance_km": 183.43
+  },
+  "AT40": {
+    "region_id": 38,
+    "distance_km": 166.94
+  },
+  "AT33": {
+    "region_id": 84,
+    "distance_km": 204.48
+  },
+  "AT44": {
+    "region_id": 84,
+    "distance_km": 226.44
+  },
+  "AT45": {
+    "region_id": 38,
+    "distance_km": 219.14
+  },
+  "AT42": {
+    "region_id": 38,
+    "distance_km": 193.83
+  },
+  "AT46": {
+    "region_id": 38,
+    "distance_km": 196.1
+  },
+  "AT48": {
+    "region_id": 38,
+    "distance_km": 190.43
+  },
+  "AT53": {
+    "region_id": 38,
+    "distance_km": 191.07
+  },
+  "AT54": {
+    "region_id": 38,
+    "distance_km": 196.71
+  },
+  "AT55": {
+    "region_id": 39,
+    "distance_km": 164.73
+  },
+  "AT50": {
+    "region_id": 38,
+    "distance_km": 193.9
+  },
+  "AT51": {
+    "region_id": 38,
+    "distance_km": 177.76
+  },
+  "AT52": {
+    "region_id": 38,
+    "distance_km": 180.18
+  },
+  "AT93": {
+    "region_id": 39,
+    "distance_km": 87.69
+  },
+  "AT95": {
+    "region_id": 39,
+    "distance_km": 79.01
+  },
+  "AT97": {
+    "region_id": 39,
+    "distance_km": 91.61
+  },
+  "AT98": {
+    "region_id": 39,
+    "distance_km": 104.84
+  },
+  "AT92": {
+    "region_id": 39,
+    "distance_km": 63.86
+  },
+  "AT90": {
+    "region_id": 39,
+    "distance_km": 84.24
+  },
+  "AT91": {
+    "region_id": 39,
+    "distance_km": 86.64
+  },
+  "AT94": {
+    "region_id": 39,
+    "distance_km": 110.93
+  },
+  "AT31": {
+    "region_id": 84,
+    "distance_km": 140.51
+  },
+  "AT25": {
+    "region_id": 84,
+    "distance_km": 89.25
+  },
+  "AT24": {
+    "region_id": 84,
+    "distance_km": 58.23
+  },
+  "AT22": {
+    "region_id": 84,
+    "distance_km": 107.29
+  },
+  "AT39": {
+    "region_id": 83,
+    "distance_km": 161.23
+  },
+  "AT20": {
+    "region_id": 84,
+    "distance_km": 131.44
+  },
+  "AT37": {
+    "region_id": 84,
+    "distance_km": 160.16
+  },
+  "AT35": {
+    "region_id": 83,
+    "distance_km": 165.35
+  },
+  "AT21": {
+    "region_id": 84,
+    "distance_km": 117.99
+  },
+  "AT34": {
+    "region_id": 84,
+    "distance_km": 149.92
+  },
+  "AT36": {
+    "region_id": 84,
+    "distance_km": 161.44
+  },
+  "AT32": {
+    "region_id": 84,
+    "distance_km": 153.49
+  },
+  "AT23": {
+    "region_id": 84,
+    "distance_km": 95.64
+  },
+  "AT26": {
+    "region_id": 84,
+    "distance_km": 103.14
+  },
+  "AT27": {
+    "region_id": 84,
+    "distance_km": 102.51
+  },
+  "AT28": {
+    "region_id": 84,
+    "distance_km": 87.38
+  },
+  "AT30": {
+    "region_id": 84,
+    "distance_km": 121.03
+  },
+  "AZAZ": {
+    "region_id": 97,
+    "distance_km": 1239.01
+  },
+  "CH54": {
+    "region_id": 35,
+    "distance_km": 141.67
+  },
+  "CH56": {
+    "region_id": 35,
+    "distance_km": 157.2
+  },
+  "CH51": {
+    "region_id": 35,
+    "distance_km": 149.73
+  },
+  "CH52": {
+    "region_id": 35,
+    "distance_km": 138.55
+  },
+  "CH43": {
+    "region_id": 35,
+    "distance_km": 144.77
+  },
+  "CH57": {
+    "region_id": 14,
+    "distance_km": 161.05
+  },
+  "CH53": {
+    "region_id": 35,
+    "distance_km": 135.16
+  },
+  "CH94": {
+    "region_id": 35,
+    "distance_km": 146.83
+  },
+  "CH33": {
+    "region_id": 14,
+    "distance_km": 140.44
+  },
+  "CH34": {
+    "region_id": 14,
+    "distance_km": 131.71
+  },
+  "CH30": {
+    "region_id": 14,
+    "distance_km": 123.35
+  },
+  "CH35": {
+    "region_id": 14,
+    "distance_km": 139.01
+  },
+  "CH36": {
+    "region_id": 14,
+    "distance_km": 146.63
+  },
+  "CH37": {
+    "region_id": 14,
+    "distance_km": 136.43
+  },
+  "CH38": {
+    "region_id": 14,
+    "distance_km": 178.71
+  },
+  "CH42": {
+    "region_id": 14,
+    "distance_km": 128.63
+  },
+  "AT56": {
+    "region_id": 39,
+    "distance_km": 158.76
+  },
+  "AT57": {
+    "region_id": 39,
+    "distance_km": 172.73
+  },
+  "AT80": {
+    "region_id": 84,
+    "distance_km": 152.73
+  },
+  "AT85": {
+    "region_id": 39,
+    "distance_km": 147.26
+  },
+  "AT81": {
+    "region_id": 39,
+    "distance_km": 158.38
+  },
+  "AT83": {
+    "region_id": 84,
+    "distance_km": 151.63
+  },
+  "AT84": {
+    "region_id": 39,
+    "distance_km": 153.99
+  },
+  "GBEX": {
+    "region_id": 63,
+    "distance_km": 31.37
+  },
+  "GBPL": {
+    "region_id": 63,
+    "distance_km": 109.88
+  },
+  "GBTQ": {
+    "region_id": 63,
+    "distance_km": 95.38
+  },
+  "GBNE": {
+    "region_id": 64,
+    "distance_km": 151.16
+  },
+  "GBTD": {
+    "region_id": 57,
+    "distance_km": 152.76
+  },
+  "GBTR": {
+    "region_id": 63,
+    "distance_km": 175.47
+  },
+  "GBHP": {
+    "region_id": 63,
+    "distance_km": 214.2
+  },
+  "GBMK": {
+    "region_id": 64,
+    "distance_km": 225.82
+  },
+  "GBNN": {
+    "region_id": 63,
+    "distance_km": 205.55
+  },
+  "GBRG": {
+    "region_id": 63,
+    "distance_km": 206.18
+  },
+  "GBCB": {
+    "region_id": 64,
+    "distance_km": 250.61
+  },
+  "GBPE": {
+    "region_id": 64,
+    "distance_km": 214.93
+  },
+  "GBSG": {
+    "region_id": 64,
+    "distance_km": 252.64
+  },
+  "GBCA": {
+    "region_id": 64,
+    "distance_km": 90.42
+  },
+  "GBLA": {
+    "region_id": 64,
+    "distance_km": 53.14
+  },
+  "GBDE": {
+    "region_id": 64,
+    "distance_km": 130.4
+  },
+  "GBNG": {
+    "region_id": 64,
+    "distance_km": 107.04
+  },
+  "GBS1": {
+    "region_id": 64,
+    "distance_km": 86.95
+  },
+  "GBS4": {
+    "region_id": 64,
+    "distance_km": 91.28
+  },
+  "GBSK": {
+    "region_id": 64,
+    "distance_km": 69.13
+  },
+  "GBBH": {
+    "region_id": 58,
+    "distance_km": 121.49
+  },
+  "GBDT": {
+    "region_id": 63,
+    "distance_km": 125.31
+  },
+  "GBBN": {
+    "region_id": 72,
+    "distance_km": 143.49
+  },
+  "GBTN": {
+    "region_id": 72,
+    "distance_km": 150.99
+  },
+  "GBCM": {
+    "region_id": 72,
+    "distance_km": 206.76
+  },
+  "GBCO": {
+    "region_id": 72,
+    "distance_km": 243.99
+  },
+  "GBIG": {
+    "region_id": 72,
+    "distance_km": 218.48
+  },
+  "GBRM": {
+    "region_id": 72,
+    "distance_km": 195.55
+  },
+  "GBSS": {
+    "region_id": 72,
+    "distance_km": 200.42
+  },
+  "GBBS": {
+    "region_id": 63,
+    "distance_km": 97.32
+  },
+  "GBGL": {
+    "region_id": 63,
+    "distance_km": 103.39
+  },
+  "GBGU": {
+    "region_id": 58,
+    "distance_km": 195.93
+  },
+  "GBPO": {
+    "region_id": 58,
+    "distance_km": 137.57
+  },
+  "GBSO": {
+    "region_id": 58,
+    "distance_km": 142.61
+  },
+  "GBSP": {
+    "region_id": 63,
+    "distance_km": 170.48
+  },
+  "GBWD": {
+    "region_id": 72,
+    "distance_km": 240.13
+  },
+  "GBCT": {
+    "region_id": 72,
+    "distance_km": 151.0
+  },
+  "GBME": {
+    "region_id": 72,
+    "distance_km": 162.42
+  },
+  "GBCV": {
+    "region_id": 64,
+    "distance_km": 151.06
+  },
+  "GBLE": {
+    "region_id": 64,
+    "distance_km": 149.7
+  },
+  "GBDN": {
+    "region_id": 64,
+    "distance_km": 120.87
+  },
+  "GBLN": {
+    "region_id": 64,
+    "distance_km": 133.01
+  },
+  "GBDL": {
+    "region_id": 64,
+    "distance_km": 104.36
+  },
+  "GBTS": {
+    "region_id": 64,
+    "distance_km": 109.22
+  },
+  "GBBD": {
+    "region_id": 64,
+    "distance_km": 46.29
+  },
+  "GBHD": {
+    "region_id": 64,
+    "distance_km": 44.23
+  },
+  "GBWF": {
+    "region_id": 64,
+    "distance_km": 56.71
+  },
+  "GBB9": {
+    "region_id": 64,
+    "distance_km": 153.45
+  },
+  "GBDY": {
+    "region_id": 64,
+    "distance_km": 153.61
+  },
+  "GBWV": {
+    "region_id": 64,
+    "distance_km": 137.28
+  },
+  "GBDH": {
+    "region_id": 64,
+    "distance_km": 130.69
+  },
+  "GBSR": {
+    "region_id": 64,
+    "distance_km": 139.16
+  },
+  "GBS3": {
+    "region_id": 64,
+    "distance_km": 65.49
+  },
+  "GBS6": {
+    "region_id": 64,
+    "distance_km": 81.99
+  },
+  "GBS7": {
+    "region_id": 64,
+    "distance_km": 67.04
+  },
+  "GBS9": {
+    "region_id": 64,
+    "distance_km": 77.83
+  },
+  "GBL1": {
+    "region_id": 64,
+    "distance_km": 55.36
+  },
+  "GBL2": {
+    "region_id": 64,
+    "distance_km": 54.0
+  },
+  "GBL3": {
+    "region_id": 64,
+    "distance_km": 49.07
+  },
+  "GBL5": {
+    "region_id": 64,
+    "distance_km": 57.14
+  },
+  "GBPR": {
+    "region_id": 64,
+    "distance_km": 43.02
+  },
+  "GBBL": {
+    "region_id": 64,
+    "distance_km": 20.55
+  },
+  "GBWN": {
+    "region_id": 64,
+    "distance_km": 31.58
+  },
+  "GBCH": {
+    "region_id": 64,
+    "distance_km": 76.71
+  },
+  "GBCW": {
+    "region_id": 64,
+    "distance_km": 85.19
+  },
+  "GBSY": {
+    "region_id": 64,
+    "distance_km": 90.19
+  },
+  "GBWA": {
+    "region_id": 64,
+    "distance_km": 52.94
+  },
+  "GBLU": {
+    "region_id": 63,
+    "distance_km": 236.53
+  },
+  "GBLL": {
+    "region_id": 64,
+    "distance_km": 99.87
+  },
+  "GBNP": {
+    "region_id": 63,
+    "distance_km": 75.07
+  },
+  "GBBT": {
+    "region_id": 57,
+    "distance_km": 240.91
+  },
+  "GBAB": {
+    "region_id": 57,
+    "distance_km": 97.02
+  },
+  "GBDD": {
+    "region_id": 57,
+    "distance_km": 102.96
+  },
+  "GBFK": {
+    "region_id": 57,
+    "distance_km": 27.42
+  },
+  "GBG8": {
+    "region_id": 57,
+    "distance_km": 60.85
+  },
+  "GBPA": {
+    "region_id": 57,
+    "distance_km": 94.59
+  },
+  "GBDG": {
+    "region_id": 57,
+    "distance_km": 155.03
+  },
+  "GBKA": {
+    "region_id": 57,
+    "distance_km": 102.24
+  },
+  "GBG6": {
+    "region_id": 57,
+    "distance_km": 60.82
+  },
+  "GBEH": {
+    "region_id": 57,
+    "distance_km": 96.52
+  },
+  "GBG7": {
+    "region_id": 57,
+    "distance_km": 79.2
+  },
+  "GBKY": {
+    "region_id": 57,
+    "distance_km": 54.05
+  },
+  "GBIV": {
+    "region_id": 57,
+    "distance_km": 114.2
+  },
+  "GBKW": {
+    "region_id": 57,
+    "distance_km": 226.59
+  },
+  "GBW4": {
+    "region_id": 72,
+    "distance_km": 223.04
+  },
+  "GBWC": {
+    "region_id": 72,
+    "distance_km": 218.66
+  },
+  "GBOX": {
+    "region_id": 63,
+    "distance_km": 193.75
+  },
+  "GBHG": {
+    "region_id": 64,
+    "distance_km": 59.2
+  },
+  "GBLS": {
+    "region_id": 64,
+    "distance_km": 79.26
+  },
+  "GBYO": {
+    "region_id": 64,
+    "distance_km": 138.13
+  },
+  "GBSN": {
+    "region_id": 63,
+    "distance_km": 156.0
+  },
+  "GBBA": {
+    "region_id": 63,
+    "distance_km": 105.46
+  },
+  "GBTA": {
+    "region_id": 63,
+    "distance_km": 87.85
+  },
+  "GBBB": {
+    "region_id": 64,
+    "distance_km": 10.02
+  },
+  "GBFY": {
+    "region_id": 64,
+    "distance_km": 37.69
+  },
+  "GBOL": {
+    "region_id": 64,
+    "distance_km": 21.22
+  },
+  "GBHX": {
+    "region_id": 64,
+    "distance_km": 29.64
+  },
+  "GBB2": {
+    "region_id": 64,
+    "distance_km": 157.53
+  },
+  "GBB6": {
+    "region_id": 64,
+    "distance_km": 151.16
+  },
+  "GBW1": {
+    "region_id": 72,
+    "distance_km": 222.29
+  },
+  "GBW2": {
+    "region_id": 72,
+    "distance_km": 221.62
+  },
+  "GBWR": {
+    "region_id": 63,
+    "distance_km": 132.28
+  },
+  "GBBR": {
+    "region_id": 72,
+    "distance_km": 200.62
+  },
+  "GBCR": {
+    "region_id": 72,
+    "distance_km": 209.51
+  },
+  "GBE1": {
+    "region_id": 72,
+    "distance_km": 217.33
+  },
+  "GBE7": {
+    "region_id": 72,
+    "distance_km": 216.03
+  },
+  "GBEC": {
+    "region_id": 72,
+    "distance_km": 218.15
+  },
+  "GBEN": {
+    "region_id": 72,
+    "distance_km": 233.35
+  },
+  "GBHA": {
+    "region_id": 58,
+    "distance_km": 238.05
+  },
+  "GBN1": {
+    "region_id": 72,
+    "distance_km": 230.27
+  },
+  "GBN3": {
+    "region_id": 72,
+    "distance_km": 228.96
+  },
+  "GBN5": {
+    "region_id": 72,
+    "distance_km": 220.48
+  },
+  "GBNW": {
+    "region_id": 72,
+    "distance_km": 226.49
+  },
+  "GBSE": {
+    "region_id": 72,
+    "distance_km": 217.19
+  },
+  "GBSW": {
+    "region_id": 72,
+    "distance_km": 217.82
+  },
+  "GBIP": {
+    "region_id": 64,
+    "distance_km": 261.99
+  },
+  "GBNR": {
+    "region_id": 16,
+    "distance_km": 259.0
+  },
+  "BE22": {
+    "region_id": 16,
+    "distance_km": 89.01
+  },
+  "BE23": {
+    "region_id": 16,
+    "distance_km": 52.39
+  },
+  "BE25": {
+    "region_id": 16,
+    "distance_km": 87.49
+  },
+  "BE28": {
+    "region_id": 16,
+    "distance_km": 95.95
+  },
+  "BE16": {
+    "region_id": 16,
+    "distance_km": 134.56
+  },
+  "BE17": {
+    "region_id": 16,
+    "distance_km": 122.81
+  },
+  "BE18": {
+    "region_id": 16,
+    "distance_km": 104.04
+  },
+  "BE19": {
+    "region_id": 16,
+    "distance_km": 116.04
+  },
+  "BE30": {
+    "region_id": 16,
+    "distance_km": 119.66
+  },
+  "BE32": {
+    "region_id": 16,
+    "distance_km": 112.9
+  },
+  "BE33": {
+    "region_id": 16,
+    "distance_km": 119.48
+  },
+  "BE34": {
+    "region_id": 16,
+    "distance_km": 108.47
+  },
+  "BE36": {
+    "region_id": 16,
+    "distance_km": 113.54
+  },
+  "BE37": {
+    "region_id": 16,
+    "distance_km": 129.47
+  },
+  "BE38": {
+    "region_id": 16,
+    "distance_km": 116.66
+  },
+  "BE39": {
+    "region_id": 16,
+    "distance_km": 95.22
+  },
+  "BE91": {
+    "region_id": 16,
+    "distance_km": 74.02
+  },
+  "BE92": {
+    "region_id": 16,
+    "distance_km": 115.4
+  },
+  "BE94": {
+    "region_id": 16,
+    "distance_km": 121.79
+  },
+  "BE95": {
+    "region_id": 16,
+    "distance_km": 130.35
+  },
+  "BE96": {
+    "region_id": 16,
+    "distance_km": 133.6
+  },
+  "BE98": {
+    "region_id": 16,
+    "distance_km": 125.66
+  },
+  "BE82": {
+    "region_id": 16,
+    "distance_km": 134.59
+  },
+  "BE83": {
+    "region_id": 16,
+    "distance_km": 123.45
+  },
+  "BE84": {
+    "region_id": 16,
+    "distance_km": 142.17
+  },
+  "BY22": {
+    "region_id": 81,
+    "distance_km": 73.58
+  },
+  "BY24": {
+    "region_id": 90,
+    "distance_km": 38.14
+  },
+  "BY23": {
+    "region_id": 81,
+    "distance_km": 111.33
+  },
+  "BY21": {
+    "region_id": 88,
+    "distance_km": 148.3
+  },
+  "CH44": {
+    "region_id": 14,
+    "distance_km": 141.77
+  },
+  "CH40": {
+    "region_id": 14,
+    "distance_km": 136.79
+  },
+  "CH16": {
+    "region_id": 14,
+    "distance_km": 99.55
+  },
+  "CH17": {
+    "region_id": 14,
+    "distance_km": 111.12
+  },
+  "CH74": {
+    "region_id": 60,
+    "distance_km": 188.08
+  },
+  "CH77": {
+    "region_id": 60,
+    "distance_km": 138.45
+  },
+  "CH75": {
+    "region_id": 60,
+    "distance_km": 157.63
+  },
+  "CH70": {
+    "region_id": 35,
+    "distance_km": 210.52
+  },
+  "CH76": {
+    "region_id": 60,
+    "distance_km": 175.28
+  },
+  "CH71": {
+    "region_id": 35,
+    "distance_km": 216.99
+  },
+  "CH29": {
+    "region_id": 14,
+    "distance_km": 98.63
+  },
+  "CH60": {
+    "region_id": 35,
+    "distance_km": 177.31
+  },
+  "CH61": {
+    "region_id": 14,
+    "distance_km": 154.61
+  },
+  "CH20": {
+    "region_id": 14,
+    "distance_km": 77.67
+  },
+  "CH21": {
+    "region_id": 14,
+    "distance_km": 72.28
+  },
+  "CH23": {
+    "region_id": 14,
+    "distance_km": 67.95
+  },
+  "CH90": {
+    "region_id": 35,
+    "distance_km": 144.32
+  },
+  "CH73": {
+    "region_id": 35,
+    "distance_km": 201.31
+  },
+  "CH96": {
+    "region_id": 35,
+    "distance_km": 148.6
+  },
+  "AT38": {
+    "region_id": 83,
+    "distance_km": 128.17
+  },
+  "AT43": {
+    "region_id": 83,
+    "distance_km": 210.97
+  },
+  "CZ10": {
+    "region_id": 83,
+    "distance_km": 54.51
+  },
+  "CZ11": {
+    "region_id": 83,
+    "distance_km": 65.18
+  },
+  "CZ13": {
+    "region_id": 83,
+    "distance_km": 59.81
+  },
+  "CZ14": {
+    "region_id": 83,
+    "distance_km": 58.5
+  },
+  "CZ15": {
+    "region_id": 83,
+    "distance_km": 69.33
+  },
+  "CZ16": {
+    "region_id": 83,
+    "distance_km": 65.67
+  },
+  "CZ18": {
+    "region_id": 83,
+    "distance_km": 62.2
+  },
+  "CZ19": {
+    "region_id": 83,
+    "distance_km": 57.87
+  },
+  "CZ67": {
+    "region_id": 83,
+    "distance_km": 137.55
+  },
+  "CZ68": {
+    "region_id": 83,
+    "distance_km": 120.54
+  },
+  "CZ61": {
+    "region_id": 83,
+    "distance_km": 137.24
+  },
+  "CZ62": {
+    "region_id": 83,
+    "distance_km": 130.53
+  },
+  "CZ63": {
+    "region_id": 83,
+    "distance_km": 135.31
+  },
+  "CZ66": {
+    "region_id": 83,
+    "distance_km": 144.79
+  },
+  "CZ69": {
+    "region_id": 84,
+    "distance_km": 144.83
+  },
+  "CZ37": {
+    "region_id": 83,
+    "distance_km": 137.2
+  },
+  "CZ38": {
+    "region_id": 83,
+    "distance_km": 153.46
+  },
+  "CZ39": {
+    "region_id": 83,
+    "distance_km": 127.77
+  },
+  "CZ75": {
+    "region_id": 78,
+    "distance_km": 146.09
+  },
+  "CZ78": {
+    "region_id": 83,
+    "distance_km": 123.48
+  },
+  "CZ79": {
+    "region_id": 83,
+    "distance_km": 120.68
+  },
+  "CZ73": {
+    "region_id": 78,
+    "distance_km": 92.4
+  },
+  "CZ74": {
+    "region_id": 78,
+    "distance_km": 96.26
+  },
+  "CZ72": {
+    "region_id": 78,
+    "distance_km": 80.57
+  },
+  "CZ53": {
+    "region_id": 83,
+    "distance_km": 33.2
+  },
+  "CZ56": {
+    "region_id": 83,
+    "distance_km": 101.05
+  },
+  "CZ57": {
+    "region_id": 83,
+    "distance_km": 71.41
+  },
+  "CZ34": {
+    "region_id": 38,
+    "distance_km": 67.73
+  },
+  "CZ33": {
+    "region_id": 38,
+    "distance_km": 90.4
+  },
+  "CY55": {
+    "region_id": 75,
+    "distance_km": 1023.38
+  },
+  "CY56": {
+    "region_id": 75,
+    "distance_km": 1000.34
+  },
+  "CY57": {
+    "region_id": 75,
+    "distance_km": 1009.39
+  },
+  "CY95": {
+    "region_id": 75,
+    "distance_km": 980.02
+  },
+  "CY96": {
+    "region_id": 75,
+    "distance_km": 968.66
+  },
+  "CY60": {
+    "region_id": 75,
+    "distance_km": 1026.99
+  },
+  "CY77": {
+    "region_id": 75,
+    "distance_km": 1024.24
+  },
+  "CY10": {
+    "region_id": 75,
+    "distance_km": 990.5
+  },
+  "CY20": {
+    "region_id": 75,
+    "distance_km": 991.37
+  },
+  "CY22": {
+    "region_id": 75,
+    "distance_km": 998.03
+  },
+  "CY23": {
+    "region_id": 75,
+    "distance_km": 989.44
+  },
+  "CY25": {
+    "region_id": 75,
+    "distance_km": 1007.44
+  },
+  "CY26": {
+    "region_id": 75,
+    "distance_km": 999.82
+  },
+  "CY27": {
+    "region_id": 75,
+    "distance_km": 986.53
+  },
+  "CY28": {
+    "region_id": 75,
+    "distance_km": 979.76
+  },
+  "CY29": {
+    "region_id": 75,
+    "distance_km": 961.59
+  },
+  "CY40": {
+    "region_id": 75,
+    "distance_km": 1018.72
+  },
+  "CY41": {
+    "region_id": 75,
+    "distance_km": 1016.62
+  },
+  "CY45": {
+    "region_id": 75,
+    "distance_km": 1016.5
+  },
+  "CY47": {
+    "region_id": 75,
+    "distance_km": 998.93
+  },
+  "CY85": {
+    "region_id": 75,
+    "distance_km": 983.53
+  },
+  "CY87": {
+    "region_id": 75,
+    "distance_km": 963.87
+  },
+  "CY88": {
+    "region_id": 75,
+    "distance_km": 968.31
+  },
+  "ES39": {
+    "region_id": 7,
+    "distance_km": 93.05
+  },
+  "ES51": {
+    "region_id": 69,
+    "distance_km": 185.15
+  },
+  "ES05": {
+    "region_id": 59,
+    "distance_km": 110.41
+  },
+  "ES09": {
+    "region_id": 59,
+    "distance_km": 117.18
+  },
+  "ES34": {
+    "region_id": 7,
+    "distance_km": 126.47
+  },
+  "ES24": {
+    "region_id": 59,
+    "distance_km": 113.11
+  },
+  "FR39": {
+    "region_id": 14,
+    "distance_km": 47.18
+  },
+  "FR58": {
+    "region_id": 15,
+    "distance_km": 31.5
+  },
+  "FR70": {
+    "region_id": 14,
+    "distance_km": 54.38
+  },
+  "FR71": {
+    "region_id": 14,
+    "distance_km": 124.87
+  },
+  "FR89": {
+    "region_id": 15,
+    "distance_km": 85.47
+  },
+  "FR90": {
+    "region_id": 14,
+    "distance_km": 90.26
+  },
+  "FR14": {
+    "region_id": 12,
+    "distance_km": 96.91
+  },
+  "FR27": {
+    "region_id": 72,
+    "distance_km": 122.93
+  },
+  "FR50": {
+    "region_id": 58,
+    "distance_km": 8.18
+  },
+  "FR61": {
+    "region_id": 13,
+    "distance_km": 89.37
+  },
+  "FR76": {
+    "region_id": 72,
+    "distance_km": 85.77
+  },
+  "FR41": {
+    "region_id": 15,
+    "distance_km": 86.68
+  },
+  "FR45": {
+    "region_id": 15,
+    "distance_km": 107.15
+  },
+  "FR21": {
+    "region_id": 14,
+    "distance_km": 65.46
+  },
+  "FR25": {
+    "region_id": 14,
+    "distance_km": 13.73
+  },
+  "FR62": {
+    "region_id": 72,
+    "distance_km": 80.42
+  },
+  "FR80": {
+    "region_id": 72,
+    "distance_km": 31.96
+  },
+  "FR08": {
+    "region_id": 73,
+    "distance_km": 59.73
+  },
+  "FR10": {
+    "region_id": 15,
+    "distance_km": 152.98
+  },
+  "FR51": {
+    "region_id": 73,
+    "distance_km": 106.3
+  },
+  "FR52": {
+    "region_id": 14,
+    "distance_km": 116.24
+  },
+  "FR54": {
+    "region_id": 73,
+    "distance_km": 106.0
+  },
+  "FR55": {
+    "region_id": 73,
+    "distance_km": 74.57
+  },
+  "FI99": {
+    "region_id": 20,
+    "distance_km": 19.05
+  },
+  "FR75": {
+    "region_id": 72,
+    "distance_km": 132.85
+  },
+  "FR77": {
+    "region_id": 15,
+    "distance_km": 137.21
+  },
+  "FR78": {
+    "region_id": 72,
+    "distance_km": 136.27
+  },
+  "FR91": {
+    "region_id": 72,
+    "distance_km": 159.16
+  },
+  "FR92": {
+    "region_id": 72,
+    "distance_km": 127.35
+  },
+  "FR93": {
+    "region_id": 72,
+    "distance_km": 129.74
+  },
+  "FR94": {
+    "region_id": 72,
+    "distance_km": 137.19
+  },
+  "FR95": {
+    "region_id": 72,
+    "distance_km": 109.79
+  },
+  "FR18": {
+    "region_id": 15,
+    "distance_km": 37.64
+  },
+  "FR57": {
+    "region_id": 73,
+    "distance_km": 67.89
+  },
+  "FR02": {
+    "region_id": 73,
+    "distance_km": 131.65
+  },
+  "FR59": {
+    "region_id": 72,
+    "distance_km": 107.26
+  },
+  "FR60": {
+    "region_id": 72,
+    "distance_km": 90.89
+  },
+  "FR28": {
+    "region_id": 15,
+    "distance_km": 173.36
+  },
+  "FR36": {
+    "region_id": 15,
+    "distance_km": 98.79
+  },
+  "FR37": {
+    "region_id": 13,
+    "distance_km": 151.65
+  },
+  "AT70": {
+    "region_id": 84,
+    "distance_km": 65.26
+  },
+  "AT75": {
+    "region_id": 84,
+    "distance_km": 101.15
+  },
+  "AT82": {
+    "region_id": 84,
+    "distance_km": 119.82
+  },
+  "AT72": {
+    "region_id": 84,
+    "distance_km": 72.67
+  },
+  "AT74": {
+    "region_id": 84,
+    "distance_km": 90.98
+  },
+  "AT96": {
+    "region_id": 39,
+    "distance_km": 77.05
+  },
+  "HR42": {
+    "region_id": 39,
+    "distance_km": 160.2
+  },
+  "HR33": {
+    "region_id": 17,
+    "distance_km": 168.43
+  },
+  "HR32": {
+    "region_id": 77,
+    "distance_km": 77.67
+  },
+  "HR23": {
+    "region_id": 17,
+    "distance_km": 117.21
+  },
+  "HR10": {
+    "region_id": 39,
+    "distance_km": 140.49
+  },
+  "HU71": {
+    "region_id": 84,
+    "distance_km": 163.79
+  },
+  "HU73": {
+    "region_id": 84,
+    "distance_km": 159.07
+  },
+  "HU76": {
+    "region_id": 77,
+    "distance_km": 179.6
+  },
+  "HU77": {
+    "region_id": 77,
+    "distance_km": 151.19
+  },
+  "HU78": {
+    "region_id": 77,
+    "distance_km": 179.63
+  },
+  "HU79": {
+    "region_id": 84,
+    "distance_km": 189.36
+  },
+  "HU56": {
+    "region_id": 77,
+    "distance_km": 172.56
+  },
+  "HU61": {
+    "region_id": 77,
+    "distance_km": 153.73
+  },
+  "HU63": {
+    "region_id": 77,
+    "distance_km": 160.84
+  },
+  "HU64": {
+    "region_id": 77,
+    "distance_km": 113.86
+  },
+  "HU10": {
+    "region_id": 84,
+    "distance_km": 125.54
+  },
+  "HU11": {
+    "region_id": 84,
+    "distance_km": 125.54
+  },
+  "HU12": {
+    "region_id": 84,
+    "distance_km": 125.54
+  },
+  "HU35": {
+    "region_id": 85,
+    "distance_km": 49.94
+  },
+  "HU37": {
+    "region_id": 85,
+    "distance_km": 44.13
+  },
+  "HU38": {
+    "region_id": 85,
+    "distance_km": 15.45
+  },
+  "HU39": {
+    "region_id": 85,
+    "distance_km": 34.56
+  },
+  "HU67": {
+    "region_id": 77,
+    "distance_km": 104.86
+  },
+  "HU24": {
+    "region_id": 84,
+    "distance_km": 101.15
+  },
+  "HU70": {
+    "region_id": 84,
+    "distance_km": 126.74
+  },
+  "HU81": {
+    "region_id": 84,
+    "distance_km": 114.91
+  },
+  "HU90": {
+    "region_id": 84,
+    "distance_km": 26.09
+  },
+  "HU91": {
+    "region_id": 84,
+    "distance_km": 10.67
+  },
+  "HU93": {
+    "region_id": 84,
+    "distance_km": 24.93
+  },
+  "HU94": {
+    "region_id": 84,
+    "distance_km": 38.85
+  },
+  "HU40": {
+    "region_id": 85,
+    "distance_km": 95.73
+  },
+  "HU41": {
+    "region_id": 85,
+    "distance_km": 141.23
+  },
+  "HU42": {
+    "region_id": 85,
+    "distance_km": 125.11
+  },
+  "HU32": {
+    "region_id": 85,
+    "distance_km": 86.74
+  },
+  "HU33": {
+    "region_id": 85,
+    "distance_km": 117.41
+  },
+  "HU50": {
+    "region_id": 85,
+    "distance_km": 177.12
+  },
+  "HU51": {
+    "region_id": 85,
+    "distance_km": 127.12
+  },
+  "HU53": {
+    "region_id": 85,
+    "distance_km": 130.14
+  },
+  "HU54": {
+    "region_id": 85,
+    "distance_km": 168.81
+  },
+  "HU25": {
+    "region_id": 84,
+    "distance_km": 102.66
+  },
+  "HU26": {
+    "region_id": 84,
+    "distance_km": 137.4
+  },
+  "HU30": {
+    "region_id": 85,
+    "distance_km": 119.94
+  },
+  "HU31": {
+    "region_id": 85,
+    "distance_km": 106.46
+  },
+  "HU20": {
+    "region_id": 84,
+    "distance_km": 103.97
+  },
+  "HU21": {
+    "region_id": 84,
+    "distance_km": 140.81
+  },
+  "HU23": {
+    "region_id": 84,
+    "distance_km": 127.84
+  },
+  "HU75": {
+    "region_id": 84,
+    "distance_km": 150.54
+  },
+  "HU86": {
+    "region_id": 84,
+    "distance_km": 97.14
+  },
+  "HU87": {
+    "region_id": 84,
+    "distance_km": 122.62
+  },
+  "HU88": {
+    "region_id": 84,
+    "distance_km": 160.64
+  },
+  "HU43": {
+    "region_id": 85,
+    "distance_km": 96.43
+  },
+  "HU44": {
+    "region_id": 85,
+    "distance_km": 71.83
+  },
+  "HU45": {
+    "region_id": 85,
+    "distance_km": 70.27
+  },
+  "HU46": {
+    "region_id": 85,
+    "distance_km": 80.22
+  },
+  "HU49": {
+    "region_id": 85,
+    "distance_km": 117.81
+  },
+  "HU95": {
+    "region_id": 84,
+    "distance_km": 59.76
+  },
+  "HU96": {
+    "region_id": 84,
+    "distance_km": 52.3
+  },
+  "HU97": {
+    "region_id": 84,
+    "distance_km": 74.44
+  },
+  "HU99": {
+    "region_id": 84,
+    "distance_km": 98.14
+  },
+  "HU82": {
+    "region_id": 84,
+    "distance_km": 90.71
+  },
+  "HU83": {
+    "region_id": 84,
+    "distance_km": 90.41
+  },
+  "HU84": {
+    "region_id": 84,
+    "distance_km": 57.19
+  },
+  "HU85": {
+    "region_id": 84,
+    "distance_km": 25.02
+  },
+  "HU89": {
+    "region_id": 84,
+    "distance_km": 122.36
+  },
+  "GBPH": {
+    "region_id": 57,
+    "distance_km": 30.54
+  },
+  "GBCF": {
+    "region_id": 63,
+    "distance_km": 49.56
+  },
+  "GBSA": {
+    "region_id": 63,
+    "distance_km": 82.06
+  },
+  "HR43": {
+    "region_id": 17,
+    "distance_km": 180.36
+  },
+  "HR35": {
+    "region_id": 77,
+    "distance_km": 147.71
+  },
+  "HR20": {
+    "region_id": 76,
+    "distance_km": 161.35
+  },
+  "HR52": {
+    "region_id": 39,
+    "distance_km": 86.79
+  },
+  "HR47": {
+    "region_id": 39,
+    "distance_km": 121.61
+  },
+  "HR48": {
+    "region_id": 84,
+    "distance_km": 175.67
+  },
+  "HR49": {
+    "region_id": 39,
+    "distance_km": 150.34
+  },
+  "HR53": {
+    "region_id": 17,
+    "distance_km": 99.03
+  },
+  "HR40": {
+    "region_id": 84,
+    "distance_km": 160.46
+  },
+  "HR31": {
+    "region_id": 77,
+    "distance_km": 126.56
+  },
+  "HR34": {
+    "region_id": 17,
+    "distance_km": 135.97
+  },
+  "HR51": {
+    "region_id": 39,
+    "distance_km": 71.29
+  },
+  "HR22": {
+    "region_id": 17,
+    "distance_km": 98.26
+  },
+  "HR44": {
+    "region_id": 17,
+    "distance_km": 124.41
+  },
+  "HR21": {
+    "region_id": 17,
+    "distance_km": 83.97
+  },
+  "GBLD": {
+    "region_id": 63,
+    "distance_km": 106.81
+  },
+  "GBIM": {
+    "region_id": 64,
+    "distance_km": 159.35
+  },
+  "GBML": {
+    "region_id": 57,
+    "distance_km": 87.12
+  },
+  "GBZE": {
+    "region_id": 42,
+    "distance_km": 427.14
+  },
+  "GBG1": {
+    "region_id": 57,
+    "distance_km": 67.73
+  },
+  "GBG3": {
+    "region_id": 57,
+    "distance_km": 67.92
+  },
+  "GBG4": {
+    "region_id": 57,
+    "distance_km": 69.33
+  },
+  "GBHS": {
+    "region_id": 57,
+    "distance_km": 241.33
+  },
+  "DE27": {
+    "region_id": 37,
+    "distance_km": 86.29
+  },
+  "DE28": {
+    "region_id": 34,
+    "distance_km": 84.89
+  },
+  "DE29": {
+    "region_id": 37,
+    "distance_km": 25.68
+  },
+  "DE30": {
+    "region_id": 37,
+    "distance_km": 45.8
+  },
+  "DE31": {
+    "region_id": 37,
+    "distance_km": 61.02
+  },
+  "DE37": {
+    "region_id": 37,
+    "distance_km": 104.03
+  },
+  "DE38": {
+    "region_id": 37,
+    "distance_km": 22.46
+  },
+  "DE49": {
+    "region_id": 34,
+    "distance_km": 67.89
+  },
+  "DE40": {
+    "region_id": 16,
+    "distance_km": 156.17
+  },
+  "DE41": {
+    "region_id": 16,
+    "distance_km": 152.99
+  },
+  "DE45": {
+    "region_id": 16,
+    "distance_km": 160.46
+  },
+  "DE46": {
+    "region_id": 16,
+    "distance_km": 127.66
+  },
+  "DE47": {
+    "region_id": 16,
+    "distance_km": 148.72
+  },
+  "DE42": {
+    "region_id": 16,
+    "distance_km": 186.74
+  },
+  "DE50": {
+    "region_id": 16,
+    "distance_km": 176.59
+  },
+  "DE51": {
+    "region_id": 73,
+    "distance_km": 216.72
+  },
+  "DE52": {
+    "region_id": 73,
+    "distance_km": 147.96
+  },
+  "DE53": {
+    "region_id": 73,
+    "distance_km": 178.0
+  },
+  "DE48": {
+    "region_id": 34,
+    "distance_km": 101.69
+  },
+  "DE33": {
+    "region_id": 34,
+    "distance_km": 113.84
+  },
+  "DE44": {
+    "region_id": 34,
+    "distance_km": 152.51
+  },
+  "DE57": {
+    "region_id": 34,
+    "distance_km": 202.98
+  },
+  "DE58": {
+    "region_id": 34,
+    "distance_km": 166.73
+  },
+  "DE59": {
+    "region_id": 34,
+    "distance_km": 140.15
+  },
+  "DE54": {
+    "region_id": 73,
+    "distance_km": 88.25
+  },
+  "DE55": {
+    "region_id": 35,
+    "distance_km": 122.59
+  },
+  "DE56": {
+    "region_id": 73,
+    "distance_km": 189.1
+  },
+  "DE66": {
+    "region_id": 35,
+    "distance_km": 117.13
+  },
+  "DE67": {
+    "region_id": 35,
+    "distance_km": 93.25
+  },
+  "DE76": {
+    "region_id": 35,
+    "distance_km": 79.94
+  },
+  "DE21": {
+    "region_id": 37,
+    "distance_km": 111.03
+  },
+  "DE22": {
+    "region_id": 37,
+    "distance_km": 128.82
+  },
+  "DE23": {
+    "region_id": 37,
+    "distance_km": 153.64
+  },
+  "DE24": {
+    "region_id": 29,
+    "distance_km": 149.36
+  },
+  "DE25": {
+    "region_id": 37,
+    "distance_km": 147.9
+  },
+  "DE01": {
+    "region_id": 83,
+    "distance_km": 154.55
+  },
+  "DE02": {
+    "region_id": 83,
+    "distance_km": 151.54
+  },
+  "DE04": {
+    "region_id": 37,
+    "distance_km": 184.7
+  },
+  "DE08": {
+    "region_id": 38,
+    "distance_km": 154.67
+  },
+  "DE09": {
+    "region_id": 38,
+    "distance_km": 183.31
+  },
+  "DE06": {
+    "region_id": 37,
+    "distance_km": 142.12
+  },
+  "DE39": {
+    "region_id": 37,
+    "distance_km": 89.43
+  },
+  "DE07": {
+    "region_id": 38,
+    "distance_km": 168.57
+  },
+  "DE36": {
+    "region_id": 38,
+    "distance_km": 198.78
+  },
+  "DE98": {
+    "region_id": 38,
+    "distance_km": 175.93
+  },
+  "DE99": {
+    "region_id": 38,
+    "distance_km": 182.46
+  },
+  "DK10": {
+    "region_id": 27,
+    "distance_km": 172.59
+  },
+  "DK11": {
+    "region_id": 27,
+    "distance_km": 173.02
+  },
+  "DK13": {
+    "region_id": 27,
+    "distance_km": 172.61
+  },
+  "DK16": {
+    "region_id": 27,
+    "distance_km": 174.96
+  },
+  "DK17": {
+    "region_id": 27,
+    "distance_km": 175.33
+  },
+  "DK18": {
+    "region_id": 27,
+    "distance_km": 176.08
+  },
+  "DK19": {
+    "region_id": 27,
+    "distance_km": 174.17
+  },
+  "DK36": {
+    "region_id": 28,
+    "distance_km": 152.45
+  },
+  "DK72": {
+    "region_id": 29,
+    "distance_km": 52.02
+  },
+  "DK85": {
+    "region_id": 28,
+    "distance_km": 31.8
+  },
+  "DK89": {
+    "region_id": 28,
+    "distance_km": 31.77
+  },
+  "DK84": {
+    "region_id": 28,
+    "distance_km": 71.89
+  },
+  "DK86": {
+    "region_id": 28,
+    "distance_km": 76.96
+  },
+  "DK82": {
+    "region_id": 28,
+    "distance_km": 61.21
+  },
+  "DK87": {
+    "region_id": 29,
+    "distance_km": 45.49
+  },
+  "DK97": {
+    "region_id": 68,
+    "distance_km": 36.52
+  },
+  "DK99": {
+    "region_id": 68,
+    "distance_km": 31.05
+  },
+  "DK96": {
+    "region_id": 28,
+    "distance_km": 57.56
+  },
+  "DK93": {
+    "region_id": 28,
+    "distance_km": 35.66
+  },
+  "DK43": {
+    "region_id": 28,
+    "distance_km": 146.38
+  },
+  "DK44": {
+    "region_id": 28,
+    "distance_km": 136.87
+  },
+  "DK42": {
+    "region_id": 29,
+    "distance_km": 129.87
+  },
+  "DK48": {
+    "region_id": 29,
+    "distance_km": 196.89
+  },
+  "DK54": {
+    "region_id": 29,
+    "distance_km": 58.54
+  },
+  "DK67": {
+    "region_id": 29,
+    "distance_km": 34.49
+  },
+  "DK68": {
+    "region_id": 29,
+    "distance_km": 57.43
+  },
+  "DK66": {
+    "region_id": 29,
+    "distance_km": 6.24
+  },
+  "DK60": {
+    "region_id": 29,
+    "distance_km": 25.76
+  },
+  "DK15": {
+    "region_id": 27,
+    "distance_km": 174.1
+  },
+  "BE86": {
+    "region_id": 72,
+    "distance_km": 123.12
+  },
+  "BE87": {
+    "region_id": 16,
+    "distance_km": 138.91
+  },
+  "BE88": {
+    "region_id": 72,
+    "distance_km": 144.3
+  },
+  "BE89": {
+    "region_id": 72,
+    "distance_km": 121.51
+  },
+  "BE14": {
+    "region_id": 73,
+    "distance_km": 143.64
+  },
+  "BE60": {
+    "region_id": 73,
+    "distance_km": 121.65
+  },
+  "BE64": {
+    "region_id": 73,
+    "distance_km": 107.73
+  },
+  "BE65": {
+    "region_id": 73,
+    "distance_km": 129.76
+  },
+  "BE70": {
+    "region_id": 73,
+    "distance_km": 150.29
+  },
+  "BE71": {
+    "region_id": 73,
+    "distance_km": 142.3
+  },
+  "BE73": {
+    "region_id": 72,
+    "distance_km": 145.07
+  },
+  "BE76": {
+    "region_id": 72,
+    "distance_km": 134.14
+  },
+  "BE77": {
+    "region_id": 72,
+    "distance_km": 132.37
+  },
+  "BE78": {
+    "region_id": 16,
+    "distance_km": 150.63
+  },
+  "BE79": {
+    "region_id": 72,
+    "distance_km": 141.66
+  },
+  "BE40": {
+    "region_id": 73,
+    "distance_km": 125.56
+  },
+  "BE41": {
+    "region_id": 73,
+    "distance_km": 108.01
+  },
+  "BE42": {
+    "region_id": 73,
+    "distance_km": 131.21
+  },
+  "BE43": {
+    "region_id": 16,
+    "distance_km": 134.74
+  },
+  "BE46": {
+    "region_id": 73,
+    "distance_km": 128.44
+  },
+  "BE48": {
+    "region_id": 73,
+    "distance_km": 130.89
+  },
+  "BE49": {
+    "region_id": 73,
+    "distance_km": 111.9
+  },
+  "BE66": {
+    "region_id": 73,
+    "distance_km": 52.17
+  },
+  "BE68": {
+    "region_id": 73,
+    "distance_km": 25.09
+  },
+  "BE69": {
+    "region_id": 73,
+    "distance_km": 66.12
+  },
+  "BE50": {
+    "region_id": 73,
+    "distance_km": 116.03
+  },
+  "BE51": {
+    "region_id": 73,
+    "distance_km": 116.74
+  },
+  "BE53": {
+    "region_id": 73,
+    "distance_km": 105.82
+  },
+  "BE55": {
+    "region_id": 73,
+    "distance_km": 87.34
+  },
+  "BE56": {
+    "region_id": 73,
+    "distance_km": 103.36
+  },
+  "BG81": {
+    "region_id": 75,
+    "distance_km": 62.01
+  },
+  "BG82": {
+    "region_id": 75,
+    "distance_km": 104.41
+  },
+  "BG84": {
+    "region_id": 75,
+    "distance_km": 66.25
+  },
+  "BG27": {
+    "region_id": 74,
+    "distance_km": 130.64
+  },
+  "BG28": {
+    "region_id": 74,
+    "distance_km": 97.41
+  },
+  "BG29": {
+    "region_id": 74,
+    "distance_km": 97.35
+  },
+  "BG96": {
+    "region_id": 75,
+    "distance_km": 175.94
+  },
+  "BG95": {
+    "region_id": 52,
+    "distance_km": 173.75
+  },
+  "BG93": {
+    "region_id": 75,
+    "distance_km": 177.68
+  },
+  "BG94": {
+    "region_id": 75,
+    "distance_km": 170.77
+  },
+  "BG53": {
+    "region_id": 75,
+    "distance_km": 120.67
+  },
+  "BG54": {
+    "region_id": 75,
+    "distance_km": 146.1
+  },
+  "BG69": {
+    "region_id": 75,
+    "distance_km": 110.62
+  },
+  "BG63": {
+    "region_id": 75,
+    "distance_km": 98.71
+  },
+  "BG87": {
+    "region_id": 75,
+    "distance_km": 27.08
+  },
+  "BG86": {
+    "region_id": 75,
+    "distance_km": 6.57
+  },
+  "BG25": {
+    "region_id": 36,
+    "distance_km": 179.26
+  },
+  "BG26": {
+    "region_id": 74,
+    "distance_km": 178.87
+  },
+  "BG68": {
+    "region_id": 75,
+    "distance_km": 138.57
+  },
+  "BG66": {
+    "region_id": 75,
+    "distance_km": 126.24
+  },
+  "BG67": {
+    "region_id": 75,
+    "distance_km": 124.95
+  },
+  "BG57": {
+    "region_id": 36,
+    "distance_km": 109.84
+  },
+  "BG55": {
+    "region_id": 36,
+    "distance_km": 140.0
+  },
+  "BG35": {
+    "region_id": 36,
+    "distance_km": 65.59
+  },
+  "BG34": {
+    "region_id": 36,
+    "distance_km": 50.21
+  },
+  "BG36": {
+    "region_id": 36,
+    "distance_km": 35.06
+  },
+  "BG45": {
+    "region_id": 74,
+    "distance_km": 165.69
+  },
+  "BG46": {
+    "region_id": 74,
+    "distance_km": 148.99
+  },
+  "BG44": {
+    "region_id": 75,
+    "distance_km": 182.96
+  },
+  "BG42": {
+    "region_id": 75,
+    "distance_km": 131.14
+  },
+  "BG41": {
+    "region_id": 75,
+    "distance_km": 115.76
+  },
+  "BG43": {
+    "region_id": 75,
+    "distance_km": 165.25
+  },
+  "BG48": {
+    "region_id": 75,
+    "distance_km": 151.84
+  },
+  "BG24": {
+    "region_id": 36,
+    "distance_km": 146.1
+  },
+  "BG23": {
+    "region_id": 36,
+    "distance_km": 142.69
+  },
+  "BG59": {
+    "region_id": 36,
+    "distance_km": 140.16
+  },
+  "BG58": {
+    "region_id": 36,
+    "distance_km": 135.71
+  },
+  "BG74": {
+    "region_id": 75,
+    "distance_km": 153.92
+  },
+  "BG73": {
+    "region_id": 75,
+    "distance_km": 171.24
+  },
+  "BG72": {
+    "region_id": 75,
+    "distance_km": 136.61
+  },
+  "BG70": {
+    "region_id": 75,
+    "distance_km": 161.3
+  },
+  "BG71": {
+    "region_id": 75,
+    "distance_km": 137.05
+  },
+  "BG22": {
+    "region_id": 36,
+    "distance_km": 122.46
+  },
+  "BG20": {
+    "region_id": 36,
+    "distance_km": 176.84
+  },
+  "BG76": {
+    "region_id": 75,
+    "distance_km": 172.37
+  },
+  "BG75": {
+    "region_id": 52,
+    "distance_km": 178.03
+  },
+  "BG89": {
+    "region_id": 75,
+    "distance_km": 49.87
+  },
+  "BG88": {
+    "region_id": 75,
+    "distance_km": 40.85
+  },
+  "BG49": {
+    "region_id": 75,
+    "distance_km": 141.73
+  },
+  "BG47": {
+    "region_id": 74,
+    "distance_km": 133.57
+  },
+  "BG11": {
+    "region_id": 36,
+    "distance_km": 143.14
+  },
+  "BG17": {
+    "region_id": 36,
+    "distance_km": 120.3
+  },
+  "BG60": {
+    "region_id": 75,
+    "distance_km": 70.17
+  },
+  "FR69": {
+    "region_id": 14,
+    "distance_km": 173.1
+  },
+  "FR73": {
+    "region_id": 14,
+    "distance_km": 180.1
+  },
+  "FR74": {
+    "region_id": 14,
+    "distance_km": 128.89
+  },
+  "FR04": {
+    "region_id": 11,
+    "distance_km": 159.01
+  },
+  "FR05": {
+    "region_id": 11,
+    "distance_km": 151.74
+  },
+  "FR06": {
+    "region_id": 11,
+    "distance_km": 127.94
+  },
+  "FR13": {
+    "region_id": 8,
+    "distance_km": 113.85
+  },
+  "FR83": {
+    "region_id": 8,
+    "distance_km": 158.79
+  },
+  "FR84": {
+    "region_id": 8,
+    "distance_km": 70.74
+  },
+  "FR20": {
+    "region_id": 11,
+    "distance_km": 294.04
+  },
+  "GBHU": {
+    "region_id": 64,
+    "distance_km": 145.3
+  },
+  "GBTF": {
+    "region_id": 64,
+    "distance_km": 132.57
+  },
+  "GBHR": {
+    "region_id": 63,
+    "distance_km": 119.85
+  },
+  "FR47": {
+    "region_id": 9,
+    "distance_km": 8.9
+  },
+  "FR64": {
+    "region_id": 9,
+    "distance_km": 144.14
+  },
+  "FR79": {
+    "region_id": 13,
+    "distance_km": 203.92
+  },
+  "FR86": {
+    "region_id": 15,
+    "distance_km": 181.21
+  },
+  "FR87": {
+    "region_id": 9,
+    "distance_km": 159.99
+  },
+  "FR09": {
+    "region_id": 9,
+    "distance_km": 192.12
+  },
+  "FR11": {
+    "region_id": 8,
+    "distance_km": 145.71
+  },
+  "FR12": {
+    "region_id": 8,
+    "distance_km": 145.53
+  },
+  "FR30": {
+    "region_id": 8,
+    "distance_km": 35.07
+  },
+  "FR31": {
+    "region_id": 9,
+    "distance_km": 133.61
+  },
+  "FR32": {
+    "region_id": 9,
+    "distance_km": 97.8
+  },
+  "FR34": {
+    "region_id": 8,
+    "distance_km": 16.05
+  },
+  "FR46": {
+    "region_id": 9,
+    "distance_km": 131.01
+  },
+  "FR48": {
+    "region_id": 8,
+    "distance_km": 112.64
+  },
+  "FR65": {
+    "region_id": 9,
+    "distance_km": 143.14
+  },
+  "FR67": {
+    "region_id": 35,
+    "distance_km": 81.9
+  },
+  "FR68": {
+    "region_id": 35,
+    "distance_km": 129.27
+  },
+  "FR88": {
+    "region_id": 14,
+    "distance_km": 119.43
+  },
+  "FR44": {
+    "region_id": 13,
+    "distance_km": 107.87
+  },
+  "FR49": {
+    "region_id": 13,
+    "distance_km": 93.44
+  },
+  "FR53": {
+    "region_id": 13,
+    "distance_km": 18.96
+  },
+  "FR72": {
+    "region_id": 13,
+    "distance_km": 91.49
+  },
+  "FR85": {
+    "region_id": 13,
+    "distance_km": 163.94
+  },
+  "FR22": {
+    "region_id": 12,
+    "distance_km": 127.63
+  },
+  "FR29": {
+    "region_id": 13,
+    "distance_km": 229.41
+  },
+  "FR35": {
+    "region_id": 13,
+    "distance_km": 48.84
+  },
+  "FR56": {
+    "region_id": 13,
+    "distance_km": 192.32
+  },
+  "FR16": {
+    "region_id": 9,
+    "distance_km": 146.55
+  },
+  "FR17": {
+    "region_id": 13,
+    "distance_km": 217.56
+  },
+  "FR19": {
+    "region_id": 9,
+    "distance_km": 118.82
+  },
+  "FR23": {
+    "region_id": 15,
+    "distance_km": 143.57
+  },
+  "FR24": {
+    "region_id": 9,
+    "distance_km": 81.19
+  },
+  "FR33": {
+    "region_id": 9,
+    "distance_km": 81.68
+  },
+  "FR40": {
+    "region_id": 9,
+    "distance_km": 95.66
+  },
+  "FR38": {
+    "region_id": 11,
+    "distance_km": 183.5
+  },
+  "FR42": {
+    "region_id": 14,
+    "distance_km": 212.31
+  },
+  "FR43": {
+    "region_id": 8,
+    "distance_km": 161.61
+  },
+  "FR63": {
+    "region_id": 15,
+    "distance_km": 161.49
+  },
+  "FR66": {
+    "region_id": 8,
+    "distance_km": 138.38
+  },
+  "FR81": {
+    "region_id": 8,
+    "distance_km": 147.67
+  },
+  "FR82": {
+    "region_id": 9,
+    "distance_km": 97.39
+  },
+  "FR01": {
+    "region_id": 14,
+    "distance_km": 109.93
+  },
+  "FR03": {
+    "region_id": 15,
+    "distance_km": 78.26
+  },
+  "FR07": {
+    "region_id": 8,
+    "distance_km": 104.52
+  },
+  "FR15": {
+    "region_id": 9,
+    "distance_km": 172.34
+  },
+  "FR26": {
+    "region_id": 8,
+    "distance_km": 162.03
+  },
+  "GBST": {
+    "region_id": 64,
+    "distance_km": 105.08
+  },
+  "GBWS": {
+    "region_id": 64,
+    "distance_km": 132.39
+  },
+  "GBKT": {
+    "region_id": 58,
+    "distance_km": 207.74
+  },
+  "GBRH": {
+    "region_id": 72,
+    "distance_km": 193.05
+  },
+  "GBB8": {
+    "region_id": 63,
+    "distance_km": 168.39
+  },
+  "AT87": {
+    "region_id": 39,
+    "distance_km": 160.6
+  },
+  "AT89": {
+    "region_id": 39,
+    "distance_km": 171.0
+  },
+  "AT88": {
+    "region_id": 39,
+    "distance_km": 117.08
+  },
+  "AT86": {
+    "region_id": 84,
+    "distance_km": 129.68
+  },
+  "AT64": {
+    "region_id": 60,
+    "distance_km": 178.42
+  },
+  "AT60": {
+    "region_id": 60,
+    "distance_km": 214.2
+  },
+  "AT61": {
+    "region_id": 60,
+    "distance_km": 214.03
+  },
+  "AT62": {
+    "region_id": 39,
+    "distance_km": 213.68
+  },
+  "AT63": {
+    "region_id": 38,
+    "distance_km": 186.93
+  },
+  "AT65": {
+    "region_id": 60,
+    "distance_km": 196.43
+  },
+  "AT99": {
+    "region_id": 39,
+    "distance_km": 124.73
+  },
+  "AT66": {
+    "region_id": 35,
+    "distance_km": 192.34
+  },
+  "AT67": {
+    "region_id": 35,
+    "distance_km": 180.05
+  },
+  "AT69": {
+    "region_id": 35,
+    "distance_km": 159.7
+  },
+  "BG62": {
+    "region_id": 75,
+    "distance_km": 60.09
+  },
+  "BG61": {
+    "region_id": 75,
+    "distance_km": 70.18
+  },
+  "BG79": {
+    "region_id": 75,
+    "distance_km": 96.61
+  },
+  "BG78": {
+    "region_id": 75,
+    "distance_km": 109.68
+  },
+  "BG77": {
+    "region_id": 75,
+    "distance_km": 98.98
+  },
+  "BG92": {
+    "region_id": 75,
+    "distance_km": 121.54
+  },
+  "BG91": {
+    "region_id": 75,
+    "distance_km": 155.01
+  },
+  "BG37": {
+    "region_id": 36,
+    "distance_km": 34.0
+  },
+  "BG32": {
+    "region_id": 36,
+    "distance_km": 73.53
+  },
+  "BG30": {
+    "region_id": 36,
+    "distance_km": 76.19
+  },
+  "BG31": {
+    "region_id": 36,
+    "distance_km": 94.98
+  },
+  "BG33": {
+    "region_id": 36,
+    "distance_km": 60.6
+  },
+  "BG50": {
+    "region_id": 75,
+    "distance_km": 111.72
+  },
+  "BG51": {
+    "region_id": 75,
+    "distance_km": 103.8
+  },
+  "BG52": {
+    "region_id": 75,
+    "distance_km": 140.25
+  },
+  "EE76": {
+    "region_id": 32,
+    "distance_km": 156.76
+  },
+  "EE74": {
+    "region_id": 31,
+    "distance_km": 171.54
+  },
+  "EE75": {
+    "region_id": 80,
+    "distance_km": 175.3
+  },
+  "EE10": {
+    "region_id": 32,
+    "distance_km": 164.39
+  },
+  "EE11": {
+    "region_id": 32,
+    "distance_km": 166.51
+  },
+  "EE13": {
+    "region_id": 32,
+    "distance_km": 163.06
+  },
+  "EE15": {
+    "region_id": 32,
+    "distance_km": 163.66
+  },
+  "EE92": {
+    "region_id": 32,
+    "distance_km": 176.54
+  },
+  "EE41": {
+    "region_id": 80,
+    "distance_km": 176.99
+  },
+  "EE43": {
+    "region_id": 31,
+    "distance_km": 181.39
+  },
+  "EE72": {
+    "region_id": 80,
+    "distance_km": 137.57
+  },
+  "EE73": {
+    "region_id": 80,
+    "distance_km": 147.7
+  },
+  "EE49": {
+    "region_id": 80,
+    "distance_km": 116.15
+  },
+  "EE42": {
+    "region_id": 80,
+    "distance_km": 149.34
+  },
+  "EE48": {
+    "region_id": 80,
+    "distance_km": 111.28
+  },
+  "EE90": {
+    "region_id": 32,
+    "distance_km": 179.17
+  },
+  "EE91": {
+    "region_id": 32,
+    "distance_km": 158.15
+  },
+  "EE45": {
+    "region_id": 31,
+    "distance_km": 158.68
+  },
+  "EE44": {
+    "region_id": 31,
+    "distance_km": 176.82
+  },
+  "EE46": {
+    "region_id": 80,
+    "distance_km": 174.36
+  },
+  "EE86": {
+    "region_id": 80,
+    "distance_km": 112.24
+  },
+  "EE88": {
+    "region_id": 80,
+    "distance_km": 169.22
+  },
+  "EE80": {
+    "region_id": 80,
+    "distance_km": 125.7
+  },
+  "EE87": {
+    "region_id": 80,
+    "distance_km": 144.06
+  },
+  "EE63": {
+    "region_id": 80,
+    "distance_km": 60.23
+  },
+  "EE64": {
+    "region_id": 80,
+    "distance_km": 85.97
+  },
+  "EE79": {
+    "region_id": 80,
+    "distance_km": 164.73
+  },
+  "EE78": {
+    "region_id": 80,
+    "distance_km": 171.66
+  },
+  "EE94": {
+    "region_id": 53,
+    "distance_km": 187.31
+  },
+  "EE93": {
+    "region_id": 53,
+    "distance_km": 147.97
+  },
+  "EE60": {
+    "region_id": 80,
+    "distance_km": 87.27
+  },
+  "EE61": {
+    "region_id": 80,
+    "distance_km": 56.11
+  },
+  "EE62": {
+    "region_id": 80,
+    "distance_km": 64.39
+  },
+  "EE50": {
+    "region_id": 80,
+    "distance_km": 87.33
+  },
+  "EE67": {
+    "region_id": 80,
+    "distance_km": 45.46
+  },
+  "EE68": {
+    "region_id": 80,
+    "distance_km": 49.28
+  },
+  "EE69": {
+    "region_id": 80,
+    "distance_km": 69.35
+  },
+  "EE70": {
+    "region_id": 80,
+    "distance_km": 102.55
+  },
+  "EE71": {
+    "region_id": 80,
+    "distance_km": 100.51
+  },
+  "EE66": {
+    "region_id": 80,
+    "distance_km": 30.38
+  },
+  "EE65": {
+    "region_id": 80,
+    "distance_km": 60.88
+  },
+  "PT48": {
+    "region_id": 71,
+    "distance_km": 143.44
+  },
+  "PT46": {
+    "region_id": 70,
+    "distance_km": 129.25
+  },
+  "PT26": {
+    "region_id": 1,
+    "distance_km": 157.21
+  },
+  "PT27": {
+    "region_id": 1,
+    "distance_km": 152.37
+  },
+  "PT10": {
+    "region_id": 1,
+    "distance_km": 141.38
+  },
+  "PT11": {
+    "region_id": 1,
+    "distance_km": 141.38
+  },
+  "PT12": {
+    "region_id": 1,
+    "distance_km": 141.38
+  },
+  "PT50": {
+    "region_id": 70,
+    "distance_km": 115.85
+  },
+  "PT44": {
+    "region_id": 70,
+    "distance_km": 103.05
+  },
+  "PT45": {
+    "region_id": 70,
+    "distance_km": 99.24
+  },
+  "PT16": {
+    "region_id": 1,
+    "distance_km": 149.4
+  },
+  "PT74": {
+    "region_id": 70,
+    "distance_km": 131.03
+  },
+  "PT73": {
+    "region_id": 70,
+    "distance_km": 155.86
+  },
+  "PT18": {
+    "region_id": 1,
+    "distance_km": 141.38
+  },
+  "PT19": {
+    "region_id": 1,
+    "distance_km": 141.38
+  },
+  "PT25": {
+    "region_id": 70,
+    "distance_km": 132.73
+  },
+  "PT14": {
+    "region_id": 1,
+    "distance_km": 145.69
+  },
+  "PT60": {
+    "region_id": 70,
+    "distance_km": 100.2
+  },
+  "PT13": {
+    "region_id": 1,
+    "distance_km": 141.38
+  },
+  "PT15": {
+    "region_id": 1,
+    "distance_km": 141.38
+  },
+  "PT17": {
+    "region_id": 1,
+    "distance_km": 141.38
+  },
+  "PT93": {
+    "region_id": 1,
+    "distance_km": 986.12
+  },
+  "PT90": {
+    "region_id": 1,
+    "distance_km": 979.44
+  },
+  "PT92": {
+    "region_id": 1,
+    "distance_km": 963.55
+  },
+  "PT91": {
+    "region_id": 1,
+    "distance_km": 971.0
+  },
+  "PT94": {
+    "region_id": 1,
+    "distance_km": 908.6
+  },
+  "PT35": {
+    "region_id": 70,
+    "distance_km": 99.03
+  },
+  "PT63": {
+    "region_id": 70,
+    "distance_km": 133.75
+  },
+  "PT64": {
+    "region_id": 70,
+    "distance_km": 146.92
+  },
+  "PT62": {
+    "region_id": 70,
+    "distance_km": 70.73
+  },
+  "PT51": {
+    "region_id": 70,
+    "distance_km": 143.71
+  },
+  "PT24": {
+    "region_id": 70,
+    "distance_km": 75.53
+  },
+  "PT22": {
+    "region_id": 70,
+    "distance_km": 85.97
+  },
+  "PT23": {
+    "region_id": 70,
+    "distance_km": 87.55
+  },
+  "PT20": {
+    "region_id": 70,
+    "distance_km": 113.94
+  },
+  "PT21": {
+    "region_id": 70,
+    "distance_km": 142.21
+  },
+  "PT61": {
+    "region_id": 70,
+    "distance_km": 81.87
+  },
+  "PT40": {
+    "region_id": 70,
+    "distance_km": 104.46
+  },
+  "PT41": {
+    "region_id": 70,
+    "distance_km": 104.46
+  },
+  "PT42": {
+    "region_id": 70,
+    "distance_km": 104.46
+  },
+  "PT43": {
+    "region_id": 70,
+    "distance_km": 104.46
+  },
+  "PT30": {
+    "region_id": 70,
+    "distance_km": 1.85
+  },
+  "PT31": {
+    "region_id": 70,
+    "distance_km": 15.58
+  },
+  "PT33": {
+    "region_id": 70,
+    "distance_km": 35.31
+  },
+  "PT32": {
+    "region_id": 70,
+    "distance_km": 18.35
+  },
+  "PT34": {
+    "region_id": 70,
+    "distance_km": 49.74
+  },
+  "PT70": {
+    "region_id": 1,
+    "distance_km": 110.41
+  },
+  "PT71": {
+    "region_id": 1,
+    "distance_km": 131.85
+  },
+  "PT29": {
+    "region_id": 1,
+    "distance_km": 106.9
+  },
+  "PT82": {
+    "region_id": 1,
+    "distance_km": 73.08
+  },
+  "PT89": {
+    "region_id": 1,
+    "distance_km": 61.43
+  },
+  "PT86": {
+    "region_id": 1,
+    "distance_km": 75.83
+  },
+  "PT80": {
+    "region_id": 1,
+    "distance_km": 81.03
+  },
+  "PT84": {
+    "region_id": 1,
+    "distance_km": 73.6
+  },
+  "PT81": {
+    "region_id": 1,
+    "distance_km": 55.92
+  },
+  "PT85": {
+    "region_id": 1,
+    "distance_km": 69.96
+  },
+  "PT87": {
+    "region_id": 1,
+    "distance_km": 82.03
+  },
+  "PT83": {
+    "region_id": 1,
+    "distance_km": 67.47
+  },
+  "PT88": {
+    "region_id": 1,
+    "distance_km": 57.94
+  },
+  "PT75": {
+    "region_id": 1,
+    "distance_km": 68.13
+  },
+  "PT28": {
+    "region_id": 1,
+    "distance_km": 131.4
+  },
+  "PT49": {
+    "region_id": 71,
+    "distance_km": 122.07
+  },
+  "PT36": {
+    "region_id": 70,
+    "distance_km": 85.52
+  },
+  "PT95": {
+    "region_id": 70,
+    "distance_km": 1488.95
+  },
+  "PT96": {
+    "region_id": 70,
+    "distance_km": 1470.01
+  },
+  "PT97": {
+    "region_id": 70,
+    "distance_km": 1620.99
+  },
+  "PT98": {
+    "region_id": 70,
+    "distance_km": 1698.55
+  },
+  "PT99": {
+    "region_id": 70,
+    "distance_km": 1715.7
+  },
+  "RO51": {
+    "region_id": 40,
+    "distance_km": 103.74
+  },
+  "RO31": {
+    "region_id": 77,
+    "distance_km": 126.5
+  },
+  "RO11": {
+    "region_id": 41,
+    "distance_km": 117.7
+  },
+  "RO60": {
+    "region_id": 41,
+    "distance_km": 131.05
+  },
+  "RO41": {
+    "region_id": 40,
+    "distance_km": 126.57
+  },
+  "RO42": {
+    "region_id": 40,
+    "distance_km": 66.37
+  },
+  "RO71": {
+    "region_id": 92,
+    "distance_km": 49.38
+  },
+  "RO81": {
+    "region_id": 52,
+    "distance_km": 69.78
+  },
+  "PT54": {
+    "region_id": 71,
+    "distance_km": 116.83
+  },
+  "RO05": {
+    "region_id": 41,
+    "distance_km": 146.62
+  },
+  "RO06": {
+    "region_id": 41,
+    "distance_km": 142.16
+  },
+  "RO12": {
+    "region_id": 41,
+    "distance_km": 104.08
+  },
+  "RO32": {
+    "region_id": 77,
+    "distance_km": 134.1
+  },
+  "RO40": {
+    "region_id": 40,
+    "distance_km": 25.93
+  },
+  "RO90": {
+    "region_id": 52,
+    "distance_km": 123.45
+  },
+  "RO52": {
+    "region_id": 41,
+    "distance_km": 12.58
+  },
+  "RO13": {
+    "region_id": 41,
+    "distance_km": 89.61
+  },
+  "RO20": {
+    "region_id": 36,
+    "distance_km": 74.62
+  },
+  "RO80": {
+    "region_id": 52,
+    "distance_km": 67.23
+  },
+  "RO21": {
+    "region_id": 36,
+    "distance_km": 132.27
+  },
+  "RO53": {
+    "region_id": 41,
+    "distance_km": 72.01
+  },
+  "RO33": {
+    "region_id": 40,
+    "distance_km": 134.83
+  },
+  "RO92": {
+    "region_id": 52,
+    "distance_km": 145.26
+  },
+  "RO70": {
+    "region_id": 92,
+    "distance_km": 67.25
+  },
+  "RO50": {
+    "region_id": 41,
+    "distance_km": 13.22
+  },
+  "RO01": {
+    "region_id": 41,
+    "distance_km": 136.81
+  },
+  "RO02": {
+    "region_id": 41,
+    "distance_km": 146.5
+  },
+  "RO03": {
+    "region_id": 41,
+    "distance_km": 146.5
+  },
+  "RO04": {
+    "region_id": 41,
+    "distance_km": 149.68
+  },
+  "CZ28": {
+    "region_id": 83,
+    "distance_km": 31.13
+  },
+  "CZ27": {
+    "region_id": 83,
+    "distance_km": 69.79
+  },
+  "CZ29": {
+    "region_id": 83,
+    "distance_km": 45.69
+  },
+  "CZ25": {
+    "region_id": 83,
+    "distance_km": 49.74
+  },
+  "CZ26": {
+    "region_id": 83,
+    "distance_km": 103.98
+  },
+  "CZ40": {
+    "region_id": 83,
+    "distance_km": 108.45
+  },
+  "CZ43": {
+    "region_id": 83,
+    "distance_km": 150.54
+  },
+  "CZ44": {
+    "region_id": 83,
+    "distance_km": 139.65
+  },
+  "CZ41": {
+    "region_id": 83,
+    "distance_km": 100.18
+  },
+  "CZ76": {
+    "region_id": 78,
+    "distance_km": 153.16
+  },
+  "DE70": {
+    "region_id": 35,
+    "distance_km": 32.17
+  },
+  "DE71": {
+    "region_id": 35,
+    "distance_km": 13.24
+  },
+  "DE73": {
+    "region_id": 35,
+    "distance_km": 44.75
+  },
+  "DE74": {
+    "region_id": 35,
+    "distance_km": 56.89
+  },
+  "DE69": {
+    "region_id": 35,
+    "distance_km": 80.78
+  },
+  "DE75": {
+    "region_id": 35,
+    "distance_km": 40.9
+  },
+  "DE78": {
+    "region_id": 35,
+    "distance_km": 102.6
+  },
+  "DE79": {
+    "region_id": 35,
+    "distance_km": 106.99
+  },
+  "DE88": {
+    "region_id": 35,
+    "distance_km": 119.91
+  },
+  "DE89": {
+    "region_id": 35,
+    "distance_km": 87.85
+  },
+  "DE80": {
+    "region_id": 38,
+    "distance_km": 134.92
+  },
+  "DE81": {
+    "region_id": 38,
+    "distance_km": 134.96
+  },
+  "DE82": {
+    "region_id": 38,
+    "distance_km": 139.51
+  },
+  "DE85": {
+    "region_id": 38,
+    "distance_km": 73.0
+  },
+  "DE86": {
+    "region_id": 38,
+    "distance_km": 162.43
+  },
+  "DE84": {
+    "region_id": 38,
+    "distance_km": 97.01
+  },
+  "DE94": {
+    "region_id": 38,
+    "distance_km": 139.5
+  },
+  "DE92": {
+    "region_id": 38,
+    "distance_km": 40.65
+  },
+  "DE93": {
+    "region_id": 38,
+    "distance_km": 37.69
+  },
+  "DE95": {
+    "region_id": 38,
+    "distance_km": 73.65
+  },
+  "DE96": {
+    "region_id": 38,
+    "distance_km": 100.19
+  },
+  "DE90": {
+    "region_id": 38,
+    "distance_km": 63.93
+  },
+  "DE91": {
+    "region_id": 38,
+    "distance_km": 73.32
+  },
+  "DE63": {
+    "region_id": 35,
+    "distance_km": 156.65
+  },
+  "DE97": {
+    "region_id": 38,
+    "distance_km": 165.93
+  },
+  "DE20": {
+    "region_id": 37,
+    "distance_km": 124.77
+  },
+  "DE60": {
+    "region_id": 35,
+    "distance_km": 158.73
+  },
+  "DE64": {
+    "region_id": 35,
+    "distance_km": 138.68
+  },
+  "DE65": {
+    "region_id": 35,
+    "distance_km": 162.07
+  },
+  "DE68": {
+    "region_id": 35,
+    "distance_km": 96.5
+  },
+  "DE35": {
+    "region_id": 37,
+    "distance_km": 212.43
+  },
+  "DE34": {
+    "region_id": 37,
+    "distance_km": 142.2
+  },
+  "DE26": {
+    "region_id": 34,
+    "distance_km": 46.69
+  },
+  "ES36": {
+    "region_id": 71,
+    "distance_km": 91.2
+  },
+  "ES07": {
+    "region_id": 6,
+    "distance_km": 232.68
+  },
+  "ES30": {
+    "region_id": 3,
+    "distance_km": 66.29
+  },
+  "ES52": {
+    "region_id": 69,
+    "distance_km": 309.14
+  },
+  "ES31": {
+    "region_id": 7,
+    "distance_km": 88.85
+  },
+  "ES48": {
+    "region_id": 7,
+    "distance_km": 50.16
+  },
+  "ES20": {
+    "region_id": 7,
+    "distance_km": 74.44
+  },
+  "ES01": {
+    "region_id": 7,
+    "distance_km": 35.62
+  },
+  "ES26": {
+    "region_id": 7,
+    "distance_km": 53.98
+  },
+  "ES03": {
+    "region_id": 3,
+    "distance_km": 73.57
+  },
+  "ES27": {
+    "region_id": 71,
+    "distance_km": 36.3
+  },
+  "ES32": {
+    "region_id": 71,
+    "distance_km": 51.91
+  },
+  "ES17": {
+    "region_id": 6,
+    "distance_km": 146.14
+  },
+  "ES25": {
+    "region_id": 6,
+    "distance_km": 49.73
+  },
+  "ES43": {
+    "region_id": 6,
+    "distance_km": 38.64
+  },
+  "ES06": {
+    "region_id": 1,
+    "distance_km": 160.33
+  },
+  "ES10": {
+    "region_id": 69,
+    "distance_km": 208.58
+  },
+  "ES15": {
+    "region_id": 71,
+    "distance_km": 126.94
+  },
+  "ES12": {
+    "region_id": 6,
+    "distance_km": 127.28
+  },
+  "ES46": {
+    "region_id": 3,
+    "distance_km": 158.42
+  },
+  "FI00": {
+    "region_id": 31,
+    "distance_km": 106.5
+  },
+  "FI01": {
+    "region_id": 31,
+    "distance_km": 92.63
+  },
+  "FI02": {
+    "region_id": 31,
+    "distance_km": 109.56
+  },
+  "FI04": {
+    "region_id": 31,
+    "distance_km": 80.89
+  },
+  "FI05": {
+    "region_id": 31,
+    "distance_km": 74.3
+  },
+  "FI08": {
+    "region_id": 32,
+    "distance_km": 88.77
+  },
+  "FI10": {
+    "region_id": 32,
+    "distance_km": 51.46
+  },
+  "FI06": {
+    "region_id": 31,
+    "distance_km": 65.21
+  },
+  "FI07": {
+    "region_id": 31,
+    "distance_km": 61.62
+  },
+  "FI25": {
+    "region_id": 32,
+    "distance_km": 49.95
+  },
+  "FI20": {
+    "region_id": 32,
+    "distance_km": 9.66
+  },
+  "FI23": {
+    "region_id": 32,
+    "distance_km": 47.52
+  },
+  "FI32": {
+    "region_id": 32,
+    "distance_km": 63.36
+  },
+  "FI27": {
+    "region_id": 32,
+    "distance_km": 98.26
+  },
+  "FI28": {
+    "region_id": 54,
+    "distance_km": 99.13
+  },
+  "FI29": {
+    "region_id": 54,
+    "distance_km": 97.01
+  },
+  "FI38": {
+    "region_id": 54,
+    "distance_km": 79.71
+  },
+  "FI13": {
+    "region_id": 31,
+    "distance_km": 85.32
+  },
+  "FI14": {
+    "region_id": 31,
+    "distance_km": 81.69
+  },
+  "FI12": {
+    "region_id": 31,
+    "distance_km": 59.19
+  },
+  "FI30": {
+    "region_id": 32,
+    "distance_km": 80.43
+  },
+  "FI31": {
+    "region_id": 32,
+    "distance_km": 75.27
+  },
+  "FI39": {
+    "region_id": 54,
+    "distance_km": 65.86
+  },
+  "FI37": {
+    "region_id": 31,
+    "distance_km": 122.2
+  },
+  "FI33": {
+    "region_id": 54,
+    "distance_km": 119.85
+  },
+  "FI35": {
+    "region_id": 31,
+    "distance_km": 109.0
+  },
+  "FI36": {
+    "region_id": 31,
+    "distance_km": 121.21
+  },
+  "FI15": {
+    "region_id": 31,
+    "distance_km": 17.06
+  },
+  "FI17": {
+    "region_id": 31,
+    "distance_km": 81.73
+  },
+  "FI45": {
+    "region_id": 31,
+    "distance_km": 36.87
+  },
+  "FI46": {
+    "region_id": 31,
+    "distance_km": 61.43
+  },
+  "FI47": {
+    "region_id": 31,
+    "distance_km": 41.99
+  },
+  "FI49": {
+    "region_id": 31,
+    "distance_km": 57.0
+  },
+  "FI54": {
+    "region_id": 31,
+    "distance_km": 72.79
+  },
+  "FI55": {
+    "region_id": 30,
+    "distance_km": 135.43
+  },
+  "FI59": {
+    "region_id": 30,
+    "distance_km": 87.78
+  },
+  "FI52": {
+    "region_id": 30,
+    "distance_km": 106.14
+  },
+  "FI71": {
+    "region_id": 30,
+    "distance_km": 121.93
+  },
+  "FI70": {
+    "region_id": 30,
+    "distance_km": 92.09
+  },
+  "FI78": {
+    "region_id": 30,
+    "distance_km": 64.12
+  },
+  "FI80": {
+    "region_id": 30,
+    "distance_km": 45.15
+  },
+  "FI81": {
+    "region_id": 30,
+    "distance_km": 79.73
+  },
+  "FI83": {
+    "region_id": 30,
+    "distance_km": 56.15
+  },
+  "FI41": {
+    "region_id": 54,
+    "distance_km": 166.74
+  },
+  "FI42": {
+    "region_id": 54,
+    "distance_km": 128.85
+  },
+  "FI44": {
+    "region_id": 48,
+    "distance_km": 166.35
+  },
+  "FI61": {
+    "region_id": 54,
+    "distance_km": 39.58
+  },
+  "FI62": {
+    "region_id": 54,
+    "distance_km": 95.64
+  },
+  "FI63": {
+    "region_id": 54,
+    "distance_km": 85.29
+  },
+  "FI65": {
+    "region_id": 54,
+    "distance_km": 97.46
+  },
+  "FI66": {
+    "region_id": 54,
+    "distance_km": 73.58
+  },
+  "FI64": {
+    "region_id": 54,
+    "distance_km": 44.7
+  },
+  "FI68": {
+    "region_id": 48,
+    "distance_km": 111.93
+  },
+  "FI69": {
+    "region_id": 48,
+    "distance_km": 59.87
+  },
+  "FI90": {
+    "region_id": 48,
+    "distance_km": 107.44
+  },
+  "FI91": {
+    "region_id": 48,
+    "distance_km": 91.31
+  },
+  "FI93": {
+    "region_id": 22,
+    "distance_km": 134.16
+  },
+  "FI86": {
+    "region_id": 48,
+    "distance_km": 53.4
+  },
+  "FI88": {
+    "region_id": 50,
+    "distance_km": 28.93
+  },
+  "FI89": {
+    "region_id": 50,
+    "distance_km": 94.39
+  },
+  "FI94": {
+    "region_id": 22,
+    "distance_km": 104.94
+  },
+  "FI95": {
+    "region_id": 22,
+    "distance_km": 95.78
+  },
+  "FI97": {
+    "region_id": 22,
+    "distance_km": 134.03
+  },
+  "ES38": {
+    "region_id": 1,
+    "distance_km": 1281.96
+  },
+  "ES08": {
+    "region_id": 6,
+    "distance_km": 117.83
+  },
+  "DE83": {
+    "region_id": 38,
+    "distance_km": 182.91
+  },
+  "DE87": {
+    "region_id": 35,
+    "distance_km": 159.47
+  },
+  "DE61": {
+    "region_id": 35,
+    "distance_km": 173.29
+  },
+  "DE17": {
+    "region_id": 87,
+    "distance_km": 73.04
+  },
+  "DE18": {
+    "region_id": 87,
+    "distance_km": 142.55
+  },
+  "DE19": {
+    "region_id": 37,
+    "distance_km": 148.12
+  },
+  "CZ58": {
+    "region_id": 83,
+    "distance_km": 53.34
+  },
+  "CZ59": {
+    "region_id": 83,
+    "distance_km": 84.09
+  },
+  "CZ35": {
+    "region_id": 38,
+    "distance_km": 94.65
+  },
+  "CZ36": {
+    "region_id": 38,
+    "distance_km": 127.91
+  },
+  "CZ50": {
+    "region_id": 83,
+    "distance_km": 42.61
+  },
+  "CZ54": {
+    "region_id": 83,
+    "distance_km": 68.01
+  },
+  "CZ55": {
+    "region_id": 83,
+    "distance_km": 90.19
+  },
+  "CZ51": {
+    "region_id": 83,
+    "distance_km": 66.52
+  },
+  "CZ46": {
+    "region_id": 83,
+    "distance_km": 59.73
+  },
+  "CZ77": {
+    "region_id": 83,
+    "distance_km": 149.57
+  },
+  "DE32": {
+    "region_id": 34,
+    "distance_km": 105.85
+  },
+  "DE10": {
+    "region_id": 87,
+    "distance_km": 51.22
+  },
+  "DE12": {
+    "region_id": 87,
+    "distance_km": 63.39
+  },
+  "DE13": {
+    "region_id": 87,
+    "distance_km": 46.41
+  },
+  "DE03": {
+    "region_id": 87,
+    "distance_km": 144.15
+  },
+  "DE14": {
+    "region_id": 87,
+    "distance_km": 70.78
+  },
+  "DE15": {
+    "region_id": 87,
+    "distance_km": 96.94
+  },
+  "DE16": {
+    "region_id": 87,
+    "distance_km": 36.64
+  },
+  "DE72": {
+    "region_id": 35,
+    "distance_km": 21.22
+  },
+  "DE77": {
+    "region_id": 35,
+    "distance_km": 70.6
+  },
+  "CZ30": {
+    "region_id": 38,
+    "distance_km": 106.26
+  },
+  "CZ32": {
+    "region_id": 38,
+    "distance_km": 112.35
+  },
+  "PT53": {
+    "region_id": 59,
+    "distance_km": 152.3
+  },
+  "PT52": {
+    "region_id": 59,
+    "distance_km": 90.93
+  },
+  "UA19": {
+    "region_id": 96,
+    "distance_km": 158.24
+  },
+  "UA20": {
+    "region_id": 93,
+    "distance_km": 105.11
+  },
+  "UA14": {
+    "region_id": 89,
+    "distance_km": 132.87
+  },
+  "UA15": {
+    "region_id": 89,
+    "distance_km": 102.24
+  },
+  "UA16": {
+    "region_id": 89,
+    "distance_km": 137.78
+  },
+  "UA17": {
+    "region_id": 93,
+    "distance_km": 177.15
+  },
+  "UA58": {
+    "region_id": 92,
+    "distance_km": 119.85
+  },
+  "UA59": {
+    "region_id": 91,
+    "distance_km": 104.13
+  },
+  "UA60": {
+    "region_id": 92,
+    "distance_km": 111.17
+  },
+  "UA49": {
+    "region_id": 95,
+    "distance_km": 163.15
+  },
+  "UA50": {
+    "region_id": 94,
+    "distance_km": 157.76
+  },
+  "UA51": {
+    "region_id": 96,
+    "distance_km": 181.77
+  },
+  "UA52": {
+    "region_id": 95,
+    "distance_km": 147.69
+  },
+  "UA53": {
+    "region_id": 95,
+    "distance_km": 178.64
+  },
+  "UA84": {
+    "region_id": 97,
+    "distance_km": 94.8
+  },
+  "UA85": {
+    "region_id": 95,
+    "distance_km": 130.21
+  },
+  "UA87": {
+    "region_id": 95,
+    "distance_km": 179.24
+  },
+  "UA77": {
+    "region_id": 91,
+    "distance_km": 33.17
+  },
+  "UA78": {
+    "region_id": 91,
+    "distance_km": 109.11
+  },
+  "UA61": {
+    "region_id": 96,
+    "distance_km": 154.56
+  },
+  "UA62": {
+    "region_id": 96,
+    "distance_km": 121.48
+  },
+  "UA63": {
+    "region_id": 96,
+    "distance_km": 116.34
+  },
+  "UA64": {
+    "region_id": 96,
+    "distance_km": 163.81
+  },
+  "UA73": {
+    "region_id": 94,
+    "distance_km": 42.1
+  },
+  "UA74": {
+    "region_id": 94,
+    "distance_km": 104.99
+  },
+  "UA75": {
+    "region_id": 94,
+    "distance_km": 92.77
+  },
+  "UA30": {
+    "region_id": 90,
+    "distance_km": 166.6
+  },
+  "UA31": {
+    "region_id": 91,
+    "distance_km": 153.45
+  },
+  "UA32": {
+    "region_id": 93,
+    "distance_km": 162.41
+  },
+  "UA26": {
+    "region_id": 94,
+    "distance_km": 187.76
+  },
+  "UA27": {
+    "region_id": 94,
+    "distance_km": 206.89
+  },
+  "UA28": {
+    "region_id": 96,
+    "distance_km": 209.27
+  },
+  "UA07": {
+    "region_id": 90,
+    "distance_km": 133.26
+  },
+  "UA08": {
+    "region_id": 93,
+    "distance_km": 85.42
+  },
+  "UA09": {
+    "region_id": 90,
+    "distance_km": 86.49
+  },
+  "UA01": {
+    "region_id": 93,
+    "distance_km": 109.98
+  },
+  "UA02": {
+    "region_id": 93,
+    "distance_km": 109.98
+  },
+  "UA03": {
+    "region_id": 93,
+    "distance_km": 109.98
+  },
+  "UA04": {
+    "region_id": 93,
+    "distance_km": 109.98
+  },
+  "UA92": {
+    "region_id": 97,
+    "distance_km": 94.12
+  },
+  "UA93": {
+    "region_id": 97,
+    "distance_km": 29.68
+  },
+  "UA79": {
+    "region_id": 91,
+    "distance_km": 59.47
+  },
+  "UA80": {
+    "region_id": 91,
+    "distance_km": 107.62
+  },
+  "UA81": {
+    "region_id": 91,
+    "distance_km": 114.14
+  },
+  "UA82": {
+    "region_id": 91,
+    "distance_km": 151.33
+  },
+  "UA54": {
+    "region_id": 94,
+    "distance_km": 18.8
+  },
+  "UA55": {
+    "region_id": 94,
+    "distance_km": 188.16
+  },
+  "UA56": {
+    "region_id": 94,
+    "distance_km": 43.62
+  },
+  "UA57": {
+    "region_id": 94,
+    "distance_km": 28.05
+  },
+  "UA65": {
+    "region_id": 94,
+    "distance_km": 153.49
+  },
+  "UA66": {
+    "region_id": 92,
+    "distance_km": 139.68
+  },
+  "UA67": {
+    "region_id": 94,
+    "distance_km": 128.44
+  },
+  "UA68": {
+    "region_id": 52,
+    "distance_km": 82.45
+  },
+  "UA36": {
+    "region_id": 96,
+    "distance_km": 107.34
+  },
+  "UA37": {
+    "region_id": 96,
+    "distance_km": 114.64
+  },
+  "UA38": {
+    "region_id": 96,
+    "distance_km": 57.74
+  },
+  "UA39": {
+    "region_id": 96,
+    "distance_km": 149.32
+  },
+  "UA33": {
+    "region_id": 91,
+    "distance_km": 135.22
+  },
+  "UA34": {
+    "region_id": 81,
+    "distance_km": 122.31
+  },
+  "UA35": {
+    "region_id": 90,
+    "distance_km": 158.07
+  },
+  "UA40": {
+    "region_id": 96,
+    "distance_km": 56.59
+  },
+  "UA41": {
+    "region_id": 89,
+    "distance_km": 136.07
+  },
+  "UA42": {
+    "region_id": 96,
+    "distance_km": 50.26
+  },
+  "UA47": {
+    "region_id": 91,
+    "distance_km": 63.32
+  },
+  "UA48": {
+    "region_id": 91,
+    "distance_km": 142.7
+  },
+  "UA21": {
+    "region_id": 93,
+    "distance_km": 90.73
+  },
+  "UA22": {
+    "region_id": 93,
+    "distance_km": 97.07
+  },
+  "UA23": {
+    "region_id": 93,
+    "distance_km": 87.73
+  },
+  "UA24": {
+    "region_id": 92,
+    "distance_km": 109.03
+  },
+  "UA43": {
+    "region_id": 91,
+    "distance_km": 113.71
+  },
+  "UA44": {
+    "region_id": 79,
+    "distance_km": 144.07
+  },
+  "UA45": {
+    "region_id": 91,
+    "distance_km": 153.33
+  },
+  "UA88": {
+    "region_id": 85,
+    "distance_km": 86.23
+  },
+  "UA89": {
+    "region_id": 85,
+    "distance_km": 105.22
+  },
+  "UA90": {
+    "region_id": 85,
+    "distance_km": 138.54
+  },
+  "UA69": {
+    "region_id": 95,
+    "distance_km": 5.73
+  },
+  "UA70": {
+    "region_id": 95,
+    "distance_km": 101.05
+  },
+  "UA71": {
+    "region_id": 95,
+    "distance_km": 113.22
+  },
+  "UA72": {
+    "region_id": 95,
+    "distance_km": 35.15
+  },
+  "UA10": {
+    "region_id": 93,
+    "distance_km": 83.14
+  },
+  "UA11": {
+    "region_id": 90,
+    "distance_km": 53.53
+  },
+  "UA12": {
+    "region_id": 93,
+    "distance_km": 127.48
+  },
+  "UA13": {
+    "region_id": 93,
+    "distance_km": 108.09
+  },
+  "SK95": {
+    "region_id": 84,
+    "distance_km": 117.65
+  },
+  "SK93": {
+    "region_id": 84,
+    "distance_km": 112.64
+  },
+  "SK94": {
+    "region_id": 84,
+    "distance_km": 55.57
+  },
+  "SK08": {
+    "region_id": 85,
+    "distance_km": 89.77
+  },
+  "SK06": {
+    "region_id": 85,
+    "distance_km": 74.17
+  },
+  "SK05": {
+    "region_id": 85,
+    "distance_km": 94.82
+  },
+  "SK09": {
+    "region_id": 85,
+    "distance_km": 82.1
+  },
+  "SK92": {
+    "region_id": 84,
+    "distance_km": 52.39
+  },
+  "SK90": {
+    "region_id": 84,
+    "distance_km": 124.96
+  },
+  "SK91": {
+    "region_id": 84,
+    "distance_km": 83.07
+  },
+  "SK01": {
+    "region_id": 84,
+    "distance_km": 152.75
+  },
+  "SK97": {
+    "region_id": 84,
+    "distance_km": 161.39
+  },
+  "SK02": {
+    "region_id": 78,
+    "distance_km": 116.28
+  },
+  "SK03": {
+    "region_id": 85,
+    "distance_km": 126.35
+  },
+  "TR02": {
+    "region_id": 95,
+    "distance_km": 1069.59
+  },
+  "TR03": {
+    "region_id": 75,
+    "distance_km": 530.51
+  },
+  "TR04": {
+    "region_id": 95,
+    "distance_km": 1083.23
+  },
+  "TR05": {
+    "region_id": 95,
+    "distance_km": 702.31
+  },
+  "TR07": {
+    "region_id": 75,
+    "distance_km": 799.22
+  },
+  "TR08": {
+    "region_id": 95,
+    "distance_km": 804.34
+  },
+  "TR09": {
+    "region_id": 5,
+    "distance_km": 497.95
+  },
+  "TR10": {
+    "region_id": 75,
+    "distance_km": 354.14
+  },
+  "TR11": {
+    "region_id": 75,
+    "distance_km": 403.82
+  },
+  "TR12": {
+    "region_id": 95,
+    "distance_km": 967.43
+  },
+  "TR13": {
+    "region_id": 95,
+    "distance_km": 1159.13
+  },
+  "TR14": {
+    "region_id": 75,
+    "distance_km": 501.43
+  },
+  "TR15": {
+    "region_id": 75,
+    "distance_km": 639.15
+  },
+  "TR16": {
+    "region_id": 75,
+    "distance_km": 320.34
+  },
+  "TR17": {
+    "region_id": 75,
+    "distance_km": 238.59
+  },
+  "TR43": {
+    "region_id": 75,
+    "distance_km": 442.29
+  },
+  "TR44": {
+    "region_id": 95,
+    "distance_km": 991.97
+  },
+  "TR45": {
+    "region_id": 75,
+    "distance_km": 452.47
+  },
+  "TR46": {
+    "region_id": 75,
+    "distance_km": 1048.51
+  },
+  "TR48": {
+    "region_id": 5,
+    "distance_km": 537.92
+  },
+  "TR49": {
+    "region_id": 95,
+    "distance_km": 1061.84
+  },
+  "TR50": {
+    "region_id": 75,
+    "distance_km": 834.01
+  },
+  "TR52": {
+    "region_id": 95,
+    "distance_km": 707.44
+  },
+  "TR53": {
+    "region_id": 95,
+    "distance_km": 802.99
+  },
+  "TR54": {
+    "region_id": 75,
+    "distance_km": 352.18
+  },
+  "TR55": {
+    "region_id": 95,
+    "distance_km": 607.64
+  },
+  "TR57": {
+    "region_id": 95,
+    "distance_km": 583.17
+  },
+  "TR58": {
+    "region_id": 95,
+    "distance_km": 850.62
+  },
+  "TR59": {
+    "region_id": 75,
+    "distance_km": 137.67
+  },
+  "TR60": {
+    "region_id": 95,
+    "distance_km": 723.44
+  },
+  "TR61": {
+    "region_id": 95,
+    "distance_km": 780.49
+  },
+  "TR62": {
+    "region_id": 95,
+    "distance_km": 939.62
+  },
+  "TR63": {
+    "region_id": 95,
+    "distance_km": 1173.95
+  },
+  "TR64": {
+    "region_id": 75,
+    "distance_km": 489.33
+  },
+  "TR65": {
+    "region_id": 95,
+    "distance_km": 1096.77
+  },
+  "TR66": {
+    "region_id": 95,
+    "distance_km": 786.36
+  },
+  "TR06": {
+    "region_id": 75,
+    "distance_km": 591.16
+  },
+  "TR29": {
+    "region_id": 95,
+    "distance_km": 815.25
+  },
+  "TR30": {
+    "region_id": 95,
+    "distance_km": 1301.51
+  },
+  "TR42": {
+    "region_id": 75,
+    "distance_km": 730.73
+  },
+  "TR47": {
+    "region_id": 95,
+    "distance_km": 1177.83
+  },
+  "TR51": {
+    "region_id": 75,
+    "distance_km": 799.16
+  },
+  "TR56": {
+    "region_id": 95,
+    "distance_km": 1176.24
+  },
+  "TR68": {
+    "region_id": 75,
+    "distance_km": 734.87
+  },
+  "TR72": {
+    "region_id": 95,
+    "distance_km": 1161.56
+  },
+  "TR69": {
+    "region_id": 95,
+    "distance_km": 853.45
+  },
+  "TR70": {
+    "region_id": 75,
+    "distance_km": 815.87
+  },
+  "TR71": {
+    "region_id": 75,
+    "distance_km": 636.17
+  },
+  "TR73": {
+    "region_id": 95,
+    "distance_km": 1252.71
+  },
+  "TR01": {
+    "region_id": 75,
+    "distance_km": 995.93
+  },
+  "TR18": {
+    "region_id": 75,
+    "distance_km": 549.4
+  },
+  "TR27": {
+    "region_id": 75,
+    "distance_km": 1119.56
+  },
+  "TR36": {
+    "region_id": 95,
+    "distance_km": 997.49
+  },
+  "TR67": {
+    "region_id": 75,
+    "distance_km": 474.64
+  },
+  "TR75": {
+    "region_id": 95,
+    "distance_km": 893.47
+  },
+  "TR74": {
+    "region_id": 52,
+    "distance_km": 517.26
+  },
+  "TR76": {
+    "region_id": 95,
+    "distance_km": 1001.71
+  },
+  "TR78": {
+    "region_id": 52,
+    "distance_km": 527.34
+  },
+  "TR79": {
+    "region_id": 75,
+    "distance_km": 1128.38
+  },
+  "TR80": {
+    "region_id": 75,
+    "distance_km": 1007.63
+  },
+  "TR77": {
+    "region_id": 75,
+    "distance_km": 302.58
+  },
+  "TR81": {
+    "region_id": 75,
+    "distance_km": 407.03
+  },
+  "TR99": {
+    "region_id": 75,
+    "distance_km": 722.82
+  },
+  "TR19": {
+    "region_id": 75,
+    "distance_km": 677.34
+  },
+  "TR20": {
+    "region_id": 75,
+    "distance_km": 560.56
+  },
+  "TR21": {
+    "region_id": 95,
+    "distance_km": 1120.78
+  },
+  "TR22": {
+    "region_id": 75,
+    "distance_km": 135.55
+  },
+  "TR23": {
+    "region_id": 95,
+    "distance_km": 975.62
+  },
+  "TR24": {
+    "region_id": 95,
+    "distance_km": 928.92
+  },
+  "TR25": {
+    "region_id": 95,
+    "distance_km": 923.73
+  },
+  "TR26": {
+    "region_id": 75,
+    "distance_km": 519.67
+  },
+  "TR28": {
+    "region_id": 95,
+    "distance_km": 768.92
+  },
+  "TR31": {
+    "region_id": 75,
+    "distance_km": 1019.64
+  },
+  "TR33": {
+    "region_id": 75,
+    "distance_km": 946.32
+  },
+  "TR32": {
+    "region_id": 75,
+    "distance_km": 658.64
+  },
+  "TR34": {
+    "region_id": 75,
+    "distance_km": 242.53
+  },
+  "TR35": {
+    "region_id": 74,
+    "distance_km": 359.87
+  },
+  "TR37": {
+    "region_id": 52,
+    "distance_km": 500.28
+  },
+  "TR38": {
+    "region_id": 75,
+    "distance_km": 925.4
+  },
+  "TR39": {
+    "region_id": 75,
+    "distance_km": 100.85
+  },
+  "TR40": {
+    "region_id": 75,
+    "distance_km": 700.11
+  },
+  "TR41": {
+    "region_id": 75,
+    "distance_km": 326.18
+  },
+  "SI13": {
+    "region_id": 39,
+    "distance_km": 59.42
+  },
+  "SI15": {
+    "region_id": 39,
+    "distance_km": 44.37
+  },
+  "SI22": {
+    "region_id": 39,
+    "distance_km": 151.57
+  },
+  "SI23": {
+    "region_id": 39,
+    "distance_km": 114.02
+  },
+  "SI32": {
+    "region_id": 39,
+    "distance_km": 115.67
+  },
+  "SI40": {
+    "region_id": 39,
+    "distance_km": 39.36
+  },
+  "SI42": {
+    "region_id": 39,
+    "distance_km": 27.93
+  },
+  "SI46": {
+    "region_id": 39,
+    "distance_km": 39.36
+  },
+  "SI52": {
+    "region_id": 39,
+    "distance_km": 18.86
+  },
+  "SI62": {
+    "region_id": 39,
+    "distance_km": 37.36
+  },
+  "SI63": {
+    "region_id": 39,
+    "distance_km": 67.31
+  },
+  "SI82": {
+    "region_id": 39,
+    "distance_km": 128.42
+  },
+  "SI83": {
+    "region_id": 39,
+    "distance_km": 121.41
+  },
+  "SI92": {
+    "region_id": 84,
+    "distance_km": 137.25
+  },
+  "SK96": {
+    "region_id": 84,
+    "distance_km": 146.89
+  },
+  "SK98": {
+    "region_id": 85,
+    "distance_km": 117.57
+  },
+  "SK99": {
+    "region_id": 85,
+    "distance_km": 141.14
+  },
+  "SK85": {
+    "region_id": 84,
+    "distance_km": 55.12
+  },
+  "SK81": {
+    "region_id": 84,
+    "distance_km": 58.94
+  },
+  "SK82": {
+    "region_id": 84,
+    "distance_km": 54.95
+  },
+  "SK83": {
+    "region_id": 84,
+    "distance_km": 63.16
+  },
+  "SK84": {
+    "region_id": 84,
+    "distance_km": 63.42
+  },
+  "SK04": {
+    "region_id": 85,
+    "distance_km": 17.55
+  },
+  "SK07": {
+    "region_id": 85,
+    "distance_km": 55.22
+  },
+  "RO24": {
+    "region_id": 36,
+    "distance_km": 143.67
+  },
+  "RO62": {
+    "region_id": 41,
+    "distance_km": 110.74
+  },
+  "RO91": {
+    "region_id": 52,
+    "distance_km": 171.54
+  },
+  "RO08": {
+    "region_id": 75,
+    "distance_km": 179.22
+  },
+  "RO07": {
+    "region_id": 41,
+    "distance_km": 127.08
+  },
+  "RS11": {
+    "region_id": 77,
+    "distance_km": 102.07
+  },
+  "RS14": {
+    "region_id": 77,
+    "distance_km": 125.72
+  },
+  "RS15": {
+    "region_id": 77,
+    "distance_km": 85.5
+  },
+  "RS16": {
+    "region_id": 36,
+    "distance_km": 127.22
+  },
+  "RS18": {
+    "region_id": 36,
+    "distance_km": 119.43
+  },
+  "RS19": {
+    "region_id": 36,
+    "distance_km": 76.85
+  },
+  "RS21": {
+    "region_id": 77,
+    "distance_km": 48.37
+  },
+  "RS22": {
+    "region_id": 77,
+    "distance_km": 58.44
+  },
+  "RS23": {
+    "region_id": 77,
+    "distance_km": 11.95
+  },
+  "RS24": {
+    "region_id": 77,
+    "distance_km": 79.3
+  },
+  "RS26": {
+    "region_id": 77,
+    "distance_km": 69.14
+  },
+  "RS31": {
+    "region_id": 77,
+    "distance_km": 180.57
+  },
+  "RS32": {
+    "region_id": 77,
+    "distance_km": 197.92
+  },
+  "RS34": {
+    "region_id": 77,
+    "distance_km": 148.28
+  },
+  "RS35": {
+    "region_id": 36,
+    "distance_km": 139.06
+  },
+  "RS36": {
+    "region_id": 77,
+    "distance_km": 178.98
+  },
+  "RS37": {
+    "region_id": 36,
+    "distance_km": 160.39
+  },
+  "SE26": {
+    "region_id": 27,
+    "distance_km": 144.84
+  },
+  "SE18": {
+    "region_id": 26,
+    "distance_km": 90.24
+  },
+  "SE13": {
+    "region_id": 26,
+    "distance_km": 112.54
+  },
+  "SE17": {
+    "region_id": 26,
+    "distance_km": 88.98
+  },
+  "SE14": {
+    "region_id": 26,
+    "distance_km": 104.5
+  },
+  "SE15": {
+    "region_id": 26,
+    "distance_km": 72.65
+  },
+  "SE10": {
+    "region_id": 26,
+    "distance_km": 94.92
+  },
+  "SE11": {
+    "region_id": 26,
+    "distance_km": 94.92
+  },
+  "SE12": {
+    "region_id": 26,
+    "distance_km": 95.48
+  },
+  "SE16": {
+    "region_id": 26,
+    "distance_km": 83.56
+  },
+  "SE76": {
+    "region_id": 26,
+    "distance_km": 125.5
+  },
+  "SE19": {
+    "region_id": 26,
+    "distance_km": 78.82
+  },
+  "SE91": {
+    "region_id": 55,
+    "distance_km": 54.49
+  },
+  "SE93": {
+    "region_id": 55,
+    "distance_km": 52.79
+  },
+  "SE92": {
+    "region_id": 46,
+    "distance_km": 9.71
+  },
+  "SE90": {
+    "region_id": 55,
+    "distance_km": 73.91
+  },
+  "SE98": {
+    "region_id": 23,
+    "distance_km": 64.43
+  },
+  "SE97": {
+    "region_id": 51,
+    "distance_km": 74.28
+  },
+  "SE94": {
+    "region_id": 51,
+    "distance_km": 103.52
+  },
+  "SE95": {
+    "region_id": 51,
+    "distance_km": 47.0
+  },
+  "SE74": {
+    "region_id": 26,
+    "distance_km": 59.05
+  },
+  "SE81": {
+    "region_id": 26,
+    "distance_km": 94.19
+  },
+  "SE75": {
+    "region_id": 26,
+    "distance_km": 70.1
+  },
+  "SE61": {
+    "region_id": 26,
+    "distance_km": 101.27
+  },
+  "SE64": {
+    "region_id": 26,
+    "distance_km": 58.32
+  },
+  "SE63": {
+    "region_id": 26,
+    "distance_km": 28.59
+  },
+  "SE59": {
+    "region_id": 27,
+    "distance_km": 175.61
+  },
+  "SE58": {
+    "region_id": 26,
+    "distance_km": 143.08
+  },
+  "SE60": {
+    "region_id": 26,
+    "distance_km": 115.74
+  },
+  "SE33": {
+    "region_id": 27,
+    "distance_km": 91.85
+  },
+  "SE56": {
+    "region_id": 27,
+    "distance_km": 96.24
+  },
+  "SE55": {
+    "region_id": 27,
+    "distance_km": 130.91
+  },
+  "SE57": {
+    "region_id": 27,
+    "distance_km": 95.43
+  },
+  "SE34": {
+    "region_id": 27,
+    "distance_km": 30.39
+  },
+  "SE35": {
+    "region_id": 27,
+    "distance_km": 25.31
+  },
+  "SE36": {
+    "region_id": 27,
+    "distance_km": 21.55
+  },
+  "SE28": {
+    "region_id": 27,
+    "distance_km": 65.16
+  },
+  "SE38": {
+    "region_id": 27,
+    "distance_km": 110.94
+  },
+  "SE39": {
+    "region_id": 27,
+    "distance_km": 97.57
+  },
+  "SE62": {
+    "region_id": 27,
+    "distance_km": 239.69
+  },
+  "SE37": {
+    "region_id": 27,
+    "distance_km": 74.29
+  },
+  "SE29": {
+    "region_id": 27,
+    "distance_km": 67.65
+  },
+  "SE23": {
+    "region_id": 27,
+    "distance_km": 170.18
+  },
+  "SE24": {
+    "region_id": 27,
+    "distance_km": 146.18
+  },
+  "SE27": {
+    "region_id": 27,
+    "distance_km": 150.78
+  },
+  "SE25": {
+    "region_id": 27,
+    "distance_km": 144.22
+  },
+  "SE20": {
+    "region_id": 27,
+    "distance_km": 159.59
+  },
+  "SE21": {
+    "region_id": 27,
+    "distance_km": 159.59
+  },
+  "SE22": {
+    "region_id": 27,
+    "distance_km": 143.51
+  },
+  "SE31": {
+    "region_id": 27,
+    "distance_km": 100.55
+  },
+  "SE30": {
+    "region_id": 27,
+    "distance_km": 116.65
+  },
+  "SE43": {
+    "region_id": 68,
+    "distance_km": 98.76
+  },
+  "SE42": {
+    "region_id": 68,
+    "distance_km": 86.83
+  },
+  "SE44": {
+    "region_id": 68,
+    "distance_km": 115.34
+  },
+  "SE47": {
+    "region_id": 68,
+    "distance_km": 106.58
+  },
+  "SE45": {
+    "region_id": 68,
+    "distance_km": 122.27
+  },
+  "SE66": {
+    "region_id": 44,
+    "distance_km": 149.26
+  },
+  "SE46": {
+    "region_id": 68,
+    "distance_km": 168.4
+  },
+  "SE54": {
+    "region_id": 26,
+    "distance_km": 165.47
+  },
+  "SE51": {
+    "region_id": 27,
+    "distance_km": 126.0
+  },
+  "SE52": {
+    "region_id": 68,
+    "distance_km": 169.09
+  },
+  "SE40": {
+    "region_id": 68,
+    "distance_km": 94.56
+  },
+  "SE41": {
+    "region_id": 68,
+    "distance_km": 94.56
+  },
+  "RO43": {
+    "region_id": 40,
+    "distance_km": 87.94
+  },
+  "RO22": {
+    "region_id": 36,
+    "distance_km": 92.28
+  },
+  "RO54": {
+    "region_id": 40,
+    "distance_km": 89.72
+  },
+  "RO61": {
+    "region_id": 92,
+    "distance_km": 116.29
+  },
+  "RO23": {
+    "region_id": 36,
+    "distance_km": 118.64
+  },
+  "RO10": {
+    "region_id": 41,
+    "distance_km": 86.15
+  },
+  "RO45": {
+    "region_id": 40,
+    "distance_km": 46.33
+  },
+  "RO44": {
+    "region_id": 40,
+    "distance_km": 104.29
+  },
+  "RO55": {
+    "region_id": 41,
+    "distance_km": 125.17
+  },
+  "RO72": {
+    "region_id": 92,
+    "distance_km": 81.53
+  },
+  "RO14": {
+    "region_id": 36,
+    "distance_km": 178.82
+  },
+  "RO30": {
+    "region_id": 77,
+    "distance_km": 89.35
+  },
+  "RO82": {
+    "region_id": 52,
+    "distance_km": 13.66
+  },
+  "RO73": {
+    "region_id": 92,
+    "distance_km": 127.11
+  },
+  "SE50": {
+    "region_id": 68,
+    "distance_km": 149.33
+  },
+  "SE53": {
+    "region_id": 68,
+    "distance_km": 202.03
+  },
+  "SE68": {
+    "region_id": 26,
+    "distance_km": 124.99
+  },
+  "SE65": {
+    "region_id": 26,
+    "distance_km": 170.38
+  },
+  "SE69": {
+    "region_id": 26,
+    "distance_km": 127.4
+  },
+  "SE71": {
+    "region_id": 26,
+    "distance_km": 111.52
+  },
+  "SE70": {
+    "region_id": 26,
+    "distance_km": 82.01
+  },
+  "SE73": {
+    "region_id": 26,
+    "distance_km": 17.44
+  },
+  "SE72": {
+    "region_id": 26,
+    "distance_km": 3.92
+  },
+  "SE78": {
+    "region_id": 45,
+    "distance_km": 118.41
+  },
+  "SE79": {
+    "region_id": 26,
+    "distance_km": 137.69
+  },
+  "SE77": {
+    "region_id": 26,
+    "distance_km": 78.02
+  },
+  "SE82": {
+    "region_id": 24,
+    "distance_km": 124.46
+  },
+  "SE80": {
+    "region_id": 26,
+    "distance_km": 122.4
+  },
+  "SE86": {
+    "region_id": 24,
+    "distance_km": 24.2
+  },
+  "SE85": {
+    "region_id": 24,
+    "distance_km": 19.21
+  },
+  "SE88": {
+    "region_id": 24,
+    "distance_km": 118.96
+  },
+  "SE89": {
+    "region_id": 24,
+    "distance_km": 137.01
+  },
+  "SE84": {
+    "region_id": 24,
+    "distance_km": 33.88
+  },
+  "SE83": {
+    "region_id": 25,
+    "distance_km": 50.65
+  },
+  "BG38": {
+    "region_id": 36,
+    "distance_km": 33.49
+  },
+  "BG39": {
+    "region_id": 36,
+    "distance_km": 29.24
+  },
+  "DE11": {
+    "region_id": 87,
+    "distance_km": 50.64
+  },
+  "BE85": {
+    "region_id": 72,
+    "distance_km": 132.15
+  },
+  "BE13": {
+    "region_id": 16,
+    "distance_km": 132.08
+  },
+  "BE62": {
+    "region_id": 73,
+    "distance_km": 122.43
+  },
+  "BE75": {
+    "region_id": 72,
+    "distance_km": 117.68
+  },
+  "BE44": {
+    "region_id": 73,
+    "distance_km": 133.17
+  },
+  "BE47": {
+    "region_id": 73,
+    "distance_km": 105.51
+  },
+  "BG85": {
+    "region_id": 75,
+    "distance_km": 81.46
+  },
+  "BG83": {
+    "region_id": 75,
+    "distance_km": 46.26
+  },
+  "BG64": {
+    "region_id": 75,
+    "distance_km": 74.47
+  },
+  "BG56": {
+    "region_id": 75,
+    "distance_km": 160.61
+  },
+  "BG21": {
+    "region_id": 36,
+    "distance_km": 134.71
+  },
+  "BG99": {
+    "region_id": 75,
+    "distance_km": 125.09
+  },
+  "BG97": {
+    "region_id": 75,
+    "distance_km": 110.28
+  },
+  "IT92": {
+    "region_id": 61,
+    "distance_km": 382.58
+  },
+  "IT93": {
+    "region_id": 61,
+    "distance_km": 361.94
+  },
+  "IT97": {
+    "region_id": 61,
+    "distance_km": 390.35
+  },
+  "IT05": {
+    "region_id": 62,
+    "distance_km": 70.06
+  },
+  "IT11": {
+    "region_id": 11,
+    "distance_km": 120.86
+  },
+  "IT74": {
+    "region_id": 61,
+    "distance_km": 72.27
+  },
+  "HU57": {
+    "region_id": 40,
+    "distance_km": 162.63
+  },
+  "HU60": {
+    "region_id": 77,
+    "distance_km": 176.51
+  },
+  "HU65": {
+    "region_id": 77,
+    "distance_km": 131.06
+  },
+  "HU34": {
+    "region_id": 85,
+    "distance_km": 69.04
+  },
+  "HU36": {
+    "region_id": 85,
+    "distance_km": 81.08
+  },
+  "HU80": {
+    "region_id": 84,
+    "distance_km": 80.23
+  },
+  "HU92": {
+    "region_id": 84,
+    "distance_km": 24.82
+  },
+  "HU52": {
+    "region_id": 85,
+    "distance_km": 130.5
+  },
+  "HU29": {
+    "region_id": 84,
+    "distance_km": 55.84
+  },
+  "HU22": {
+    "region_id": 84,
+    "distance_km": 165.7
+  },
+  "HU72": {
+    "region_id": 84,
+    "distance_km": 150.98
+  },
+  "HU74": {
+    "region_id": 84,
+    "distance_km": 154.84
+  },
+  "HU47": {
+    "region_id": 85,
+    "distance_km": 104.76
+  },
+  "HU48": {
+    "region_id": 85,
+    "distance_km": 94.75
+  },
+  "FI24": {
+    "region_id": 32,
+    "distance_km": 40.09
+  },
+  "FI21": {
+    "region_id": 32,
+    "distance_km": 14.54
+  },
+  "FI11": {
+    "region_id": 31,
+    "distance_km": 74.61
+  },
+  "FI19": {
+    "region_id": 31,
+    "distance_km": 74.95
+  },
+  "FI50": {
+    "region_id": 31,
+    "distance_km": 108.23
+  },
+  "FI76": {
+    "region_id": 30,
+    "distance_km": 100.92
+  },
+  "FI72": {
+    "region_id": 48,
+    "distance_km": 104.43
+  },
+  "FI74": {
+    "region_id": 48,
+    "distance_km": 115.27
+  },
+  "FI73": {
+    "region_id": 30,
+    "distance_km": 97.35
+  },
+  "FI79": {
+    "region_id": 30,
+    "distance_km": 56.94
+  },
+  "FI82": {
+    "region_id": 30,
+    "distance_km": 97.28
+  },
+  "FI40": {
+    "region_id": 31,
+    "distance_km": 151.62
+  },
+  "FI60": {
+    "region_id": 54,
+    "distance_km": 62.98
+  },
+  "FI67": {
+    "region_id": 48,
+    "distance_km": 96.93
+  },
+  "FI92": {
+    "region_id": 48,
+    "distance_km": 58.53
+  },
+  "FI84": {
+    "region_id": 48,
+    "distance_km": 29.31
+  },
+  "FI85": {
+    "region_id": 48,
+    "distance_km": 44.21
+  },
+  "FI87": {
+    "region_id": 50,
+    "distance_km": 74.35
+  },
+  "FI96": {
+    "region_id": 22,
+    "distance_km": 23.51
+  },
+  "FI98": {
+    "region_id": 49,
+    "distance_km": 73.14
+  },
+  "BE10": {
+    "region_id": 16,
+    "distance_km": 119.51
+  },
+  "BE29": {
+    "region_id": 16,
+    "distance_km": 69.65
+  },
+  "BE15": {
+    "region_id": 16,
+    "distance_km": 139.87
+  },
+  "BE31": {
+    "region_id": 16,
+    "distance_km": 104.09
+  },
+  "BE35": {
+    "region_id": 16,
+    "distance_km": 102.28
+  },
+  "BE90": {
+    "region_id": 16,
+    "distance_km": 110.58
+  },
+  "BE97": {
+    "region_id": 16,
+    "distance_km": 146.91
+  },
+  "BE99": {
+    "region_id": 16,
+    "distance_km": 113.68
+  },
+  "BE80": {
+    "region_id": 16,
+    "distance_km": 135.72
+  },
+  "CH87": {
+    "region_id": 35,
+    "distance_km": 190.52
+  },
+  "CH72": {
+    "region_id": 35,
+    "distance_km": 203.9
+  },
+  "CH28": {
+    "region_id": 14,
+    "distance_km": 113.3
+  },
+  "CH62": {
+    "region_id": 35,
+    "distance_km": 168.02
+  },
+  "CH93": {
+    "region_id": 35,
+    "distance_km": 142.08
+  },
+  "CH86": {
+    "region_id": 35,
+    "distance_km": 156.26
+  },
+  "CZ47": {
+    "region_id": 83,
+    "distance_km": 81.8
+  },
+  "CZ12": {
+    "region_id": 83,
+    "distance_km": 64.05
+  },
+  "CZ60": {
+    "region_id": 83,
+    "distance_km": 135.15
+  },
+  "CY52": {
+    "region_id": 75,
+    "distance_km": 1035.37
+  },
+  "CY58": {
+    "region_id": 75,
+    "distance_km": 1008.38
+  },
+  "CY75": {
+    "region_id": 75,
+    "distance_km": 1024.68
+  },
+  "CY21": {
+    "region_id": 75,
+    "distance_km": 994.09
+  },
+  "CY24": {
+    "region_id": 75,
+    "distance_km": 990.36
+  },
+  "CY30": {
+    "region_id": 75,
+    "distance_km": 1020.01
+  },
+  "CY31": {
+    "region_id": 75,
+    "distance_km": 1020.01
+  },
+  "CY46": {
+    "region_id": 75,
+    "distance_km": 1007.09
+  },
+  "CY48": {
+    "region_id": 75,
+    "distance_km": 991.18
+  },
+  "CY86": {
+    "region_id": 75,
+    "distance_km": 992.97
+  },
+  "CH50": {
+    "region_id": 35,
+    "distance_km": 163.74
+  },
+  "CH55": {
+    "region_id": 35,
+    "distance_km": 155.33
+  },
+  "CH48": {
+    "region_id": 14,
+    "distance_km": 150.64
+  },
+  "CH91": {
+    "region_id": 35,
+    "distance_km": 157.68
+  },
+  "CH25": {
+    "region_id": 14,
+    "distance_km": 98.17
+  },
+  "CH27": {
+    "region_id": 14,
+    "distance_km": 100.65
+  },
+  "CH49": {
+    "region_id": 14,
+    "distance_km": 146.91
+  },
+  "CH31": {
+    "region_id": 14,
+    "distance_km": 128.86
+  },
+  "AT68": {
+    "region_id": 35,
+    "distance_km": 153.52
+  },
+  "AT71": {
+    "region_id": 84,
+    "distance_km": 44.17
+  },
+  "AT73": {
+    "region_id": 84,
+    "distance_km": 63.67
+  },
+  "EE40": {
+    "region_id": 31,
+    "distance_km": 204.45
+  },
+  "EE30": {
+    "region_id": 31,
+    "distance_km": 185.08
+  },
+  "DK12": {
+    "region_id": 27,
+    "distance_km": 173.53
+  },
+  "DK14": {
+    "region_id": 27,
+    "distance_km": 172.54
+  },
+  "DK33": {
+    "region_id": 28,
+    "distance_km": 127.75
+  },
+  "DK46": {
+    "region_id": 28,
+    "distance_km": 174.48
+  },
+  "DK59": {
+    "region_id": 29,
+    "distance_km": 105.81
+  },
+  "DK63": {
+    "region_id": 29,
+    "distance_km": 73.62
+  },
+  "GBSL": {
+    "region_id": 63,
+    "distance_km": 222.33
+  },
+  "GBS8": {
+    "region_id": 64,
+    "distance_km": 104.05
+  },
+  "GBAL": {
+    "region_id": 72,
+    "distance_km": 248.02
+  },
+  "GBDA": {
+    "region_id": 72,
+    "distance_km": 193.29
+  },
+  "GBTW": {
+    "region_id": 58,
+    "distance_km": 226.42
+  },
+  "GBUB": {
+    "region_id": 58,
+    "distance_km": 225.86
+  },
+  "GBB7": {
+    "region_id": 64,
+    "distance_km": 134.77
+  },
+  "GBSM": {
+    "region_id": 72,
+    "distance_km": 206.89
+  },
+  "GBN2": {
+    "region_id": 72,
+    "distance_km": 231.27
+  },
+  "GBN8": {
+    "region_id": 72,
+    "distance_km": 224.06
+  },
+  "CH47": {
+    "region_id": 14,
+    "distance_km": 136.2
+  },
+  "AL53": {
+    "region_id": 76,
+    "distance_km": 97.43
+  },
+  "AL84": {
+    "region_id": 76,
+    "distance_km": 70.65
+  },
+  "AL74": {
+    "region_id": 76,
+    "distance_km": 168.03
+  },
+  "AL73": {
+    "region_id": 76,
+    "distance_km": 108.6
+  },
+  "AL86": {
+    "region_id": 76,
+    "distance_km": 89.14
+  },
+  "AL94": {
+    "region_id": 76,
+    "distance_km": 172.04
+  },
+  "LT78": {
+    "region_id": 33,
+    "distance_km": 117.46
+  },
+  "LT87": {
+    "region_id": 53,
+    "distance_km": 105.61
+  },
+  "MK22": {
+    "region_id": 74,
+    "distance_km": 167.69
+  },
+  "MK23": {
+    "region_id": 74,
+    "distance_km": 152.87
+  },
+  "MTBM": {
+    "region_id": 61,
+    "distance_km": 493.69
+  },
+  "MTMF": {
+    "region_id": 61,
+    "distance_km": 482.11
+  },
+  "MTZB": {
+    "region_id": 61,
+    "distance_km": 482.11
+  },
+  "NL79": {
+    "region_id": 34,
+    "distance_km": 85.63
+  },
+  "NL45": {
+    "region_id": 16,
+    "distance_km": 98.91
+  },
+  "NL42": {
+    "region_id": 16,
+    "distance_km": 15.85
+  },
+  "NO27": {
+    "region_id": 44,
+    "distance_km": 126.77
+  },
+  "NO34": {
+    "region_id": 44,
+    "distance_km": 66.14
+  },
+  "NO33": {
+    "region_id": 44,
+    "distance_km": 56.11
+  },
+  "NO65": {
+    "region_id": 66,
+    "distance_km": 69.67
+  },
+  "NO64": {
+    "region_id": 66,
+    "distance_km": 53.56
+  },
+  "NO62": {
+    "region_id": 66,
+    "distance_km": 29.22
+  },
+  "NO89": {
+    "region_id": 65,
+    "distance_km": 122.58
+  },
+  "NO00": {
+    "region_id": 44,
+    "distance_km": 91.95
+  },
+  "NO40": {
+    "region_id": 42,
+    "distance_km": 79.7
+  },
+  "NO41": {
+    "region_id": 42,
+    "distance_km": 51.39
+  },
+  "NO90": {
+    "region_id": 19,
+    "distance_km": 69.36
+  },
+  "NO94": {
+    "region_id": 19,
+    "distance_km": 89.8
+  },
+  "NO71": {
+    "region_id": 65,
+    "distance_km": 115.32
+  },
+  "NO25": {
+    "region_id": 67,
+    "distance_km": 145.44
+  },
+  "NL37": {
+    "region_id": 16,
+    "distance_km": 56.41
+  },
+  "NL70": {
+    "region_id": 16,
+    "distance_km": 102.8
+  },
+  "NL68": {
+    "region_id": 16,
+    "distance_km": 72.51
+  },
+  "NL18": {
+    "region_id": 16,
+    "distance_km": 83.06
+  },
+  "NL20": {
+    "region_id": 16,
+    "distance_km": 55.45
+  },
+  "RS12": {
+    "region_id": 36,
+    "distance_km": 140.17
+  },
+  "RS17": {
+    "region_id": 36,
+    "distance_km": 175.95
+  },
+  "RS25": {
+    "region_id": 77,
+    "distance_km": 123.96
+  },
+  "SE96": {
+    "region_id": 51,
+    "distance_km": 46.25
+  },
+  "SE67": {
+    "region_id": 45,
+    "distance_km": 154.51
+  },
+  "SE87": {
+    "region_id": 24,
+    "distance_km": 59.38
+  },
+  "UA25": {
+    "region_id": 94,
+    "distance_km": 175.79
+  },
+  "SI12": {
+    "region_id": 39,
+    "distance_km": 68.88
+  },
+  "SI14": {
+    "region_id": 39,
+    "distance_km": 91.85
+  },
+  "SI33": {
+    "region_id": 39,
+    "distance_km": 77.17
+  },
+  "SI65": {
+    "region_id": 39,
+    "distance_km": 57.31
+  },
+  "UA76": {
+    "region_id": 91,
+    "distance_km": 96.41
+  },
+  "UA46": {
+    "region_id": 91,
+    "distance_km": 60.25
+  },
+  "GBGY": {
+    "region_id": 58,
+    "distance_km": 59.41
+  },
+  "GBM3": {
+    "region_id": 64,
+    "distance_km": 44.81
+  },
+  "GBB1": {
+    "region_id": 64,
+    "distance_km": 160.53
+  },
+  "LT44": {
+    "region_id": 33,
+    "distance_km": 60.1
+  },
+  "LT45": {
+    "region_id": 33,
+    "distance_km": 60.1
+  },
+  "LT46": {
+    "region_id": 33,
+    "distance_km": 60.1
+  },
+  "SM47": {
+    "region_id": 62,
+    "distance_km": 153.02
+  },
+  "UA86": {
+    "region_id": 97,
+    "distance_km": 80.2
+  },
+  "UA29": {
+    "region_id": 91,
+    "distance_km": 160.04
+  },
+  "SI10": {
+    "region_id": 39,
+    "distance_km": 44.37
+  },
+  "SI25": {
+    "region_id": 39,
+    "distance_km": 143.62
+  },
+  "SI56": {
+    "region_id": 39,
+    "distance_km": 23.82
+  },
+  "SI95": {
+    "region_id": 84,
+    "distance_km": 143.97
+  },
+  "LT27": {
+    "region_id": 33,
+    "distance_km": 142.22
+  },
+  "NL23": {
+    "region_id": 16,
+    "distance_km": 26.95
+  },
+  "NO98": {
+    "region_id": 47,
+    "distance_km": 94.23
+  },
+  "NO76": {
+    "region_id": 65,
+    "distance_km": 82.71
+  },
+  "NO29": {
+    "region_id": 67,
+    "distance_km": 100.56
+  },
+  "NO47": {
+    "region_id": 44,
+    "distance_km": 156.44
+  },
+  "NL63": {
+    "region_id": 16,
+    "distance_km": 136.87
+  },
+  "GBE2": {
+    "region_id": 72,
+    "distance_km": 217.53
+  },
+  "GBE3": {
+    "region_id": 72,
+    "distance_km": 215.32
+  },
+  "GBE4": {
+    "region_id": 72,
+    "distance_km": 223.09
+  },
+  "GBE8": {
+    "region_id": 72,
+    "distance_km": 218.66
+  },
+  "GBW3": {
+    "region_id": 72,
+    "distance_km": 224.96
+  },
+  "GBW5": {
+    "region_id": 72,
+    "distance_km": 226.09
+  },
+  "GBB4": {
+    "region_id": 63,
+    "distance_km": 161.47
+  },
+  "AL85": {
+    "region_id": 76,
+    "distance_km": 77.4
+  },
+  "AL44": {
+    "region_id": 76,
+    "distance_km": 68.01
+  },
+  "HU58": {
+    "region_id": 77,
+    "distance_km": 130.91
+  },
+  "HU28": {
+    "region_id": 84,
+    "distance_km": 65.06
+  },
+  "HU27": {
+    "region_id": 85,
+    "distance_km": 177.87
+  },
+  "CH66": {
+    "region_id": 11,
+    "distance_km": 180.65
+  },
+  "CZ17": {
+    "region_id": 83,
+    "distance_km": 61.95
+  },
+  "CZ64": {
+    "region_id": 83,
+    "distance_km": 132.85
+  },
+  "FI03": {
+    "region_id": 31,
+    "distance_km": 101.14
+  },
+  "FI09": {
+    "region_id": 32,
+    "distance_km": 90.4
+  },
+  "FI34": {
+    "region_id": 54,
+    "distance_km": 90.5
+  },
+  "FI16": {
+    "region_id": 31,
+    "distance_km": 35.44
+  },
+  "FI48": {
+    "region_id": 31,
+    "distance_km": 69.76
+  },
+  "FI53": {
+    "region_id": 31,
+    "distance_km": 111.82
+  },
+  "FI51": {
+    "region_id": 30,
+    "distance_km": 111.8
+  },
+  "FI58": {
+    "region_id": 30,
+    "distance_km": 12.12
+  },
+  "FI75": {
+    "region_id": 50,
+    "distance_km": 99.46
+  },
+  "FI43": {
+    "region_id": 54,
+    "distance_km": 125.67
+  },
+  "GBM9": {
+    "region_id": 64,
+    "distance_km": 36.82
+  },
+  "GBL6": {
+    "region_id": 64,
+    "distance_km": 51.0
+  },
+  "GBM2": {
+    "region_id": 64,
+    "distance_km": 40.41
+  },
+  "GBG5": {
+    "region_id": 57,
+    "distance_km": 69.9
+  },
+  "BE61": {
+    "region_id": 73,
+    "distance_km": 115.86
+  },
+  "BE67": {
+    "region_id": 73,
+    "distance_km": 34.98
+  },
+  "BG98": {
+    "region_id": 75,
+    "distance_km": 88.62
+  },
+  "BE21": {
+    "region_id": 16,
+    "distance_km": 75.89
+  },
+  "BE11": {
+    "region_id": 16,
+    "distance_km": 118.61
+  },
+  "IT76": {
+    "region_id": 61,
+    "distance_km": 130.37
+  },
+  "DK27": {
+    "region_id": 28,
+    "distance_km": 165.0
+  },
+  "DK35": {
+    "region_id": 28,
+    "distance_km": 153.5
+  },
+  "DK69": {
+    "region_id": 29,
+    "distance_km": 83.34
+  },
+  "DK88": {
+    "region_id": 28,
+    "distance_km": 65.1
+  },
+  "DK77": {
+    "region_id": 28,
+    "distance_km": 124.16
+  },
+  "DK94": {
+    "region_id": 28,
+    "distance_km": 45.96
+  },
+  "DK26": {
+    "region_id": 28,
+    "distance_km": 174.15
+  },
+  "DK45": {
+    "region_id": 28,
+    "distance_km": 132.96
+  },
+  "DK41": {
+    "region_id": 29,
+    "distance_km": 153.48
+  },
+  "DK49": {
+    "region_id": 29,
+    "distance_km": 153.34
+  },
+  "DK55": {
+    "region_id": 29,
+    "distance_km": 45.56
+  },
+  "DK52": {
+    "region_id": 29,
+    "distance_km": 83.07
+  },
+  "DK65": {
+    "region_id": 29,
+    "distance_km": 34.17
+  },
+  "CH26": {
+    "region_id": 14,
+    "distance_km": 88.31
+  },
+  "CH24": {
+    "region_id": 14,
+    "distance_km": 68.83
+  },
+  "CY53": {
+    "region_id": 75,
+    "distance_km": 1033.35
+  },
+  "CY71": {
+    "region_id": 75,
+    "distance_km": 1022.89
+  },
+  "CY82": {
+    "region_id": 75,
+    "distance_km": 979.68
+  },
+  "LT37": {
+    "region_id": 33,
+    "distance_km": 128.03
+  },
+  "LT66": {
+    "region_id": 33,
+    "distance_km": 117.49
+  },
+  "LT47": {
+    "region_id": 33,
+    "distance_km": 60.1
+  },
+  "MTGS": {
+    "region_id": 61,
+    "distance_km": 482.98
+  },
+  "MTXJ": {
+    "region_id": 61,
+    "distance_km": 492.55
+  },
+  "MK10": {
+    "region_id": 76,
+    "distance_km": 180.13
+  },
+  "BE20": {
+    "region_id": 16,
+    "distance_km": 67.78
+  },
+  "BE24": {
+    "region_id": 16,
+    "distance_km": 89.97
+  },
+  "BE26": {
+    "region_id": 16,
+    "distance_km": 88.53
+  },
+  "BE45": {
+    "region_id": 73,
+    "distance_km": 108.11
+  },
+  "HU59": {
+    "region_id": 77,
+    "distance_km": 152.68
+  },
+  "HU62": {
+    "region_id": 84,
+    "distance_km": 174.32
+  },
+  "HU98": {
+    "region_id": 84,
+    "distance_km": 89.71
+  },
+  "MK63": {
+    "region_id": 76,
+    "distance_km": 104.92
+  },
+  "MTKM": {
+    "region_id": 61,
+    "distance_km": 485.0
+  },
+  "MTGX": {
+    "region_id": 61,
+    "distance_km": 497.53
+  },
+  "MTIK": {
+    "region_id": 61,
+    "distance_km": 492.39
+  },
+  "MTMS": {
+    "region_id": 61,
+    "distance_km": 492.79
+  },
+  "MTIS": {
+    "region_id": 61,
+    "distance_km": 493.06
+  },
+  "MTSG": {
+    "region_id": 61,
+    "distance_km": 491.94
+  },
+  "LT52": {
+    "region_id": 33,
+    "distance_km": 60.1
+  },
+  "GBB3": {
+    "region_id": 64,
+    "distance_km": 159.48
+  },
+  "GBS2": {
+    "region_id": 64,
+    "distance_km": 81.43
+  },
+  "GBM7": {
+    "region_id": 64,
+    "distance_km": 37.27
+  },
+  "GBL4": {
+    "region_id": 64,
+    "distance_km": 35.5
+  },
+  "AT11": {
+    "region_id": 84,
+    "distance_km": 99.38
+  },
+  "CY70": {
+    "region_id": 75,
+    "distance_km": 1022.96
+  },
+  "CY76": {
+    "region_id": 75,
+    "distance_km": 1011.17
+  },
+  "CY11": {
+    "region_id": 75,
+    "distance_km": 990.5
+  },
+  "CY80": {
+    "region_id": 75,
+    "distance_km": 982.58
+  },
+  "DK90": {
+    "region_id": 28,
+    "distance_km": 44.04
+  },
+  "DK98": {
+    "region_id": 68,
+    "distance_km": 43.74
+  },
+  "DK47": {
+    "region_id": 29,
+    "distance_km": 188.03
+  },
+  "DK56": {
+    "region_id": 29,
+    "distance_km": 66.09
+  },
+  "DK71": {
+    "region_id": 29,
+    "distance_km": 15.57
+  },
+  "FI26": {
+    "region_id": 32,
+    "distance_km": 91.03
+  },
+  "FI56": {
+    "region_id": 30,
+    "distance_km": 112.16
+  },
+  "BG65": {
+    "region_id": 75,
+    "distance_km": 53.35
+  },
+  "EE12": {
+    "region_id": 32,
+    "distance_km": 161.52
+  },
+  "EE31": {
+    "region_id": 31,
+    "distance_km": 194.13
+  },
+  "EE51": {
+    "region_id": 80,
+    "distance_km": 88.62
+  },
+  "ADAD": {
+    "region_id": 6,
+    "distance_km": 143.72
+  },
+  "NL95": {
+    "region_id": 34,
+    "distance_km": 45.56
+  },
+  "UA18": {
+    "region_id": 93,
+    "distance_km": 188.92
+  },
+  "CZ70": {
+    "region_id": 78,
+    "distance_km": 82.8
+  },
+  "CZ31": {
+    "region_id": 38,
+    "distance_km": 114.15
+  },
+  "LT63": {
+    "region_id": 33,
+    "distance_km": 89.25
+  },
+  "DK40": {
+    "region_id": 28,
+    "distance_km": 146.03
+  },
+  "DK37": {
+    "region_id": 27,
+    "distance_km": 171.8
+  },
+  "DK79": {
+    "region_id": 28,
+    "distance_km": 105.84
+  },
+  "DK57": {
+    "region_id": 29,
+    "distance_km": 103.02
+  },
+  "DK58": {
+    "region_id": 29,
+    "distance_km": 102.92
+  },
+  "DK62": {
+    "region_id": 29,
+    "distance_km": 62.2
+  },
+  "HU55": {
+    "region_id": 85,
+    "distance_km": 173.39
+  },
+  "HU66": {
+    "region_id": 77,
+    "distance_km": 153.12
+  },
+  "GBJE": {
+    "region_id": 12,
+    "distance_km": 40.26
+  },
+  "FI77": {
+    "region_id": 30,
+    "distance_km": 88.99
+  },
+  "AL43": {
+    "region_id": 76,
+    "distance_km": 69.82
+  },
+  "LT26": {
+    "region_id": 33,
+    "distance_km": 109.74
+  },
+  "MK62": {
+    "region_id": 76,
+    "distance_km": 115.97
+  },
+  "FI18": {
+    "region_id": 31,
+    "distance_km": 28.37
+  },
+  "FI57": {
+    "region_id": 30,
+    "distance_km": 57.66
+  },
+  "BG80": {
+    "region_id": 75,
+    "distance_km": 78.5
+  },
+  "BG13": {
+    "region_id": 36,
+    "distance_km": 129.81
+  },
+  "BG16": {
+    "region_id": 36,
+    "distance_km": 141.05
+  },
+  "CH22": {
+    "region_id": 14,
+    "distance_km": 75.87
+  },
+  "CZ71": {
+    "region_id": 78,
+    "distance_km": 72.83
+  },
+  "CY93": {
+    "region_id": 75,
+    "distance_km": 970.64
+  },
+  "LT51": {
+    "region_id": 33,
+    "distance_km": 60.1
+  },
+  "AL54": {
+    "region_id": 76,
+    "distance_km": 134.96
+  },
+  "AL45": {
+    "region_id": 76,
+    "distance_km": 28.05
+  },
+  "GBW6": {
+    "region_id": 72,
+    "distance_km": 221.23
+  },
+  "GBW8": {
+    "region_id": 72,
+    "distance_km": 220.57
+  },
+  "MK75": {
+    "region_id": 76,
+    "distance_km": 164.38
+  },
+  "MTGR": {
+    "region_id": 61,
+    "distance_km": 483.33
+  },
+  "MTXL": {
+    "region_id": 61,
+    "distance_km": 486.61
+  },
+  "DK29": {
+    "region_id": 28,
+    "distance_km": 158.1
+  },
+  "DK32": {
+    "region_id": 28,
+    "distance_km": 134.64
+  },
+  "DK76": {
+    "region_id": 29,
+    "distance_km": 111.89
+  },
+  "DK75": {
+    "region_id": 29,
+    "distance_km": 105.68
+  },
+  "DK95": {
+    "region_id": 28,
+    "distance_km": 29.15
+  },
+  "DK70": {
+    "region_id": 29,
+    "distance_km": 32.69
+  },
+  "HU69": {
+    "region_id": 77,
+    "distance_km": 122.59
+  },
+  "GBL7": {
+    "region_id": 64,
+    "distance_km": 57.14
+  },
+  "GBM1": {
+    "region_id": 64,
+    "distance_km": 40.41
+  },
+  "BG10": {
+    "region_id": 36,
+    "distance_km": 132.74
+  },
+  "MTGH": {
+    "region_id": 61,
+    "distance_km": 490.93
+  },
+  "MTSW": {
+    "region_id": 61,
+    "distance_km": 490.74
+  },
+  "LT49": {
+    "region_id": 33,
+    "distance_km": 60.1
+  },
+  "SI26": {
+    "region_id": 39,
+    "distance_km": 143.62
+  },
+  "SI36": {
+    "region_id": 39,
+    "distance_km": 104.6
+  },
+  "DK28": {
+    "region_id": 27,
+    "distance_km": 166.16
+  },
+  "DK74": {
+    "region_id": 29,
+    "distance_km": 67.08
+  },
+  "DK78": {
+    "region_id": 28,
+    "distance_km": 89.29
+  },
+  "DK50": {
+    "region_id": 29,
+    "distance_km": 74.76
+  },
+  "DK64": {
+    "region_id": 29,
+    "distance_km": 67.14
+  },
+  "EE85": {
+    "region_id": 80,
+    "distance_km": 131.97
+  },
+  "GBM4": {
+    "region_id": 64,
+    "distance_km": 41.48
+  },
+  "EE29": {
+    "region_id": 31,
+    "distance_km": 198.65
+  },
+  "AT13": {
+    "region_id": 84,
+    "distance_km": 84.65
+  },
+  "HU68": {
+    "region_id": 77,
+    "distance_km": 122.8
+  },
+  "LT36": {
+    "region_id": 33,
+    "distance_km": 128.03
+  },
+  "GBW9": {
+    "region_id": 72,
+    "distance_km": 222.8
+  },
+  "GBB5": {
+    "region_id": 63,
+    "distance_km": 164.02
+  },
+  "GBE9": {
+    "region_id": 72,
+    "distance_km": 217.27
+  },
+  "AT10": {
+    "region_id": 84,
+    "distance_km": 97.11
+  },
+  "BE12": {
+    "region_id": 16,
+    "distance_km": 118.88
+  },
+  "LT93": {
+    "region_id": 33,
+    "distance_km": 131.56
+  },
+  "MTAT": {
+    "region_id": 61,
+    "distance_km": 494.95
+  },
+  "DK22": {
+    "region_id": 27,
+    "distance_km": 173.51
+  },
+  "DK30": {
+    "region_id": 28,
+    "distance_km": 148.27
+  },
+  "DK83": {
+    "region_id": 29,
+    "distance_km": 91.55
+  },
+  "DK73": {
+    "region_id": 29,
+    "distance_km": 52.78
+  },
+  "DK53": {
+    "region_id": 29,
+    "distance_km": 89.75
+  },
+  "SI60": {
+    "region_id": 39,
+    "distance_km": 57.35
+  },
+  "SI90": {
+    "region_id": 84,
+    "distance_km": 144.52
+  },
+  "GBE6": {
+    "region_id": 72,
+    "distance_km": 212.47
+  },
+  "GBW7": {
+    "region_id": 72,
+    "distance_km": 228.31
+  },
+  "AL46": {
+    "region_id": 76,
+    "distance_km": 36.64
+  },
+  "GBM6": {
+    "region_id": 64,
+    "distance_km": 37.9
+  },
+  "MTMT": {
+    "region_id": 61,
+    "distance_km": 496.04
+  },
+  "MTSL": {
+    "region_id": 61,
+    "distance_km": 485.47
+  },
+  "MTVL": {
+    "region_id": 61,
+    "distance_km": 492.06
+  },
+  "SI20": {
+    "region_id": 39,
+    "distance_km": 143.62
+  },
+  "SI50": {
+    "region_id": 39,
+    "distance_km": 23.83
+  },
+  "DK21": {
+    "region_id": 27,
+    "distance_km": 171.59
+  },
+  "DK31": {
+    "region_id": 28,
+    "distance_km": 149.59
+  },
+  "DK34": {
+    "region_id": 28,
+    "distance_km": 153.14
+  },
+  "DK08": {
+    "region_id": 28,
+    "distance_km": 168.43
+  },
+  "MTBB": {
+    "region_id": 61,
+    "distance_km": 499.88
+  },
+  "MTZR": {
+    "region_id": 61,
+    "distance_km": 500.92
+  },
+  "AL15": {
+    "region_id": 76,
+    "distance_km": 28.03
+  },
+  "BE93": {
+    "region_id": 16,
+    "distance_km": 117.19
+  },
+  "BG40": {
+    "region_id": 75,
+    "distance_km": 157.34
+  },
+  "VA00": {
+    "region_id": 62,
+    "distance_km": 83.73
+  },
+  "CY13": {
+    "region_id": 75,
+    "distance_km": 1014.81
+  },
+  "DK24": {
+    "region_id": 27,
+    "distance_km": 177.48
+  },
+  "DK92": {
+    "region_id": 28,
+    "distance_km": 39.8
+  },
+  "GBM5": {
+    "region_id": 64,
+    "distance_km": 39.71
+  },
+  "GBN7": {
+    "region_id": 72,
+    "distance_km": 221.32
+  },
+  "EE19": {
+    "region_id": 32,
+    "distance_km": 162.79
+  },
+  "CY83": {
+    "region_id": 75,
+    "distance_km": 987.16
+  },
+  "MK70": {
+    "region_id": 76,
+    "distance_km": 165.06
+  },
+  "AT12": {
+    "region_id": 84,
+    "distance_km": 97.54
+  },
+  "LT00": {
+    "region_id": 53,
+    "distance_km": 137.54
+  },
+  "LT94": {
+    "region_id": 33,
+    "distance_km": 148.07
+  },
+  "SI35": {
+    "region_id": 39,
+    "distance_km": 97.39
+  },
+  "MTST": {
+    "region_id": 61,
+    "distance_km": 490.67
+  },
+  "DK20": {
+    "region_id": 27,
+    "distance_km": 175.95
+  },
+  "AL18": {
+    "region_id": 76,
+    "distance_km": 41.99
+  },
+  "GBL8": {
+    "region_id": 64,
+    "distance_km": 51.69
+  },
+  "MTBK": {
+    "region_id": 61,
+    "distance_km": 493.45
+  },
+  "MTGD": {
+    "region_id": 61,
+    "distance_km": 497.28
+  },
+  "MTKK": {
+    "region_id": 61,
+    "distance_km": 498.56
+  },
+  "SI45": {
+    "region_id": 39,
+    "distance_km": 39.27
+  },
+  "SI66": {
+    "region_id": 39,
+    "distance_km": 57.31
+  },
+  "GBG2": {
+    "region_id": 57,
+    "distance_km": 67.92
+  },
+  "MTDG": {
+    "region_id": 61,
+    "distance_km": 499.69
+  },
+  "MTMG": {
+    "region_id": 61,
+    "distance_km": 493.95
+  },
+  "MTPB": {
+    "region_id": 61,
+    "distance_km": 489.6
+  },
+  "MTSN": {
+    "region_id": 61,
+    "distance_km": 486.44
+  },
+  "SI80": {
+    "region_id": 39,
+    "distance_km": 100.99
+  },
+  "CY92": {
+    "region_id": 75,
+    "distance_km": 966.62
+  },
+  "GBE5": {
+    "region_id": 72,
+    "distance_km": 219.82
+  },
+  "LT31": {
+    "region_id": 88,
+    "distance_km": 191.31
+  },
+  "MK73": {
+    "region_id": 76,
+    "distance_km": 148.8
+  },
+  "MTPL": {
+    "region_id": 61,
+    "distance_km": 494.85
+  },
+  "MTQR": {
+    "region_id": 61,
+    "distance_km": 495.32
+  },
+  "MTVC": {
+    "region_id": 61,
+    "distance_km": 484.43
+  },
+  "MTTX": {
+    "region_id": 61,
+    "distance_km": 495.4
+  },
+  "DK09": {
+    "region_id": 28,
+    "distance_km": 56.45
+  },
+  "GBN4": {
+    "region_id": 72,
+    "distance_km": 222.43
+  },
+  "MTSC": {
+    "region_id": 61,
+    "distance_km": 492.28
+  },
+  "MTRB": {
+    "region_id": 61,
+    "distance_km": 496.86
+  },
+  "MTXR": {
+    "region_id": 61,
+    "distance_km": 482.72
+  },
+  "MTXW": {
+    "region_id": 61,
+    "distance_km": 485.08
+  },
+  "FR98": {
+    "region_id": 57,
+    "distance_km": 9965.58
+  },
+  "GBS5": {
+    "region_id": 64,
+    "distance_km": 79.03
+  },
+  "UA91": {
+    "region_id": 97,
+    "distance_km": 87.07
+  },
+  "SI30": {
+    "region_id": 39,
+    "distance_km": 53.11
+  },
+  "MTGZ": {
+    "region_id": 61,
+    "distance_km": 491.81
+  },
+  "MTPT": {
+    "region_id": 61,
+    "distance_km": 493.17
+  },
+  "MTXB": {
+    "region_id": 61,
+    "distance_km": 492.38
+  },
+  "MTBZ": {
+    "region_id": 61,
+    "distance_km": 493.79
+  },
+  "GBN6": {
+    "region_id": 72,
+    "distance_km": 224.45
+  },
+  "BG90": {
+    "region_id": 75,
+    "distance_km": 149.75
+  },
+  "DK61": {
+    "region_id": 29,
+    "distance_km": 38.52
+  },
+  "LT50": {
+    "region_id": 33,
+    "distance_km": 60.1
+  },
+  "CY90": {
+    "region_id": 75,
+    "distance_km": 973.36
+  },
+  "GBM8": {
+    "region_id": 64,
+    "distance_km": 38.55
+  },
+  "MK60": {
+    "region_id": 76,
+    "distance_km": 120.48
+  },
+  "SI85": {
+    "region_id": 39,
+    "distance_km": 99.42
+  },
+  "SI96": {
+    "region_id": 84,
+    "distance_km": 143.97
+  },
+  "MTFN": {
+    "region_id": 61,
+    "distance_km": 485.42
+  },
+  "DK51": {
+    "region_id": 29,
+    "distance_km": 74.7
+  },
+  "DK23": {
+    "region_id": 27,
+    "distance_km": 174.07
+  },
+  "DK25": {
+    "region_id": 28,
+    "distance_km": 177.07
+  },
+  "MK65": {
+    "region_id": 76,
+    "distance_km": 139.03
+  },
+  "MTFR": {
+    "region_id": 61,
+    "distance_km": 492.98
+  },
+  "MTMR": {
+    "region_id": 61,
+    "distance_km": 494.92
+  },
+  "MTSF": {
+    "region_id": 61,
+    "distance_km": 499.37
+  },
+  "SI16": {
+    "region_id": 39,
+    "distance_km": 44.37
+  },
+  "GBL9": {
+    "region_id": 64,
+    "distance_km": 51.67
+  },
+  "GBN9": {
+    "region_id": 72,
+    "distance_km": 225.41
+  },
+  "CY63": {
+    "region_id": 75,
+    "distance_km": 1026.05
+  },
+  "CY33": {
+    "region_id": 75,
+    "distance_km": 1023.98
+  },
+  "MK20": {
+    "region_id": 74,
+    "distance_km": 164.14
+  },
+  "MTLQ": {
+    "region_id": 61,
+    "distance_km": 496.94
+  },
+  "MTML": {
+    "region_id": 61,
+    "distance_km": 490.22
+  },
+  "MTSP": {
+    "region_id": 61,
+    "distance_km": 491.05
+  },
+  "MTSV": {
+    "region_id": 61,
+    "distance_km": 493.84
+  },
+  "MTKC": {
+    "region_id": 61,
+    "distance_km": 485.38
+  },
+  "MTMX": {
+    "region_id": 61,
+    "distance_km": 486.61
+  },
+  "SI86": {
+    "region_id": 39,
+    "distance_km": 99.42
+  },
+  "DK80": {
+    "region_id": 28,
+    "distance_km": 69.64
+  },
+  "DK81": {
+    "region_id": 28,
+    "distance_km": 69.2
+  },
+  "GBG9": {
+    "region_id": 57,
+    "distance_km": 67.65
+  },
+  "MTFG": {
+    "region_id": 61,
+    "distance_km": 494.56
+  },
+  "MTMD": {
+    "region_id": 61,
+    "distance_km": 496.17
+  },
+  "MTZT": {
+    "region_id": 61,
+    "distance_km": 495.81
+  },
+  "MTNX": {
+    "region_id": 61,
+    "distance_km": 490.39
+  },
+  "DK91": {
+    "region_id": 28,
+    "distance_km": 44.48
+  },
+  "MTMQ": {
+    "region_id": 61,
+    "distance_km": 498.92
+  },
+  "MTQL": {
+    "region_id": 61,
+    "distance_km": 482.94
+  },
+  "MTLJ": {
+    "region_id": 61,
+    "distance_km": 493.64
+  },
+  "BG12": {
+    "region_id": 36,
+    "distance_km": 121.34
+  }
+}

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Metod Sortowania</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="p-8 bg-gray-50">
+    <div class="max-w-4xl mx-auto">
+        <h1 class="text-3xl font-bold mb-6">Test Metod Sortowania Tras</h1>
+        
+        <div class="mb-6">
+            <label class="block text-sm font-medium mb-2">Wybierz metodę sortowania:</label>
+            <select id="method-select" class="border border-gray-300 rounded px-4 py-2">
+                <option value="lcb">LCB - Lower Confidence Bound</option>
+                <option value="weighted">Wyważona średnia</option>
+                <option value="opportunities">Opportunities Score</option>
+                <option value="bayesian">Bayesowska</option>
+            </select>
+            <button onclick="runTest()" class="ml-4 bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">
+                Przetestuj
+            </button>
+        </div>
+
+        <div id="results" class="space-y-4"></div>
+    </div>
+
+    <script>
+        // Przykładowe dane tras
+        const testRoutes = [
+            { from: 'DE-01', to: 'PL-00', avgPrice: 2.50, offers: 500 },
+            { from: 'DE-02', to: 'PL-01', avgPrice: 2.80, offers: 10 },
+            { from: 'DE-03', to: 'PL-02', avgPrice: 2.20, offers: 200 },
+            { from: 'DE-04', to: 'PL-03', avgPrice: 2.70, offers: 50 },
+            { from: 'DE-05', to: 'PL-04', avgPrice: 2.60, offers: 5 },
+            { from: 'DE-06', to: 'PL-05', avgPrice: 2.00, offers: 1000 },
+            { from: 'DE-07', to: 'PL-06', avgPrice: 2.90, offers: 2 },
+            { from: 'DE-08', to: 'PL-07', avgPrice: 2.40, offers: 300 },
+        ];
+
+        function calculateSortScore(route, method, globalStats = {}) {
+            const price = route.avgPrice;
+            const count = route.offers;
+            
+            switch(method) {
+                case 'lcb':
+                    const k = 1.5;
+                    const estimatedStd = price * 0.2;
+                    const penalty = count > 0 ? (k * estimatedStd / Math.sqrt(count)) : price;
+                    return price - penalty;
+                    
+                case 'weighted':
+                    const saturationThreshold = 500;
+                    const weight = Math.min(count / saturationThreshold, 1.0);
+                    return price * weight;
+                    
+                case 'opportunities':
+                    return price * Math.log(1 + count);
+                    
+                case 'bayesian':
+                    const m = 50;
+                    const prior = globalStats.globalAvg || price;
+                    return (count * price + m * prior) / (count + m);
+                    
+                default:
+                    return price;
+            }
+        }
+
+        function runTest() {
+            const method = document.getElementById('method-select').value;
+            
+            // Oblicz globalną średnią dla metody bayesian
+            let globalStats = {};
+            if (method === 'bayesian') {
+                const totalPrice = testRoutes.reduce((sum, r) => sum + r.avgPrice, 0);
+                globalStats.globalAvg = totalPrice / testRoutes.length;
+            }
+            
+            // Dodaj wskaźniki
+            const routesWithScore = testRoutes.map(route => ({
+                ...route,
+                sortScore: calculateSortScore(route, method, globalStats)
+            }));
+            
+            // Sortuj
+            const sorted = routesWithScore.sort((a, b) => b.sortScore - a.sortScore);
+            
+            // Wyświetl wyniki
+            const resultsDiv = document.getElementById('results');
+            resultsDiv.innerHTML = `
+                <div class="bg-white rounded-lg shadow p-6">
+                    <h2 class="text-xl font-bold mb-4">Wyniki sortowania: ${method.toUpperCase()}</h2>
+                    ${method === 'bayesian' ? `<p class="text-sm text-gray-600 mb-4">Globalna średnia: ${globalStats.globalAvg.toFixed(2)}€</p>` : ''}
+                    <table class="w-full text-sm">
+                        <thead class="bg-gray-100">
+                            <tr>
+                                <th class="px-3 py-2 text-left">Poz.</th>
+                                <th class="px-3 py-2 text-left">Trasa</th>
+                                <th class="px-3 py-2 text-right">Cena avg</th>
+                                <th class="px-3 py-2 text-right">Oferty</th>
+                                <th class="px-3 py-2 text-right">Wskaźnik</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            ${sorted.map((route, idx) => `
+                                <tr class="border-b hover:bg-gray-50">
+                                    <td class="px-3 py-2 font-bold">${idx + 1}</td>
+                                    <td class="px-3 py-2">${route.from} → ${route.to}</td>
+                                    <td class="px-3 py-2 text-right">${route.avgPrice.toFixed(2)}€</td>
+                                    <td class="px-3 py-2 text-right">${route.offers}</td>
+                                    <td class="px-3 py-2 text-right font-mono text-blue-600">${route.sortScore.toFixed(3)}</td>
+                                </tr>
+                            `).join('')}
+                        </tbody>
+                    </table>
+                </div>
+            `;
+        }
+
+        // Uruchom test przy ładowaniu strony
+        runTest();
+    </script>
+</body>
+</html>

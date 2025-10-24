@@ -1,0 +1,72 @@
+# Node modules
+node_modules/
+package-lock.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+
+# Pliki tymczasowe
+*.tmp
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+
+# Pliki CSV z danymi źródłowymi (duże pliki)
+*.csv
+raport_*.csv
+Offers*.csv
+
+# Duże pliki GeoJSON (jeśli nie są potrzebne)
+geonames-postal-code.geojson
+hexagonal_grid.geojson
+
+# Pliki obrazów (duże)
+*.png
+*.zip
+
+# Pliki pomocnicze (skrypty do przetwarzania danych)
+apply_manual_changes.py
+check_*.py
+clean_data.py
+count_hexagons.py
+debug_*.py
+filter_geojson.py
+find_missing_data.py
+generate_*.py
+geocode_locations.py
+inspect_feature.py
+map_generator.py
+map_postal_codes_to_regions.py
+process_*.py
+reduce_to_two_digit_codes.py
+test_*.py
+trim_properties.py
+update_postal_codes.py
+visualize_grid.py
+prepare_deploy.py
+
+# Pliki Natural Earth
+ne_110m_*
+
+# README i dokumentacja (opcjonalnie)
+PLIKI_DO_WYSLANIA.txt
+
+# Centrum transportowe
+*_centers.csv
+*_centers_cleaned.csv
+special_locations.json
+transport-rates-dashboard-prototype.tsx

@@ -1,0 +1,4628 @@
+{
+    "1": {
+        "11": {
+            "avg": 0.97,
+            "count": 2,
+            "incomplete": false
+        },
+        "12": {
+            "avg": 0.97,
+            "count": 22,
+            "incomplete": false
+        }
+    },
+    "3": {
+        "84": {
+            "avg": 0.25,
+            "count": 3,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 0.26,
+            "count": 2,
+            "incomplete": false
+        }
+    },
+    "6": {
+        "1": {
+            "avg": 1.04,
+            "count": 5,
+            "incomplete": false
+        },
+        "3": {
+            "avg": 0.84,
+            "count": 2,
+            "incomplete": false
+        },
+        "11": {
+            "avg": 1.37,
+            "count": 11,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 0.29,
+            "count": 1,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 1.06,
+            "count": 4,
+            "incomplete": false
+        },
+        "37": {
+            "avg": 0.51,
+            "count": 6,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 0.55,
+            "count": 12,
+            "incomplete": false
+        },
+        "40": {
+            "avg": 0.14,
+            "count": 4,
+            "incomplete": false
+        },
+        "70": {
+            "avg": 0.96,
+            "count": 5,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 1.05,
+            "count": 20,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 1.06,
+            "count": 1,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 0.36,
+            "count": 29,
+            "incomplete": false
+        },
+        "79": {
+            "avg": 0.3,
+            "count": 9,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.42,
+            "count": 12,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 0.44,
+            "count": 28,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 0.16,
+            "count": 6,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 0.51,
+            "count": 6,
+            "incomplete": false
+        }
+    },
+    "7": {
+        "8": {
+            "avg": 1.28,
+            "count": 25,
+            "incomplete": false
+        },
+        "9": {
+            "avg": 1.64,
+            "count": 19,
+            "incomplete": false
+        },
+        "60": {
+            "avg": 0.83,
+            "count": 9,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 1.22,
+            "count": 18,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 1.01,
+            "count": 2,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.11,
+            "count": 5,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 0.11,
+            "count": 1,
+            "incomplete": false
+        }
+    },
+    "8": {
+        "7": {
+            "avg": 1.29,
+            "count": 12,
+            "incomplete": false
+        },
+        "9": {
+            "avg": 1.38,
+            "count": 31,
+            "incomplete": false
+        },
+        "13": {
+            "avg": 1.22,
+            "count": 5,
+            "incomplete": false
+        },
+        "14": {
+            "avg": 1.7,
+            "count": 38,
+            "incomplete": false
+        },
+        "15": {
+            "avg": 1.77,
+            "count": 28,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 0.81,
+            "count": 80,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 1.17,
+            "count": 12,
+            "incomplete": false
+        },
+        "37": {
+            "avg": 0.81,
+            "count": 81,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 0.62,
+            "count": 16,
+            "incomplete": false
+        },
+        "60": {
+            "avg": 1.06,
+            "count": 4,
+            "incomplete": false
+        },
+        "62": {
+            "avg": 1.06,
+            "count": 4,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 0.73,
+            "count": 2,
+            "incomplete": false
+        }
+    },
+    "9": {
+        "3": {
+            "avg": 1.4,
+            "count": 8,
+            "incomplete": false
+        },
+        "7": {
+            "avg": 4.22,
+            "count": 3,
+            "incomplete": false
+        },
+        "8": {
+            "avg": 2.42,
+            "count": 20,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 0.67,
+            "count": 1,
+            "incomplete": false
+        },
+        "17": {
+            "avg": 0.27,
+            "count": 1,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 0.67,
+            "count": 1,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 0.35,
+            "count": 3,
+            "incomplete": false
+        },
+        "43": {
+            "avg": 1.41,
+            "count": 8,
+            "incomplete": false
+        },
+        "52": {
+            "avg": 0.64,
+            "count": 3,
+            "incomplete": false
+        },
+        "62": {
+            "avg": 1.43,
+            "count": 2,
+            "incomplete": false
+        },
+        "63": {
+            "avg": 0.77,
+            "count": 3,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 0.99,
+            "count": 12,
+            "incomplete": false
+        },
+        "75": {
+            "avg": 0.64,
+            "count": 3,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 0.5,
+            "count": 1,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 0.73,
+            "count": 1,
+            "incomplete": false
+        }
+    },
+    "11": {
+        "1": {
+            "avg": 1.01,
+            "count": 4,
+            "incomplete": false
+        },
+        "3": {
+            "avg": 1.17,
+            "count": 60,
+            "incomplete": false
+        },
+        "6": {
+            "avg": 1.19,
+            "count": 88,
+            "incomplete": false
+        },
+        "7": {
+            "avg": 1.18,
+            "count": 42,
+            "incomplete": false
+        },
+        "8": {
+            "avg": 1.95,
+            "count": 99,
+            "incomplete": false
+        },
+        "9": {
+            "avg": 1.26,
+            "count": 86,
+            "incomplete": false
+        },
+        "13": {
+            "avg": 1.6,
+            "count": 4,
+            "incomplete": false
+        },
+        "14": {
+            "avg": 2.43,
+            "count": 122,
+            "incomplete": false
+        },
+        "15": {
+            "avg": 1.6,
+            "count": 3,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 1.09,
+            "count": 383,
+            "incomplete": false
+        },
+        "27": {
+            "avg": 0.0,
+            "count": 2,
+            "incomplete": false
+        },
+        "28": {
+            "avg": 0.0,
+            "count": 9,
+            "incomplete": false
+        },
+        "33": {
+            "avg": 1.16,
+            "count": 16,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 1.25,
+            "count": 774,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 1.69,
+            "count": 930,
+            "incomplete": false
+        },
+        "36": {
+            "avg": 1.57,
+            "count": 17,
+            "incomplete": false
+        },
+        "37": {
+            "avg": 1.01,
+            "count": 455,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 1.51,
+            "count": 832,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 1.02,
+            "count": 251,
+            "incomplete": false
+        },
+        "43": {
+            "avg": 1.48,
+            "count": 28,
+            "incomplete": false
+        },
+        "58": {
+            "avg": 2.27,
+            "count": 63,
+            "incomplete": false
+        },
+        "60": {
+            "avg": 1.76,
+            "count": 139,
+            "incomplete": false
+        },
+        "61": {
+            "avg": 1.34,
+            "count": 3,
+            "incomplete": false
+        },
+        "62": {
+            "avg": 1.4,
+            "count": 70,
+            "incomplete": false
+        },
+        "64": {
+            "avg": 1.72,
+            "count": 11,
+            "incomplete": false
+        },
+        "69": {
+            "avg": 1.1,
+            "count": 23,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 1.48,
+            "count": 168,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 1.58,
+            "count": 526,
+            "incomplete": false
+        },
+        "74": {
+            "avg": 1.54,
+            "count": 37,
+            "incomplete": false
+        },
+        "75": {
+            "avg": 1.4,
+            "count": 33,
+            "incomplete": false
+        },
+        "76": {
+            "avg": 1.61,
+            "count": 3,
+            "incomplete": false
+        },
+        "77": {
+            "avg": 0.5,
+            "count": 10,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 0.61,
+            "count": 340,
+            "incomplete": false
+        },
+        "79": {
+            "avg": 0.47,
+            "count": 15,
+            "incomplete": false
+        },
+        "82": {
+            "avg": 1.05,
+            "count": 25,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.84,
+            "count": 750,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 0.44,
+            "count": 292,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 0.46,
+            "count": 190,
+            "incomplete": false
+        },
+        "86": {
+            "avg": 1.0,
+            "count": 17,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 1.03,
+            "count": 37,
+            "incomplete": false
+        }
+    },
+    "12": {
+        "14": {
+            "avg": 1.36,
+            "count": 14,
+            "incomplete": false
+        },
+        "15": {
+            "avg": 1.36,
+            "count": 14,
+            "incomplete": false
+        },
+        "64": {
+            "avg": 1.15,
+            "count": 1,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 0.67,
+            "count": 34,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.67,
+            "count": 23,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 0.67,
+            "count": 26,
+            "incomplete": false
+        }
+    },
+    "13": {
+        "8": {
+            "avg": 1.09,
+            "count": 279,
+            "incomplete": false
+        },
+        "9": {
+            "avg": 1.14,
+            "count": 10,
+            "incomplete": false
+        },
+        "11": {
+            "avg": 1.22,
+            "count": 1,
+            "incomplete": false
+        },
+        "12": {
+            "avg": 1.78,
+            "count": 15,
+            "incomplete": false
+        },
+        "14": {
+            "avg": 1.24,
+            "count": 9,
+            "incomplete": false
+        },
+        "15": {
+            "avg": 1.6,
+            "count": 7,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 0.57,
+            "count": 12,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 0.57,
+            "count": 39,
+            "incomplete": false
+        },
+        "58": {
+            "avg": 1.39,
+            "count": 3,
+            "incomplete": false
+        },
+        "63": {
+            "avg": 1.25,
+            "count": 2,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 1.67,
+            "count": 24,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 0.55,
+            "count": 76,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 0.67,
+            "count": 16,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.69,
+            "count": 22,
+            "incomplete": false
+        }
+    },
+    "14": {
+        "8": {
+            "avg": 1.5,
+            "count": 14,
+            "incomplete": false
+        },
+        "9": {
+            "avg": 1.39,
+            "count": 70,
+            "incomplete": false
+        },
+        "11": {
+            "avg": 2.89,
+            "count": 36,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 0.81,
+            "count": 51,
+            "incomplete": false
+        },
+        "28": {
+            "avg": 0.81,
+            "count": 1,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 1.03,
+            "count": 117,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 0.88,
+            "count": 223,
+            "incomplete": false
+        },
+        "36": {
+            "avg": 2.08,
+            "count": 2,
+            "incomplete": false
+        },
+        "37": {
+            "avg": 0.75,
+            "count": 57,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 0.86,
+            "count": 65,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 0.86,
+            "count": 15,
+            "incomplete": false
+        },
+        "43": {
+            "avg": 1.41,
+            "count": 12,
+            "incomplete": false
+        },
+        "59": {
+            "avg": 1.41,
+            "count": 21,
+            "incomplete": false
+        },
+        "60": {
+            "avg": 2.41,
+            "count": 12,
+            "incomplete": false
+        },
+        "61": {
+            "avg": 1.24,
+            "count": 4,
+            "incomplete": false
+        },
+        "62": {
+            "avg": 1.24,
+            "count": 4,
+            "incomplete": false
+        },
+        "63": {
+            "avg": 2.27,
+            "count": 3,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 0.71,
+            "count": 282,
+            "incomplete": false
+        },
+        "74": {
+            "avg": 1.65,
+            "count": 6,
+            "incomplete": false
+        },
+        "77": {
+            "avg": 0.91,
+            "count": 108,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.64,
+            "count": 4,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 1.22,
+            "count": 5,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 1.18,
+            "count": 9,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 0.63,
+            "count": 19,
+            "incomplete": false
+        }
+    },
+    "15": {
+        "9": {
+            "avg": 1.45,
+            "count": 3,
+            "incomplete": false
+        },
+        "13": {
+            "avg": 3.87,
+            "count": 24,
+            "incomplete": false
+        },
+        "14": {
+            "avg": 2.34,
+            "count": 4,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 1.08,
+            "count": 19,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 0.81,
+            "count": 10,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 0.81,
+            "count": 4,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 1.71,
+            "count": 9,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 1.78,
+            "count": 7,
+            "incomplete": false
+        },
+        "86": {
+            "avg": 0.38,
+            "count": 4,
+            "incomplete": false
+        }
+    },
+    "16": {
+        "1": {
+            "avg": 1.33,
+            "count": 5,
+            "incomplete": false
+        },
+        "3": {
+            "avg": 0.64,
+            "count": 47,
+            "incomplete": false
+        },
+        "6": {
+            "avg": 1.32,
+            "count": 45,
+            "incomplete": false
+        },
+        "8": {
+            "avg": 1.28,
+            "count": 122,
+            "incomplete": false
+        },
+        "9": {
+            "avg": 0.47,
+            "count": 91,
+            "incomplete": false
+        },
+        "11": {
+            "avg": 0.86,
+            "count": 193,
+            "incomplete": false
+        },
+        "12": {
+            "avg": 1.13,
+            "count": 294,
+            "incomplete": false
+        },
+        "13": {
+            "avg": 1.2,
+            "count": 520,
+            "incomplete": false
+        },
+        "14": {
+            "avg": 1.18,
+            "count": 434,
+            "incomplete": false
+        },
+        "15": {
+            "avg": 0.85,
+            "count": 368,
+            "incomplete": false
+        },
+        "17": {
+            "avg": 0.42,
+            "count": 17,
+            "incomplete": false
+        },
+        "28": {
+            "avg": 0.64,
+            "count": 121,
+            "incomplete": false
+        },
+        "29": {
+            "avg": 0.61,
+            "count": 114,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 1.47,
+            "count": 2408,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 1.3,
+            "count": 2648,
+            "incomplete": false
+        },
+        "36": {
+            "avg": 1.41,
+            "count": 4,
+            "incomplete": false
+        },
+        "37": {
+            "avg": 1.25,
+            "count": 2115,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 1.04,
+            "count": 2101,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 0.73,
+            "count": 608,
+            "incomplete": false
+        },
+        "40": {
+            "avg": 0.48,
+            "count": 7,
+            "incomplete": false
+        },
+        "43": {
+            "avg": 1.06,
+            "count": 155,
+            "incomplete": false
+        },
+        "58": {
+            "avg": 3.4,
+            "count": 105,
+            "incomplete": false
+        },
+        "59": {
+            "avg": 1.01,
+            "count": 129,
+            "incomplete": false
+        },
+        "60": {
+            "avg": 1.42,
+            "count": 206,
+            "incomplete": false
+        },
+        "61": {
+            "avg": 1.44,
+            "count": 110,
+            "incomplete": false
+        },
+        "62": {
+            "avg": 1.1,
+            "count": 215,
+            "incomplete": false
+        },
+        "63": {
+            "avg": 2.09,
+            "count": 1,
+            "incomplete": false
+        },
+        "64": {
+            "avg": 1.73,
+            "count": 2,
+            "incomplete": false
+        },
+        "69": {
+            "avg": 1.6,
+            "count": 7,
+            "incomplete": false
+        },
+        "70": {
+            "avg": 0.78,
+            "count": 16,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 2.74,
+            "count": 636,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 1.25,
+            "count": 1615,
+            "incomplete": false
+        },
+        "74": {
+            "avg": 1.41,
+            "count": 4,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 0.53,
+            "count": 540,
+            "incomplete": false
+        },
+        "79": {
+            "avg": 0.72,
+            "count": 26,
+            "incomplete": false
+        },
+        "82": {
+            "avg": 0.6,
+            "count": 206,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.79,
+            "count": 508,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 0.5,
+            "count": 652,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 0.33,
+            "count": 603,
+            "incomplete": false
+        },
+        "86": {
+            "avg": 0.65,
+            "count": 430,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 0.82,
+            "count": 977,
+            "incomplete": false
+        },
+        "91": {
+            "avg": 0.72,
+            "count": 1,
+            "incomplete": false
+        }
+    },
+    "17": {
+        "16": {
+            "avg": 0.38,
+            "count": 58,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 0.38,
+            "count": 44,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 0.35,
+            "count": 1,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 0.27,
+            "count": 1,
+            "incomplete": false
+        },
+        "58": {
+            "avg": 1.46,
+            "count": 6,
+            "incomplete": false
+        },
+        "63": {
+            "avg": 1.46,
+            "count": 6,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 0.38,
+            "count": 58,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.27,
+            "count": 1,
+            "incomplete": false
+        }
+    },
+    "26": {
+        "27": {
+            "avg": 0.52,
+            "count": 13,
+            "incomplete": false
+        },
+        "28": {
+            "avg": 0.52,
+            "count": 12,
+            "incomplete": false
+        },
+        "43": {
+            "avg": 1.25,
+            "count": 13,
+            "incomplete": false
+        },
+        "59": {
+            "avg": 1.25,
+            "count": 18,
+            "incomplete": false
+        }
+    },
+    "27": {
+        "28": {
+            "avg": 2.53,
+            "count": 31,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 0.62,
+            "count": 1,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 1.07,
+            "count": 1,
+            "incomplete": false
+        }
+    },
+    "28": {
+        "16": {
+            "avg": 1.37,
+            "count": 28,
+            "incomplete": false
+        },
+        "33": {
+            "avg": 0.32,
+            "count": 4,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 1.49,
+            "count": 46,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 0.58,
+            "count": 8,
+            "incomplete": false
+        },
+        "37": {
+            "avg": 1.52,
+            "count": 69,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 0.86,
+            "count": 27,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 0.92,
+            "count": 17,
+            "incomplete": false
+        },
+        "46": {
+            "avg": 1.41,
+            "count": 1,
+            "incomplete": false
+        },
+        "51": {
+            "avg": 1.41,
+            "count": 1,
+            "incomplete": false
+        },
+        "55": {
+            "avg": 1.41,
+            "count": 1,
+            "incomplete": false
+        },
+        "70": {
+            "avg": 0.52,
+            "count": 2,
+            "incomplete": false
+        },
+        "71": {
+            "avg": 0.52,
+            "count": 2,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 1.1,
+            "count": 16,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 1.37,
+            "count": 24,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 1.04,
+            "count": 8,
+            "incomplete": false
+        },
+        "82": {
+            "avg": 0.35,
+            "count": 6,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.92,
+            "count": 20,
+            "incomplete": false
+        },
+        "86": {
+            "avg": 1.04,
+            "count": 4,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 1.04,
+            "count": 5,
+            "incomplete": false
+        }
+    },
+    "29": {
+        "13": {
+            "avg": 1.3,
+            "count": 12,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 1.07,
+            "count": 163,
+            "incomplete": false
+        },
+        "28": {
+            "avg": 1.81,
+            "count": 18,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 1.04,
+            "count": 152,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 0.82,
+            "count": 15,
+            "incomplete": false
+        },
+        "37": {
+            "avg": 0.83,
+            "count": 29,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 0.82,
+            "count": 19,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 1.2,
+            "count": 20,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 0.99,
+            "count": 116,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 0.68,
+            "count": 5,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.68,
+            "count": 7,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 0.48,
+            "count": 10,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 0.25,
+            "count": 4,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 0.9,
+            "count": 18,
+            "incomplete": false
+        }
+    },
+    "31": {
+        "40": {
+            "avg": 0.08,
+            "count": 4,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 0.08,
+            "count": 4,
+            "incomplete": false
+        }
+    },
+    "32": {
+        "14": {
+            "avg": 0.61,
+            "count": 10,
+            "incomplete": false
+        },
+        "15": {
+            "avg": 0.61,
+            "count": 7,
+            "incomplete": false
+        },
+        "79": {
+            "avg": 0.59,
+            "count": 2,
+            "incomplete": false
+        },
+        "82": {
+            "avg": 0.59,
+            "count": 1,
+            "incomplete": false
+        }
+    },
+    "33": {
+        "24": {
+            "avg": 1.27,
+            "count": 1,
+            "incomplete": false
+        },
+        "40": {
+            "avg": 1.12,
+            "count": 4,
+            "incomplete": false
+        },
+        "54": {
+            "avg": 1.27,
+            "count": 1,
+            "incomplete": false
+        },
+        "55": {
+            "avg": 1.27,
+            "count": 1,
+            "incomplete": false
+        },
+        "77": {
+            "avg": 1.12,
+            "count": 4,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 0.09,
+            "count": 15,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.09,
+            "count": 28,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 0.1,
+            "count": 23,
+            "incomplete": false
+        }
+    },
+    "34": {
+        "3": {
+            "avg": 0.43,
+            "count": 14,
+            "incomplete": false
+        },
+        "6": {
+            "avg": 0.74,
+            "count": 167,
+            "incomplete": false
+        },
+        "7": {
+            "avg": 0.42,
+            "count": 219,
+            "incomplete": false
+        },
+        "8": {
+            "avg": 1.53,
+            "count": 105,
+            "incomplete": false
+        },
+        "9": {
+            "avg": 1.1,
+            "count": 287,
+            "incomplete": false
+        },
+        "11": {
+            "avg": 0.92,
+            "count": 513,
+            "incomplete": false
+        },
+        "12": {
+            "avg": 1.24,
+            "count": 474,
+            "incomplete": false
+        },
+        "13": {
+            "avg": 1.22,
+            "count": 1122,
+            "incomplete": false
+        },
+        "14": {
+            "avg": 1.3,
+            "count": 3256,
+            "incomplete": false
+        },
+        "15": {
+            "avg": 1.4,
+            "count": 744,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 2.39,
+            "count": 7781,
+            "incomplete": false
+        },
+        "17": {
+            "avg": 0.35,
+            "count": 27,
+            "incomplete": false
+        },
+        "27": {
+            "avg": 1.48,
+            "count": 95,
+            "incomplete": false
+        },
+        "28": {
+            "avg": 1.6,
+            "count": 2300,
+            "incomplete": false
+        },
+        "29": {
+            "avg": 1.55,
+            "count": 1779,
+            "incomplete": false
+        },
+        "33": {
+            "avg": 0.58,
+            "count": 3,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 1.31,
+            "count": 17295,
+            "incomplete": false
+        },
+        "36": {
+            "avg": 0.39,
+            "count": 47,
+            "incomplete": false
+        },
+        "37": {
+            "avg": 1.71,
+            "count": 13686,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 1.08,
+            "count": 11203,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 0.68,
+            "count": 2506,
+            "incomplete": false
+        },
+        "40": {
+            "avg": 0.52,
+            "count": 18,
+            "incomplete": false
+        },
+        "41": {
+            "avg": 0.55,
+            "count": 46,
+            "incomplete": false
+        },
+        "42": {
+            "avg": 1.51,
+            "count": 1,
+            "incomplete": false
+        },
+        "43": {
+            "avg": 0.85,
+            "count": 117,
+            "incomplete": false
+        },
+        "44": {
+            "avg": 1.35,
+            "count": 22,
+            "incomplete": false
+        },
+        "45": {
+            "avg": 1.39,
+            "count": 5,
+            "incomplete": false
+        },
+        "52": {
+            "avg": 0.72,
+            "count": 24,
+            "incomplete": false
+        },
+        "58": {
+            "avg": 1.39,
+            "count": 66,
+            "incomplete": false
+        },
+        "59": {
+            "avg": 0.41,
+            "count": 205,
+            "incomplete": false
+        },
+        "60": {
+            "avg": 0.91,
+            "count": 833,
+            "incomplete": false
+        },
+        "61": {
+            "avg": 1.48,
+            "count": 399,
+            "incomplete": false
+        },
+        "62": {
+            "avg": 1.01,
+            "count": 43,
+            "incomplete": false
+        },
+        "63": {
+            "avg": 1.42,
+            "count": 15,
+            "incomplete": false
+        },
+        "64": {
+            "avg": 1.56,
+            "count": 4,
+            "incomplete": false
+        },
+        "68": {
+            "avg": 1.4,
+            "count": 11,
+            "incomplete": false
+        },
+        "69": {
+            "avg": 0.45,
+            "count": 8,
+            "incomplete": false
+        },
+        "70": {
+            "avg": 0.3,
+            "count": 129,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 1.12,
+            "count": 2155,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 1.94,
+            "count": 11019,
+            "incomplete": false
+        },
+        "74": {
+            "avg": 0.84,
+            "count": 22,
+            "incomplete": false
+        },
+        "75": {
+            "avg": 0.26,
+            "count": 40,
+            "incomplete": false
+        },
+        "77": {
+            "avg": 0.65,
+            "count": 1,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 0.49,
+            "count": 1185,
+            "incomplete": false
+        },
+        "79": {
+            "avg": 0.48,
+            "count": 378,
+            "incomplete": false
+        },
+        "81": {
+            "avg": 0.57,
+            "count": 8,
+            "incomplete": false
+        },
+        "82": {
+            "avg": 0.31,
+            "count": 88,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.84,
+            "count": 2589,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 0.6,
+            "count": 1921,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 0.59,
+            "count": 741,
+            "incomplete": false
+        },
+        "86": {
+            "avg": 0.89,
+            "count": 125,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 1.23,
+            "count": 4590,
+            "incomplete": false
+        },
+        "91": {
+            "avg": 1.22,
+            "count": 6,
+            "incomplete": false
+        }
+    },
+    "35": {
+        "1": {
+            "avg": 1.48,
+            "count": 78,
+            "incomplete": false
+        },
+        "3": {
+            "avg": 0.27,
+            "count": 2,
+            "incomplete": false
+        },
+        "6": {
+            "avg": 1.18,
+            "count": 188,
+            "incomplete": false
+        },
+        "8": {
+            "avg": 1.61,
+            "count": 296,
+            "incomplete": false
+        },
+        "9": {
+            "avg": 1.52,
+            "count": 112,
+            "incomplete": false
+        },
+        "11": {
+            "avg": 1.66,
+            "count": 298,
+            "incomplete": false
+        },
+        "12": {
+            "avg": 1.12,
+            "count": 59,
+            "incomplete": false
+        },
+        "13": {
+            "avg": 0.61,
+            "count": 231,
+            "incomplete": false
+        },
+        "14": {
+            "avg": 2.35,
+            "count": 2545,
+            "incomplete": false
+        },
+        "15": {
+            "avg": 1.06,
+            "count": 411,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 1.09,
+            "count": 4142,
+            "incomplete": false
+        },
+        "17": {
+            "avg": 0.72,
+            "count": 79,
+            "incomplete": false
+        },
+        "27": {
+            "avg": 1.09,
+            "count": 48,
+            "incomplete": false
+        },
+        "28": {
+            "avg": 0.88,
+            "count": 1864,
+            "incomplete": false
+        },
+        "29": {
+            "avg": 0.8,
+            "count": 985,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 1.1,
+            "count": 8762,
+            "incomplete": false
+        },
+        "37": {
+            "avg": 1.04,
+            "count": 8408,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 1.76,
+            "count": 8248,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 1.36,
+            "count": 2450,
+            "incomplete": false
+        },
+        "40": {
+            "avg": 0.43,
+            "count": 131,
+            "incomplete": false
+        },
+        "41": {
+            "avg": 0.27,
+            "count": 48,
+            "incomplete": false
+        },
+        "42": {
+            "avg": 2.19,
+            "count": 3,
+            "incomplete": false
+        },
+        "43": {
+            "avg": 0.27,
+            "count": 8,
+            "incomplete": false
+        },
+        "54": {
+            "avg": 0.43,
+            "count": 2,
+            "incomplete": false
+        },
+        "58": {
+            "avg": 1.48,
+            "count": 30,
+            "incomplete": false
+        },
+        "60": {
+            "avg": 1.43,
+            "count": 717,
+            "incomplete": false
+        },
+        "61": {
+            "avg": 1.26,
+            "count": 49,
+            "incomplete": false
+        },
+        "63": {
+            "avg": 1.57,
+            "count": 20,
+            "incomplete": false
+        },
+        "64": {
+            "avg": 1.49,
+            "count": 21,
+            "incomplete": false
+        },
+        "69": {
+            "avg": 1.53,
+            "count": 224,
+            "incomplete": false
+        },
+        "70": {
+            "avg": 1.15,
+            "count": 162,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 1.0,
+            "count": 924,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 1.67,
+            "count": 6909,
+            "incomplete": false
+        },
+        "74": {
+            "avg": 1.42,
+            "count": 4,
+            "incomplete": false
+        },
+        "75": {
+            "avg": 1.11,
+            "count": 18,
+            "incomplete": false
+        },
+        "76": {
+            "avg": 0.74,
+            "count": 68,
+            "incomplete": false
+        },
+        "77": {
+            "avg": 0.39,
+            "count": 24,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 0.71,
+            "count": 515,
+            "incomplete": false
+        },
+        "79": {
+            "avg": 0.4,
+            "count": 339,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 1.01,
+            "count": 1518,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 1.01,
+            "count": 1419,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 0.93,
+            "count": 187,
+            "incomplete": false
+        },
+        "86": {
+            "avg": 0.8,
+            "count": 191,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 0.96,
+            "count": 3781,
+            "incomplete": false
+        },
+        "92": {
+            "avg": 0.19,
+            "count": 6,
+            "incomplete": false
+        }
+    },
+    "36": {
+        "27": {
+            "avg": 1.13,
+            "count": 6,
+            "incomplete": false
+        },
+        "28": {
+            "avg": 1.13,
+            "count": 6,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 0.68,
+            "count": 6,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.68,
+            "count": 9,
+            "incomplete": false
+        }
+    },
+    "37": {
+        "6": {
+            "avg": 1.28,
+            "count": 29,
+            "incomplete": false
+        },
+        "7": {
+            "avg": 1.03,
+            "count": 45,
+            "incomplete": false
+        },
+        "8": {
+            "avg": 1.11,
+            "count": 67,
+            "incomplete": false
+        },
+        "11": {
+            "avg": 1.32,
+            "count": 107,
+            "incomplete": false
+        },
+        "12": {
+            "avg": 1.18,
+            "count": 350,
+            "incomplete": false
+        },
+        "13": {
+            "avg": 1.17,
+            "count": 272,
+            "incomplete": false
+        },
+        "14": {
+            "avg": 1.22,
+            "count": 1841,
+            "incomplete": false
+        },
+        "15": {
+            "avg": 0.92,
+            "count": 177,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 1.32,
+            "count": 5141,
+            "incomplete": false
+        },
+        "26": {
+            "avg": 1.3,
+            "count": 11,
+            "incomplete": false
+        },
+        "27": {
+            "avg": 3.75,
+            "count": 2,
+            "incomplete": false
+        },
+        "28": {
+            "avg": 1.69,
+            "count": 1603,
+            "incomplete": false
+        },
+        "29": {
+            "avg": 1.61,
+            "count": 1207,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 1.81,
+            "count": 10699,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 1.34,
+            "count": 9378,
+            "incomplete": false
+        },
+        "36": {
+            "avg": 0.96,
+            "count": 9,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 1.28,
+            "count": 5903,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 0.73,
+            "count": 1403,
+            "incomplete": false
+        },
+        "42": {
+            "avg": 1.6,
+            "count": 4,
+            "incomplete": false
+        },
+        "44": {
+            "avg": 1.25,
+            "count": 16,
+            "incomplete": false
+        },
+        "45": {
+            "avg": 1.05,
+            "count": 3,
+            "incomplete": false
+        },
+        "57": {
+            "avg": 1.32,
+            "count": 9,
+            "incomplete": false
+        },
+        "58": {
+            "avg": 1.11,
+            "count": 86,
+            "incomplete": false
+        },
+        "60": {
+            "avg": 1.07,
+            "count": 471,
+            "incomplete": false
+        },
+        "61": {
+            "avg": 1.39,
+            "count": 36,
+            "incomplete": false
+        },
+        "62": {
+            "avg": 1.05,
+            "count": 34,
+            "incomplete": false
+        },
+        "63": {
+            "avg": 2.53,
+            "count": 8,
+            "incomplete": false
+        },
+        "64": {
+            "avg": 2.53,
+            "count": 20,
+            "incomplete": false
+        },
+        "68": {
+            "avg": 0.93,
+            "count": 32,
+            "incomplete": false
+        },
+        "70": {
+            "avg": 0.63,
+            "count": 39,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 0.92,
+            "count": 750,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 1.29,
+            "count": 6156,
+            "incomplete": false
+        },
+        "75": {
+            "avg": 0.96,
+            "count": 2,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 0.73,
+            "count": 120,
+            "incomplete": false
+        },
+        "79": {
+            "avg": 0.69,
+            "count": 47,
+            "incomplete": false
+        },
+        "82": {
+            "avg": 1.02,
+            "count": 5,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 1.2,
+            "count": 1830,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 1.08,
+            "count": 1413,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 0.98,
+            "count": 662,
+            "incomplete": false
+        },
+        "86": {
+            "avg": 1.01,
+            "count": 213,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 1.87,
+            "count": 4023,
+            "incomplete": false
+        },
+        "91": {
+            "avg": 1.06,
+            "count": 15,
+            "incomplete": false
+        }
+    },
+    "38": {
+        "1": {
+            "avg": 1.49,
+            "count": 56,
+            "incomplete": false
+        },
+        "3": {
+            "avg": 1.07,
+            "count": 58,
+            "incomplete": false
+        },
+        "6": {
+            "avg": 0.63,
+            "count": 196,
+            "incomplete": false
+        },
+        "7": {
+            "avg": 1.29,
+            "count": 126,
+            "incomplete": false
+        },
+        "8": {
+            "avg": 1.56,
+            "count": 102,
+            "incomplete": false
+        },
+        "9": {
+            "avg": 0.82,
+            "count": 78,
+            "incomplete": false
+        },
+        "11": {
+            "avg": 2.34,
+            "count": 633,
+            "incomplete": false
+        },
+        "12": {
+            "avg": 1.98,
+            "count": 32,
+            "incomplete": false
+        },
+        "13": {
+            "avg": 1.83,
+            "count": 167,
+            "incomplete": false
+        },
+        "14": {
+            "avg": 1.29,
+            "count": 2491,
+            "incomplete": false
+        },
+        "15": {
+            "avg": 1.42,
+            "count": 68,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 0.88,
+            "count": 3083,
+            "incomplete": false
+        },
+        "17": {
+            "avg": 1.28,
+            "count": 26,
+            "incomplete": false
+        },
+        "27": {
+            "avg": 1.2,
+            "count": 12,
+            "incomplete": false
+        },
+        "28": {
+            "avg": 0.83,
+            "count": 764,
+            "incomplete": false
+        },
+        "29": {
+            "avg": 0.83,
+            "count": 436,
+            "incomplete": false
+        },
+        "33": {
+            "avg": 0.91,
+            "count": 1,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 0.98,
+            "count": 6192,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 2.02,
+            "count": 10802,
+            "incomplete": false
+        },
+        "37": {
+            "avg": 0.99,
+            "count": 6655,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 1.43,
+            "count": 1957,
+            "incomplete": false
+        },
+        "40": {
+            "avg": 0.84,
+            "count": 22,
+            "incomplete": false
+        },
+        "41": {
+            "avg": 0.84,
+            "count": 9,
+            "incomplete": false
+        },
+        "43": {
+            "avg": 0.99,
+            "count": 96,
+            "incomplete": false
+        },
+        "44": {
+            "avg": 1.18,
+            "count": 2,
+            "incomplete": false
+        },
+        "58": {
+            "avg": 2.08,
+            "count": 106,
+            "incomplete": false
+        },
+        "59": {
+            "avg": 1.52,
+            "count": 117,
+            "incomplete": false
+        },
+        "60": {
+            "avg": 1.93,
+            "count": 1228,
+            "incomplete": false
+        },
+        "61": {
+            "avg": 0.67,
+            "count": 51,
+            "incomplete": false
+        },
+        "62": {
+            "avg": 1.0,
+            "count": 66,
+            "incomplete": false
+        },
+        "63": {
+            "avg": 2.0,
+            "count": 61,
+            "incomplete": false
+        },
+        "68": {
+            "avg": 1.26,
+            "count": 16,
+            "incomplete": false
+        },
+        "69": {
+            "avg": 1.49,
+            "count": 41,
+            "incomplete": false
+        },
+        "70": {
+            "avg": 1.49,
+            "count": 72,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 0.94,
+            "count": 1281,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 1.09,
+            "count": 5185,
+            "incomplete": false
+        },
+        "77": {
+            "avg": 1.25,
+            "count": 4,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 0.85,
+            "count": 438,
+            "incomplete": false
+        },
+        "79": {
+            "avg": 0.47,
+            "count": 17,
+            "incomplete": false
+        },
+        "82": {
+            "avg": 0.91,
+            "count": 7,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 1.21,
+            "count": 1138,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 0.84,
+            "count": 1170,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 0.66,
+            "count": 540,
+            "incomplete": false
+        },
+        "86": {
+            "avg": 0.86,
+            "count": 284,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 0.99,
+            "count": 2866,
+            "incomplete": false
+        },
+        "91": {
+            "avg": 0.46,
+            "count": 2,
+            "incomplete": false
+        },
+        "92": {
+            "avg": 0.71,
+            "count": 4,
+            "incomplete": false
+        }
+    },
+    "39": {
+        "8": {
+            "avg": 1.16,
+            "count": 121,
+            "incomplete": false
+        },
+        "11": {
+            "avg": 0.84,
+            "count": 794,
+            "incomplete": false
+        },
+        "12": {
+            "avg": 1.24,
+            "count": 13,
+            "incomplete": false
+        },
+        "13": {
+            "avg": 0.98,
+            "count": 39,
+            "incomplete": false
+        },
+        "14": {
+            "avg": 1.44,
+            "count": 265,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 0.83,
+            "count": 498,
+            "incomplete": false
+        },
+        "17": {
+            "avg": 1.54,
+            "count": 231,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 0.68,
+            "count": 908,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 1.12,
+            "count": 2089,
+            "incomplete": false
+        },
+        "37": {
+            "avg": 0.65,
+            "count": 916,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 1.13,
+            "count": 2130,
+            "incomplete": false
+        },
+        "40": {
+            "avg": 0.85,
+            "count": 13,
+            "incomplete": false
+        },
+        "41": {
+            "avg": 0.74,
+            "count": 60,
+            "incomplete": false
+        },
+        "58": {
+            "avg": 2.32,
+            "count": 28,
+            "incomplete": false
+        },
+        "60": {
+            "avg": 1.27,
+            "count": 1321,
+            "incomplete": false
+        },
+        "62": {
+            "avg": 1.45,
+            "count": 352,
+            "incomplete": false
+        },
+        "69": {
+            "avg": 1.12,
+            "count": 7,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 1.2,
+            "count": 447,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 0.8,
+            "count": 885,
+            "incomplete": false
+        },
+        "75": {
+            "avg": 0.7,
+            "count": 87,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 1.05,
+            "count": 390,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 1.32,
+            "count": 710,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 1.52,
+            "count": 1266,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 1.48,
+            "count": 522,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 0.94,
+            "count": 115,
+            "incomplete": false
+        }
+    },
+    "40": {
+        "36": {
+            "avg": 1.1,
+            "count": 15,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 0.38,
+            "count": 2,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 0.38,
+            "count": 2,
+            "incomplete": false
+        }
+    },
+    "41": {
+        "38": {
+            "avg": 0.24,
+            "count": 3,
+            "incomplete": false
+        },
+        "42": {
+            "avg": 0.97,
+            "count": 2,
+            "incomplete": false
+        },
+        "54": {
+            "avg": 0.19,
+            "count": 3,
+            "incomplete": false
+        },
+        "55": {
+            "avg": 0.19,
+            "count": 2,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 0.38,
+            "count": 3,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.24,
+            "count": 3,
+            "incomplete": false
+        }
+    },
+    "43": {
+        "11": {
+            "avg": 0.48,
+            "count": 28,
+            "incomplete": false
+        },
+        "12": {
+            "avg": 0.97,
+            "count": 8,
+            "incomplete": false
+        },
+        "13": {
+            "avg": 0.97,
+            "count": 9,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 1.04,
+            "count": 21,
+            "incomplete": false
+        },
+        "41": {
+            "avg": 1.04,
+            "count": 24,
+            "incomplete": false
+        },
+        "52": {
+            "avg": 1.04,
+            "count": 14,
+            "incomplete": false
+        },
+        "60": {
+            "avg": 0.47,
+            "count": 33,
+            "incomplete": false
+        },
+        "62": {
+            "avg": 0.44,
+            "count": 1,
+            "incomplete": false
+        },
+        "69": {
+            "avg": 1.58,
+            "count": 5,
+            "incomplete": false
+        },
+        "92": {
+            "avg": 1.04,
+            "count": 16,
+            "incomplete": false
+        }
+    },
+    "45": {
+        "37": {
+            "avg": 0.78,
+            "count": 1,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 0.78,
+            "count": 1,
+            "incomplete": false
+        }
+    },
+    "52": {
+        "64": {
+            "avg": 0.42,
+            "count": 2,
+            "incomplete": false
+        }
+    },
+    "54": {
+        "35": {
+            "avg": 0.34,
+            "count": 1,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 0.34,
+            "count": 2,
+            "incomplete": false
+        }
+    },
+    "58": {
+        "6": {
+            "avg": 1.07,
+            "count": 2,
+            "incomplete": false
+        },
+        "11": {
+            "avg": 1.19,
+            "count": 14,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 0.69,
+            "count": 13,
+            "incomplete": false
+        },
+        "33": {
+            "avg": 0.32,
+            "count": 3,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 0.55,
+            "count": 7,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 0.51,
+            "count": 38,
+            "incomplete": false
+        },
+        "60": {
+            "avg": 1.19,
+            "count": 14,
+            "incomplete": false
+        },
+        "62": {
+            "avg": 0.95,
+            "count": 6,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 0.43,
+            "count": 18,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 0.43,
+            "count": 6,
+            "incomplete": false
+        },
+        "81": {
+            "avg": 0.32,
+            "count": 4,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.56,
+            "count": 4,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 0.47,
+            "count": 30,
+            "incomplete": false
+        }
+    },
+    "59": {
+        "35": {
+            "avg": 0.64,
+            "count": 1,
+            "incomplete": false
+        }
+    },
+    "60": {
+        "1": {
+            "avg": 2.07,
+            "count": 13,
+            "incomplete": false
+        },
+        "3": {
+            "avg": 0.6,
+            "count": 15,
+            "incomplete": false
+        },
+        "6": {
+            "avg": 1.12,
+            "count": 26,
+            "incomplete": false
+        },
+        "8": {
+            "avg": 1.39,
+            "count": 253,
+            "incomplete": false
+        },
+        "9": {
+            "avg": 1.59,
+            "count": 6,
+            "incomplete": false
+        },
+        "11": {
+            "avg": 1.34,
+            "count": 358,
+            "incomplete": false
+        },
+        "12": {
+            "avg": 1.9,
+            "count": 19,
+            "incomplete": false
+        },
+        "13": {
+            "avg": 0.91,
+            "count": 7,
+            "incomplete": false
+        },
+        "14": {
+            "avg": 1.97,
+            "count": 463,
+            "incomplete": false
+        },
+        "15": {
+            "avg": 2.35,
+            "count": 232,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 1.32,
+            "count": 777,
+            "incomplete": false
+        },
+        "17": {
+            "avg": 1.69,
+            "count": 48,
+            "incomplete": false
+        },
+        "28": {
+            "avg": 1.15,
+            "count": 10,
+            "incomplete": false
+        },
+        "29": {
+            "avg": 1.15,
+            "count": 15,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 1.35,
+            "count": 939,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 1.59,
+            "count": 1904,
+            "incomplete": false
+        },
+        "36": {
+            "avg": 0.87,
+            "count": 144,
+            "incomplete": false
+        },
+        "37": {
+            "avg": 1.13,
+            "count": 819,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 1.48,
+            "count": 1785,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 1.34,
+            "count": 596,
+            "incomplete": false
+        },
+        "40": {
+            "avg": 0.54,
+            "count": 21,
+            "incomplete": false
+        },
+        "41": {
+            "avg": 0.16,
+            "count": 36,
+            "incomplete": false
+        },
+        "43": {
+            "avg": 0.62,
+            "count": 43,
+            "incomplete": false
+        },
+        "52": {
+            "avg": 0.25,
+            "count": 2,
+            "incomplete": false
+        },
+        "58": {
+            "avg": 1.81,
+            "count": 24,
+            "incomplete": false
+        },
+        "61": {
+            "avg": 1.34,
+            "count": 10,
+            "incomplete": false
+        },
+        "62": {
+            "avg": 1.7,
+            "count": 145,
+            "incomplete": false
+        },
+        "63": {
+            "avg": 0.65,
+            "count": 10,
+            "incomplete": false
+        },
+        "64": {
+            "avg": 0.98,
+            "count": 25,
+            "incomplete": false
+        },
+        "69": {
+            "avg": 0.72,
+            "count": 30,
+            "incomplete": false
+        },
+        "70": {
+            "avg": 1.34,
+            "count": 11,
+            "incomplete": false
+        },
+        "71": {
+            "avg": 1.16,
+            "count": 6,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 1.59,
+            "count": 696,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 1.32,
+            "count": 1135,
+            "incomplete": false
+        },
+        "75": {
+            "avg": 0.89,
+            "count": 84,
+            "incomplete": false
+        },
+        "77": {
+            "avg": 0.48,
+            "count": 6,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 0.49,
+            "count": 309,
+            "incomplete": false
+        },
+        "79": {
+            "avg": 2.36,
+            "count": 221,
+            "incomplete": false
+        },
+        "81": {
+            "avg": 2.9,
+            "count": 24,
+            "incomplete": false
+        },
+        "82": {
+            "avg": 0.57,
+            "count": 91,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.49,
+            "count": 886,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 0.53,
+            "count": 545,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 0.54,
+            "count": 248,
+            "incomplete": false
+        },
+        "86": {
+            "avg": 0.71,
+            "count": 26,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 0.86,
+            "count": 301,
+            "incomplete": false
+        }
+    },
+    "61": {
+        "12": {
+            "avg": 1.32,
+            "count": 2,
+            "incomplete": false
+        },
+        "13": {
+            "avg": 1.32,
+            "count": 2,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 1.52,
+            "count": 4,
+            "incomplete": false
+        },
+        "70": {
+            "avg": 0.69,
+            "count": 17,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 1.52,
+            "count": 4,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 1.52,
+            "count": 4,
+            "incomplete": false
+        }
+    },
+    "62": {
+        "1": {
+            "avg": 1.63,
+            "count": 2,
+            "incomplete": false
+        },
+        "6": {
+            "avg": 0.4,
+            "count": 8,
+            "incomplete": false
+        },
+        "8": {
+            "avg": 1.37,
+            "count": 13,
+            "incomplete": false
+        },
+        "9": {
+            "avg": 1.39,
+            "count": 5,
+            "incomplete": false
+        },
+        "11": {
+            "avg": 1.49,
+            "count": 41,
+            "incomplete": false
+        },
+        "12": {
+            "avg": 0.8,
+            "count": 35,
+            "incomplete": false
+        },
+        "13": {
+            "avg": 1.42,
+            "count": 33,
+            "incomplete": false
+        },
+        "15": {
+            "avg": 1.45,
+            "count": 55,
+            "incomplete": false
+        },
+        "31": {
+            "avg": 1.17,
+            "count": 22,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 1.5,
+            "count": 4,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 1.5,
+            "count": 3,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 0.93,
+            "count": 18,
+            "incomplete": false
+        },
+        "54": {
+            "avg": 1.17,
+            "count": 32,
+            "incomplete": false
+        },
+        "58": {
+            "avg": 1.62,
+            "count": 2,
+            "incomplete": false
+        },
+        "63": {
+            "avg": 1.62,
+            "count": 1,
+            "incomplete": false
+        },
+        "64": {
+            "avg": 1.62,
+            "count": 1,
+            "incomplete": false
+        },
+        "69": {
+            "avg": 1.63,
+            "count": 12,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 1.51,
+            "count": 56,
+            "incomplete": false
+        },
+        "77": {
+            "avg": 1.52,
+            "count": 18,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 1.08,
+            "count": 2,
+            "incomplete": false
+        },
+        "79": {
+            "avg": 1.08,
+            "count": 4,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.35,
+            "count": 30,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 0.26,
+            "count": 9,
+            "incomplete": false
+        }
+    },
+    "63": {
+        "12": {
+            "avg": 2.82,
+            "count": 3,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 1.21,
+            "count": 57,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 1.21,
+            "count": 9,
+            "incomplete": false
+        },
+        "62": {
+            "avg": 1.48,
+            "count": 6,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 0.16,
+            "count": 1,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 0.16,
+            "count": 2,
+            "incomplete": false
+        }
+    },
+    "64": {
+        "13": {
+            "avg": 1.0,
+            "count": 3,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 1.55,
+            "count": 2,
+            "incomplete": false
+        },
+        "27": {
+            "avg": 2.26,
+            "count": 4,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 1.55,
+            "count": 1,
+            "incomplete": false
+        },
+        "44": {
+            "avg": 1.54,
+            "count": 2,
+            "incomplete": false
+        },
+        "68": {
+            "avg": 1.54,
+            "count": 1,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 1.0,
+            "count": 2,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 1.1,
+            "count": 2,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 0.34,
+            "count": 9,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.85,
+            "count": 10,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 0.85,
+            "count": 3,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 0.34,
+            "count": 6,
+            "incomplete": false
+        },
+        "86": {
+            "avg": 1.5,
+            "count": 12,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 0.75,
+            "count": 1,
+            "incomplete": false
+        }
+    },
+    "66": {
+        "59": {
+            "avg": 1.21,
+            "count": 1,
+            "incomplete": false
+        }
+    },
+    "67": {
+        "78": {
+            "avg": 0.18,
+            "count": 25,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 0.18,
+            "count": 21,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 0.18,
+            "count": 28,
+            "incomplete": false
+        }
+    },
+    "68": {
+        "35": {
+            "avg": 0.62,
+            "count": 4,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 0.62,
+            "count": 3,
+            "incomplete": false
+        },
+        "74": {
+            "avg": 1.04,
+            "count": 7,
+            "incomplete": false
+        },
+        "86": {
+            "avg": 0.83,
+            "count": 20,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 0.85,
+            "count": 9,
+            "incomplete": false
+        }
+    },
+    "70": {
+        "78": {
+            "avg": 0.85,
+            "count": 10,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.71,
+            "count": 11,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 0.11,
+            "count": 2,
+            "incomplete": false
+        }
+    },
+    "71": {
+        "6": {
+            "avg": 0.68,
+            "count": 4,
+            "incomplete": false
+        },
+        "43": {
+            "avg": 0.82,
+            "count": 2,
+            "incomplete": false
+        },
+        "58": {
+            "avg": 0.62,
+            "count": 14,
+            "incomplete": false
+        },
+        "59": {
+            "avg": 0.82,
+            "count": 1,
+            "incomplete": false
+        },
+        "64": {
+            "avg": 0.61,
+            "count": 6,
+            "incomplete": false
+        }
+    },
+    "72": {
+        "8": {
+            "avg": 1.18,
+            "count": 283,
+            "incomplete": false
+        },
+        "9": {
+            "avg": 0.79,
+            "count": 465,
+            "incomplete": false
+        },
+        "11": {
+            "avg": 1.06,
+            "count": 130,
+            "incomplete": false
+        },
+        "13": {
+            "avg": 1.17,
+            "count": 2,
+            "incomplete": false
+        },
+        "14": {
+            "avg": 1.03,
+            "count": 334,
+            "incomplete": false
+        },
+        "15": {
+            "avg": 0.81,
+            "count": 107,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 0.95,
+            "count": 451,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 0.9,
+            "count": 608,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 1.09,
+            "count": 717,
+            "incomplete": false
+        },
+        "36": {
+            "avg": 0.71,
+            "count": 7,
+            "incomplete": false
+        },
+        "37": {
+            "avg": 0.78,
+            "count": 547,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 0.75,
+            "count": 158,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 0.93,
+            "count": 46,
+            "incomplete": false
+        },
+        "58": {
+            "avg": 6.11,
+            "count": 17,
+            "incomplete": false
+        },
+        "60": {
+            "avg": 1.07,
+            "count": 106,
+            "incomplete": false
+        },
+        "61": {
+            "avg": 1.06,
+            "count": 23,
+            "incomplete": false
+        },
+        "62": {
+            "avg": 1.07,
+            "count": 15,
+            "incomplete": false
+        },
+        "63": {
+            "avg": 1.87,
+            "count": 2,
+            "incomplete": false
+        },
+        "69": {
+            "avg": 0.39,
+            "count": 4,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 1.1,
+            "count": 569,
+            "incomplete": false
+        },
+        "74": {
+            "avg": 0.71,
+            "count": 7,
+            "incomplete": false
+        },
+        "77": {
+            "avg": 0.28,
+            "count": 6,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 0.81,
+            "count": 26,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.84,
+            "count": 35,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 0.52,
+            "count": 44,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 0.57,
+            "count": 7,
+            "incomplete": false
+        },
+        "86": {
+            "avg": 0.76,
+            "count": 4,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 0.58,
+            "count": 249,
+            "incomplete": false
+        }
+    },
+    "73": {
+        "5": {
+            "avg": 0.86,
+            "count": 5,
+            "incomplete": false
+        },
+        "9": {
+            "avg": 1.99,
+            "count": 22,
+            "incomplete": false
+        },
+        "11": {
+            "avg": 1.0,
+            "count": 504,
+            "incomplete": false
+        },
+        "13": {
+            "avg": 1.54,
+            "count": 66,
+            "incomplete": false
+        },
+        "14": {
+            "avg": 2.16,
+            "count": 468,
+            "incomplete": false
+        },
+        "15": {
+            "avg": 1.64,
+            "count": 62,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 1.57,
+            "count": 1580,
+            "incomplete": false
+        },
+        "27": {
+            "avg": 1.43,
+            "count": 39,
+            "incomplete": false
+        },
+        "28": {
+            "avg": 1.1,
+            "count": 310,
+            "incomplete": false
+        },
+        "29": {
+            "avg": 0.81,
+            "count": 171,
+            "incomplete": false
+        },
+        "33": {
+            "avg": 0.38,
+            "count": 11,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 1.53,
+            "count": 2239,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 1.87,
+            "count": 2350,
+            "incomplete": false
+        },
+        "37": {
+            "avg": 0.98,
+            "count": 2086,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 1.06,
+            "count": 1377,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 0.97,
+            "count": 650,
+            "incomplete": false
+        },
+        "41": {
+            "avg": 1.78,
+            "count": 2,
+            "incomplete": false
+        },
+        "58": {
+            "avg": 3.96,
+            "count": 89,
+            "incomplete": false
+        },
+        "59": {
+            "avg": 1.01,
+            "count": 7,
+            "incomplete": false
+        },
+        "60": {
+            "avg": 0.83,
+            "count": 610,
+            "incomplete": false
+        },
+        "64": {
+            "avg": 1.77,
+            "count": 6,
+            "incomplete": false
+        },
+        "71": {
+            "avg": 1.49,
+            "count": 3,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 1.55,
+            "count": 549,
+            "incomplete": false
+        },
+        "75": {
+            "avg": 1.78,
+            "count": 1,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 0.85,
+            "count": 116,
+            "incomplete": false
+        },
+        "79": {
+            "avg": 1.28,
+            "count": 17,
+            "incomplete": false
+        },
+        "81": {
+            "avg": 0.38,
+            "count": 5,
+            "incomplete": false
+        },
+        "82": {
+            "avg": 1.34,
+            "count": 8,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.79,
+            "count": 519,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 0.76,
+            "count": 679,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 0.9,
+            "count": 117,
+            "incomplete": false
+        },
+        "86": {
+            "avg": 0.44,
+            "count": 7,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 0.76,
+            "count": 988,
+            "incomplete": false
+        }
+    },
+    "74": {
+        "64": {
+            "avg": 1.14,
+            "count": 1,
+            "incomplete": false
+        }
+    },
+    "75": {
+        "16": {
+            "avg": 0.28,
+            "count": 5,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 0.22,
+            "count": 2,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 0.28,
+            "count": 4,
+            "incomplete": false
+        }
+    },
+    "76": {
+        "58": {
+            "avg": 1.71,
+            "count": 7,
+            "incomplete": false
+        },
+        "64": {
+            "avg": 1.71,
+            "count": 7,
+            "incomplete": false
+        }
+    },
+    "77": {
+        "17": {
+            "avg": 1.53,
+            "count": 11,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 0.56,
+            "count": 1,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 1.08,
+            "count": 5,
+            "incomplete": false
+        },
+        "76": {
+            "avg": 1.47,
+            "count": 2,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 1.42,
+            "count": 38,
+            "incomplete": false
+        }
+    },
+    "78": {
+        "5": {
+            "avg": 1.66,
+            "count": 28,
+            "incomplete": false
+        },
+        "9": {
+            "avg": 0.88,
+            "count": 35,
+            "incomplete": false
+        },
+        "11": {
+            "avg": 1.07,
+            "count": 13,
+            "incomplete": false
+        },
+        "12": {
+            "avg": 0.51,
+            "count": 6,
+            "incomplete": false
+        },
+        "13": {
+            "avg": 0.51,
+            "count": 15,
+            "incomplete": false
+        },
+        "14": {
+            "avg": 1.18,
+            "count": 83,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 0.76,
+            "count": 173,
+            "incomplete": false
+        },
+        "17": {
+            "avg": 1.27,
+            "count": 277,
+            "incomplete": false
+        },
+        "28": {
+            "avg": 0.76,
+            "count": 73,
+            "incomplete": false
+        },
+        "29": {
+            "avg": 0.73,
+            "count": 32,
+            "incomplete": false
+        },
+        "32": {
+            "avg": 0.56,
+            "count": 4,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 0.76,
+            "count": 1037,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 1.05,
+            "count": 776,
+            "incomplete": false
+        },
+        "37": {
+            "avg": 0.75,
+            "count": 654,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 1.17,
+            "count": 692,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 1.04,
+            "count": 362,
+            "incomplete": false
+        },
+        "40": {
+            "avg": 1.33,
+            "count": 7,
+            "incomplete": false
+        },
+        "41": {
+            "avg": 1.65,
+            "count": 24,
+            "incomplete": false
+        },
+        "44": {
+            "avg": 0.58,
+            "count": 41,
+            "incomplete": false
+        },
+        "45": {
+            "avg": 0.63,
+            "count": 32,
+            "incomplete": false
+        },
+        "52": {
+            "avg": 1.65,
+            "count": 2,
+            "incomplete": false
+        },
+        "60": {
+            "avg": 1.08,
+            "count": 34,
+            "incomplete": false
+        },
+        "62": {
+            "avg": 0.33,
+            "count": 66,
+            "incomplete": false
+        },
+        "64": {
+            "avg": 1.65,
+            "count": 7,
+            "incomplete": false
+        },
+        "68": {
+            "avg": 0.83,
+            "count": 62,
+            "incomplete": false
+        },
+        "70": {
+            "avg": 0.53,
+            "count": 2,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 0.78,
+            "count": 48,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 0.8,
+            "count": 376,
+            "incomplete": false
+        },
+        "74": {
+            "avg": 1.72,
+            "count": 7,
+            "incomplete": false
+        },
+        "77": {
+            "avg": 1.47,
+            "count": 106,
+            "incomplete": false
+        },
+        "79": {
+            "avg": 1.58,
+            "count": 4,
+            "incomplete": false
+        },
+        "80": {
+            "avg": 0.56,
+            "count": 13,
+            "incomplete": false
+        },
+        "82": {
+            "avg": 0.66,
+            "count": 4,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 1.24,
+            "count": 810,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 1.66,
+            "count": 984,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 1.56,
+            "count": 332,
+            "incomplete": false
+        },
+        "86": {
+            "avg": 1.43,
+            "count": 18,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 0.83,
+            "count": 234,
+            "incomplete": false
+        }
+    },
+    "79": {
+        "16": {
+            "avg": 0.78,
+            "count": 62,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 0.49,
+            "count": 46,
+            "incomplete": false
+        },
+        "37": {
+            "avg": 1.14,
+            "count": 9,
+            "incomplete": false
+        },
+        "43": {
+            "avg": 0.5,
+            "count": 11,
+            "incomplete": false
+        },
+        "59": {
+            "avg": 0.5,
+            "count": 10,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 2.15,
+            "count": 34,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 2.15,
+            "count": 22,
+            "incomplete": false
+        }
+    },
+    "80": {
+        "62": {
+            "avg": 0.56,
+            "count": 8,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 0.55,
+            "count": 1,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.55,
+            "count": 2,
+            "incomplete": false
+        }
+    },
+    "82": {
+        "34": {
+            "avg": 0.63,
+            "count": 94,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 1.31,
+            "count": 3,
+            "incomplete": false
+        },
+        "37": {
+            "avg": 0.63,
+            "count": 153,
+            "incomplete": false
+        },
+        "60": {
+            "avg": 1.31,
+            "count": 1,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 0.7,
+            "count": 31,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 2.42,
+            "count": 5,
+            "incomplete": false
+        }
+    },
+    "83": {
+        "6": {
+            "avg": 0.53,
+            "count": 94,
+            "incomplete": false
+        },
+        "7": {
+            "avg": 0.4,
+            "count": 80,
+            "incomplete": false
+        },
+        "9": {
+            "avg": 0.47,
+            "count": 33,
+            "incomplete": false
+        },
+        "11": {
+            "avg": 1.37,
+            "count": 162,
+            "incomplete": false
+        },
+        "12": {
+            "avg": 0.72,
+            "count": 20,
+            "incomplete": false
+        },
+        "13": {
+            "avg": 0.72,
+            "count": 27,
+            "incomplete": false
+        },
+        "14": {
+            "avg": 1.04,
+            "count": 439,
+            "incomplete": false
+        },
+        "15": {
+            "avg": 0.73,
+            "count": 25,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 0.78,
+            "count": 1362,
+            "incomplete": false
+        },
+        "17": {
+            "avg": 1.19,
+            "count": 100,
+            "incomplete": false
+        },
+        "28": {
+            "avg": 0.61,
+            "count": 86,
+            "incomplete": false
+        },
+        "29": {
+            "avg": 0.57,
+            "count": 67,
+            "incomplete": false
+        },
+        "32": {
+            "avg": 0.27,
+            "count": 2,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 1.04,
+            "count": 2375,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 1.41,
+            "count": 3378,
+            "incomplete": false
+        },
+        "37": {
+            "avg": 1.17,
+            "count": 2030,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 1.46,
+            "count": 2306,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 1.32,
+            "count": 1034,
+            "incomplete": false
+        },
+        "40": {
+            "avg": 0.85,
+            "count": 49,
+            "incomplete": false
+        },
+        "41": {
+            "avg": 0.99,
+            "count": 11,
+            "incomplete": false
+        },
+        "43": {
+            "avg": 0.5,
+            "count": 11,
+            "incomplete": false
+        },
+        "59": {
+            "avg": 0.37,
+            "count": 83,
+            "incomplete": false
+        },
+        "60": {
+            "avg": 1.08,
+            "count": 333,
+            "incomplete": false
+        },
+        "61": {
+            "avg": 1.2,
+            "count": 6,
+            "incomplete": false
+        },
+        "62": {
+            "avg": 0.72,
+            "count": 76,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 1.01,
+            "count": 321,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 1.01,
+            "count": 1974,
+            "incomplete": false
+        },
+        "75": {
+            "avg": 1.02,
+            "count": 14,
+            "incomplete": false
+        },
+        "76": {
+            "avg": 0.52,
+            "count": 3,
+            "incomplete": false
+        },
+        "77": {
+            "avg": 1.01,
+            "count": 96,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 1.05,
+            "count": 409,
+            "incomplete": false
+        },
+        "79": {
+            "avg": 0.62,
+            "count": 158,
+            "incomplete": false
+        },
+        "80": {
+            "avg": 0.27,
+            "count": 2,
+            "incomplete": false
+        },
+        "82": {
+            "avg": 0.6,
+            "count": 93,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 1.31,
+            "count": 1330,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 1.07,
+            "count": 549,
+            "incomplete": false
+        },
+        "86": {
+            "avg": 1.29,
+            "count": 49,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 1.1,
+            "count": 685,
+            "incomplete": false
+        }
+    },
+    "84": {
+        "5": {
+            "avg": 0.35,
+            "count": 4,
+            "incomplete": false
+        },
+        "6": {
+            "avg": 0.64,
+            "count": 46,
+            "incomplete": false
+        },
+        "8": {
+            "avg": 0.63,
+            "count": 13,
+            "incomplete": false
+        },
+        "11": {
+            "avg": 1.18,
+            "count": 43,
+            "incomplete": false
+        },
+        "12": {
+            "avg": 0.94,
+            "count": 12,
+            "incomplete": false
+        },
+        "13": {
+            "avg": 0.75,
+            "count": 38,
+            "incomplete": false
+        },
+        "14": {
+            "avg": 1.12,
+            "count": 19,
+            "incomplete": false
+        },
+        "15": {
+            "avg": 0.64,
+            "count": 26,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 0.76,
+            "count": 179,
+            "incomplete": false
+        },
+        "17": {
+            "avg": 2.17,
+            "count": 233,
+            "incomplete": false
+        },
+        "28": {
+            "avg": 0.83,
+            "count": 7,
+            "incomplete": false
+        },
+        "29": {
+            "avg": 0.67,
+            "count": 3,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 0.89,
+            "count": 418,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 1.03,
+            "count": 1323,
+            "incomplete": false
+        },
+        "36": {
+            "avg": 0.99,
+            "count": 21,
+            "incomplete": false
+        },
+        "37": {
+            "avg": 0.86,
+            "count": 382,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 1.1,
+            "count": 1504,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 1.38,
+            "count": 1480,
+            "incomplete": false
+        },
+        "41": {
+            "avg": 0.44,
+            "count": 28,
+            "incomplete": false
+        },
+        "58": {
+            "avg": 0.7,
+            "count": 2,
+            "incomplete": false
+        },
+        "60": {
+            "avg": 1.38,
+            "count": 826,
+            "incomplete": false
+        },
+        "62": {
+            "avg": 0.53,
+            "count": 123,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 0.59,
+            "count": 148,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 0.7,
+            "count": 269,
+            "incomplete": false
+        },
+        "74": {
+            "avg": 1.54,
+            "count": 9,
+            "incomplete": false
+        },
+        "75": {
+            "avg": 0.92,
+            "count": 15,
+            "incomplete": false
+        },
+        "77": {
+            "avg": 0.97,
+            "count": 58,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 1.4,
+            "count": 423,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 1.6,
+            "count": 898,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 2.37,
+            "count": 621,
+            "incomplete": false
+        },
+        "86": {
+            "avg": 0.48,
+            "count": 4,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 0.8,
+            "count": 113,
+            "incomplete": false
+        }
+    },
+    "85": {
+        "9": {
+            "avg": 0.9,
+            "count": 8,
+            "incomplete": false
+        },
+        "11": {
+            "avg": 0.82,
+            "count": 10,
+            "incomplete": false
+        },
+        "14": {
+            "avg": 0.39,
+            "count": 33,
+            "incomplete": false
+        },
+        "15": {
+            "avg": 0.39,
+            "count": 53,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 0.56,
+            "count": 22,
+            "incomplete": false
+        },
+        "33": {
+            "avg": 0.7,
+            "count": 1,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 0.41,
+            "count": 43,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 1.02,
+            "count": 16,
+            "incomplete": false
+        },
+        "37": {
+            "avg": 0.33,
+            "count": 16,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 1.11,
+            "count": 14,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 1.22,
+            "count": 36,
+            "incomplete": false
+        },
+        "60": {
+            "avg": 0.91,
+            "count": 13,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 0.39,
+            "count": 21,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 0.39,
+            "count": 33,
+            "incomplete": false
+        },
+        "77": {
+            "avg": 1.74,
+            "count": 9,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 0.55,
+            "count": 126,
+            "incomplete": false
+        },
+        "81": {
+            "avg": 0.7,
+            "count": 1,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.89,
+            "count": 107,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 1.05,
+            "count": 58,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 1.27,
+            "count": 12,
+            "incomplete": false
+        }
+    },
+    "86": {
+        "1": {
+            "avg": 0.7,
+            "count": 11,
+            "incomplete": false
+        },
+        "9": {
+            "avg": 0.54,
+            "count": 3,
+            "incomplete": false
+        },
+        "12": {
+            "avg": 0.49,
+            "count": 30,
+            "incomplete": false
+        },
+        "13": {
+            "avg": 0.49,
+            "count": 32,
+            "incomplete": false
+        },
+        "14": {
+            "avg": 1.13,
+            "count": 28,
+            "incomplete": false
+        },
+        "15": {
+            "avg": 1.62,
+            "count": 7,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 0.51,
+            "count": 280,
+            "incomplete": false
+        },
+        "17": {
+            "avg": 0.77,
+            "count": 21,
+            "incomplete": false
+        },
+        "24": {
+            "avg": 1.59,
+            "count": 10,
+            "incomplete": false
+        },
+        "26": {
+            "avg": 1.57,
+            "count": 13,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 0.86,
+            "count": 332,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 1.01,
+            "count": 370,
+            "incomplete": false
+        },
+        "37": {
+            "avg": 1.14,
+            "count": 147,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 0.87,
+            "count": 298,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 0.47,
+            "count": 11,
+            "incomplete": false
+        },
+        "40": {
+            "avg": 0.76,
+            "count": 6,
+            "incomplete": false
+        },
+        "41": {
+            "avg": 0.65,
+            "count": 13,
+            "incomplete": false
+        },
+        "58": {
+            "avg": 0.3,
+            "count": 2,
+            "incomplete": false
+        },
+        "60": {
+            "avg": 1.24,
+            "count": 11,
+            "incomplete": false
+        },
+        "70": {
+            "avg": 0.7,
+            "count": 20,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 0.21,
+            "count": 72,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 0.74,
+            "count": 142,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.57,
+            "count": 117,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 0.52,
+            "count": 19,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 1.31,
+            "count": 9,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 0.47,
+            "count": 43,
+            "incomplete": false
+        }
+    },
+    "87": {
+        "3": {
+            "avg": 0.8,
+            "count": 4,
+            "incomplete": false
+        },
+        "11": {
+            "avg": 2.04,
+            "count": 159,
+            "incomplete": false
+        },
+        "12": {
+            "avg": 1.58,
+            "count": 91,
+            "incomplete": false
+        },
+        "13": {
+            "avg": 1.09,
+            "count": 160,
+            "incomplete": false
+        },
+        "14": {
+            "avg": 1.31,
+            "count": 662,
+            "incomplete": false
+        },
+        "15": {
+            "avg": 0.67,
+            "count": 157,
+            "incomplete": false
+        },
+        "16": {
+            "avg": 0.99,
+            "count": 2785,
+            "incomplete": false
+        },
+        "17": {
+            "avg": 1.06,
+            "count": 224,
+            "incomplete": false
+        },
+        "24": {
+            "avg": 1.17,
+            "count": 2,
+            "incomplete": false
+        },
+        "25": {
+            "avg": 1.05,
+            "count": 2,
+            "incomplete": false
+        },
+        "26": {
+            "avg": 1.42,
+            "count": 1,
+            "incomplete": false
+        },
+        "27": {
+            "avg": 3.04,
+            "count": 5,
+            "incomplete": false
+        },
+        "28": {
+            "avg": 1.44,
+            "count": 820,
+            "incomplete": false
+        },
+        "29": {
+            "avg": 1.58,
+            "count": 499,
+            "incomplete": false
+        },
+        "34": {
+            "avg": 1.31,
+            "count": 6049,
+            "incomplete": false
+        },
+        "35": {
+            "avg": 1.24,
+            "count": 6517,
+            "incomplete": false
+        },
+        "37": {
+            "avg": 2.33,
+            "count": 6782,
+            "incomplete": false
+        },
+        "38": {
+            "avg": 1.14,
+            "count": 4950,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 1.09,
+            "count": 1171,
+            "incomplete": false
+        },
+        "43": {
+            "avg": 1.29,
+            "count": 8,
+            "incomplete": false
+        },
+        "60": {
+            "avg": 0.83,
+            "count": 730,
+            "incomplete": false
+        },
+        "63": {
+            "avg": 1.85,
+            "count": 16,
+            "incomplete": false
+        },
+        "72": {
+            "avg": 0.99,
+            "count": 1364,
+            "incomplete": false
+        },
+        "73": {
+            "avg": 1.2,
+            "count": 3772,
+            "incomplete": false
+        },
+        "78": {
+            "avg": 0.81,
+            "count": 141,
+            "incomplete": false
+        },
+        "82": {
+            "avg": 1.71,
+            "count": 5,
+            "incomplete": false
+        },
+        "83": {
+            "avg": 0.89,
+            "count": 1160,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 1.06,
+            "count": 746,
+            "incomplete": false
+        },
+        "85": {
+            "avg": 0.91,
+            "count": 228,
+            "incomplete": false
+        },
+        "86": {
+            "avg": 1.09,
+            "count": 42,
+            "incomplete": false
+        }
+    },
+    "92": {
+        "27": {
+            "avg": 1.62,
+            "count": 1,
+            "incomplete": false
+        },
+        "28": {
+            "avg": 1.62,
+            "count": 1,
+            "incomplete": false
+        },
+        "84": {
+            "avg": 0.28,
+            "count": 4,
+            "incomplete": false
+        }
+    },
+    "104": {
+        "41": {
+            "avg": 0.84,
+            "count": 8,
+            "incomplete": false
+        },
+        "75": {
+            "avg": 0.84,
+            "count": 6,
+            "incomplete": false
+        },
+        "86": {
+            "avg": 1.16,
+            "count": 6,
+            "incomplete": false
+        },
+        "87": {
+            "avg": 1.16,
+            "count": 6,
+            "incomplete": false
+        }
+    },
+    "107": {
+        "11": {
+            "avg": 1.15,
+            "count": 5,
+            "incomplete": false
+        },
+        "60": {
+            "avg": 1.15,
+            "count": 15,
+            "incomplete": false
+        }
+    },
+    "110": {
+        "17": {
+            "avg": 1.77,
+            "count": 5,
+            "incomplete": false
+        },
+        "39": {
+            "avg": 1.77,
+            "count": 5,
+            "incomplete": false
+        }
+    }
+}

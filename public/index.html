@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freight Fusion - Dashboard</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Leaflet CSS & JS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- PapaParse for CSV parsing -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/papaparse/5.4.1/papaparse.min.js"></script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Turf.js for geo calculations -->
+    <script src='https://unpkg.com/@turf/turf@6/turf.min.js'></script>
+
+    <style>
+        /* Custom styles to complement Tailwind */
+        .leaflet-tooltip.price-tooltip {
+            background-color: transparent;
+            border: none;
+            box-shadow: none;
+            font-weight: bold;
+            color: #000;
+            font-size: 12px;
+            text-shadow: 1px 1px 2px #fff, -1px -1px 2px #fff, 1px -1px 2px #fff, -1px 1px 2px #fff;
+        }
+        .leaflet-tooltip.region-tooltip {
+            background-color: rgba(37, 99, 235, 0.95);
+            border: 2px solid white;
+            border-radius: 6px;
+            color: white;
+            font-weight: 600;
+            font-size: 13px;
+            padding: 4px 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        }
+        .leaflet-tooltip.region-tooltip::before {
+            border-top-color: rgba(37, 99, 235, 0.95);
+        }
+        /* Ukryj tylko tooltips z cenami przy małym zoom, nie tooltips regionów */
+        .zoomed-out .leaflet-tooltip.price-tooltip { 
+            display: none; 
+        }
+        /* Wyłącz domyślny focus outline dla regionów na mapie */
+        .leaflet-interactive:focus {
+            outline: none !important;
+        }
+        svg.leaflet-zoom-animated path {
+            outline: none !important;
+        }
+    </style>
+</head>
+<body class="w-full h-screen bg-gray-50 flex flex-col">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm border-b px-6 py-4">
+        <div class="flex items-center justify-between">
+            <div>
+                <h1 class="text-2xl font-bold text-gray-900">Freight Fusion</h1>
+                <p class="text-sm text-gray-600">Aktualne stawki transportowe w czasie rzeczywistym</p>
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="flex items-center gap-2 text-sm">
+                    <div id="data-source-indicator" class="flex items-center gap-2 bg-blue-50 px-3 py-1.5 rounded-lg border border-blue-200">
+                        <div class="w-2 h-2 bg-blue-600 rounded-full animate-pulse"></div>
+                        <span class="font-medium text-blue-900">Trans.eu</span>
+                    </div>
+                </div>
+                <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 flex items-center gap-2">
+                    <i data-lucide="bell" class="w-4 h-4"></i>
+                    Alerty cenowe
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Filters -->
+    <div class="bg-white border-b px-6 py-3">
+        <div class="flex items-center gap-6">
+            <div class="flex items-center gap-3">
+                <span class="text-sm font-medium text-gray-700">Źródło danych:</span>
+                <div id="data-source-switcher" class="inline-flex rounded-lg border border-gray-300 p-1 bg-gray-50">
+                    <button data-source="transeu" class="px-4 py-1.5 rounded-md text-sm font-medium transition-all bg-white text-blue-600 shadow-sm">Trans.eu</button>
+                    <button data-source="timo" class="px-4 py-1.5 rounded-md text-sm font-medium transition-all text-gray-600 hover:text-gray-900">Timocom</button>
+                </div>
+            </div>
+            <div class="h-6 w-px bg-gray-300"></div>
+            <div class="flex items-center gap-2">
+                <span class="text-sm font-medium text-gray-700">Okres:</span>
+                <div id="time-period-switcher">
+                    <button data-period="all" class="px-3 py-1 rounded text-sm font-medium transition-colors bg-blue-600 text-white">Cały okres</button>
+                    <button data-period="7days" class="px-3 py-1 rounded text-sm font-medium transition-colors bg-gray-100 text-gray-700 hover:bg-gray-200">7 dni</button>
+                    <button data-period="14days" class="px-3 py-1 rounded text-sm font-medium transition-colors bg-gray-100 text-gray-700 hover:bg-gray-200">14 dni</button>
+                    <button data-period="30days" class="px-3 py-1 rounded text-sm font-medium transition-colors bg-gray-100 text-gray-700 hover:bg-gray-200">30 dni</button>
+                </div>
+            </div>
+            <div class="h-6 w-px bg-gray-300"></div>
+            <div class="flex items-center gap-2">
+                <span class="text-sm font-medium text-gray-700">Pojazd:</span>
+                <select id="vehicle-select" class="border border-gray-300 rounded px-3 py-1 text-sm"></select>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex overflow-hidden">
+        <!-- Sidebar -->
+        <aside class="w-96 bg-white border-r flex flex-col">
+            <!-- Tabs -->
+            <div class="flex border-b">
+                <button data-tab="regions" class="flex-1 px-4 py-3 text-sm font-medium flex items-center justify-center gap-2 border-b-2 border-blue-600 text-blue-600">
+                    <i data-lucide="map-pin" class="w-4 h-4"></i> Regiony
+                </button>
+                <button data-tab="calculator" class="flex-1 px-4 py-3 text-sm font-medium flex items-center justify-center gap-2 text-gray-600 hover:text-gray-900">
+                    <i data-lucide="calculator" class="w-4 h-4"></i> Kalkulator
+                </button>
+                <button data-tab="top" class="flex-1 px-4 py-3 text-sm font-medium flex items-center justify-center gap-2 text-gray-600 hover:text-gray-900">
+                    <i data-lucide="trending-up" class="w-4 h-4"></i> Top kierunki
+                </button>
+            </div>
+
+            <!-- Tab Content -->
+            <div id="sidebar-content" class="flex-1 overflow-y-auto p-4">
+                <!-- Regiony Tab Content (default) -->
+                <div id="tab-content-regions"></div>
+                <!-- Kalkulator Tab Content (hidden) -->
+                <div id="tab-content-calculator" class="hidden"></div>
+                <!-- Top Kierunki Tab Content (hidden) -->
+                <div id="tab-content-top" class="hidden"></div>
+            </div>
+        </aside>
+
+        <!-- Map Area -->
+        <div id="map" class="flex-1 bg-gray-100 relative overflow-hidden"></div>
+    </main>
+
+    <script>
+        // --- STATE MANAGEMENT ---
+        let map, voronoiLayer, circlesLayer;
+        let allRegionsData = []; // To store {id, identifier, feature} for searching
+        let pricesData = {};
+        let topRoutesData = [];
+        let postalCodeMapping = {}; // Mapowanie kodów pocztowych do regionów
+
+        let state = {
+            currentSource: 'transeu',
+            currentPeriod: 'all',
+            currentVehicle: 'lorry',
+            activeTab: 'regions',
+            selectedStartRegionId: null,
+            selectedDestRegionId: null,
+            regionSearchQuery: '',
+            regionSearchQueryInput: '',
+            routeFromId: null,
+            routeToId: null,
+            routeFromIdInput: '',
+            routeToIdInput: '',
+            isCalculatorRendered: false,
+            sortMethod: 'lcb', // lcb, weighted, opportunities, bayesian
+        };
+
+        // --- DATA SOURCES CONFIG ---
+        const dataSources = {
+            transeu: {
+                voronoi: 'voronoi_regions.geojson',
+                postalCodeMapping: 'postal_code_to_region_transeu.json',
+                vehicles: {
+                    'lorry': { label: 'Ciężarówka' }
+                }
+            },
+            timo: {
+                voronoi: 'voronoi_regions_timo.geojson',
+                postalCodeMapping: 'postal_code_to_region_timo.json',
+                vehicles: {
+                    'trailer': { label: 'Naczepa (Trailer)' },
+                    'vehicle_up_to_3_5_t': { label: 'do 3.5t' },
+                    'vehicle_up_to_12_t': { label: 'do 12t' }
+                }
+            }
+        };
+
+        // --- DOM ELEMENTS ---
+        const DOMElements = {
+            sidebarContent: document.getElementById('sidebar-content'),
+            regionsTab: document.getElementById('tab-content-regions'),
+            calculatorTab: document.getElementById('tab-content-calculator'),
+            topTab: document.getElementById('tab-content-top'),
+            vehicleSelect: document.getElementById('vehicle-select'),
+            dataSourceSwitcher: document.getElementById('data-source-switcher'),
+            timePeriodSwitcher: document.getElementById('time-period-switcher'),
+            dataSourceIndicator: document.getElementById('data-source-indicator'),
+        };
+
+        // --- UTILS ---
+        function isPotentialPostalCode(query) {
+            // Checks for a pattern like 'DE12' or 'PL 67'. Two letters, optional space/dash, then digits.
+            const normalized = query.replace(/\s|-/g, '');
+            return /^[a-zA-Z]{2}\d+/.test(normalized) && normalized.length < 10;
+        }
+
+        function findClosestRegionByNumber(query) {
+            const normalized = query.replace(/\s|-/g, '').toUpperCase();
+            
+            // Spróbuj znaleźć w mapowaniu kodów pocztowych
+            if (postalCodeMapping[normalized]) {
+                const regionId = postalCodeMapping[normalized].region_id;
+                const closestRegion = allRegionsData.find(r => r.id === regionId);
+                return closestRegion || null;
+            }
+            
+            // Fallback: stara logika oparta na numerach (na wypadek, gdyby mapowanie nie działało)
+            const countryMatch = normalized.match(/^[A-Z]{2}/);
+            const numberMatch = normalized.match(/\d+/);
+
+            if (!countryMatch || !numberMatch) return null;
+
+            const countryCode = countryMatch[0];
+            const targetNumber = parseInt(numberMatch[0], 10);
+
+            const regionsInCountry = allRegionsData.filter(r => 
+                r.identifier.toUpperCase().startsWith(countryCode)
+            );
+
+            let closestRegion = null;
+            let smallestDifference = Infinity;
+
+            for (const region of regionsInCountry) {
+                const regionNumberMatch = region.identifier.match(/(\d+)/);
+                if (regionNumberMatch) {
+                    const regionNumber = parseInt(regionNumberMatch[0], 10);
+                    const difference = Math.abs(targetNumber - regionNumber);
+
+                    if (difference < smallestDifference) {
+                        smallestDifference = difference;
+                        closestRegion = region;
+                    }
+                }
+            }
+            
+            return closestRegion;
+        }
+
+        function getRegionIdentifier(props) {
+            if (props && props.country && props.postal_code) return `${props.country}-${String(props.postal_code).substring(0, 2)}`;
+            return `Region ${props.id}`; // Fallback
+        }
+
+        function getPriceColorClass(price, min, max) {
+            if (price === null || price === undefined) return 'text-gray-500';
+            if (min === max) return 'text-green-600';
+            const ratio = (price - min) / (max - min);
+            if (ratio < 0.33) return 'text-green-600';
+            if (ratio < 0.66) return 'text-yellow-600';
+            return 'text-red-600';
+        }
+
+        function getMapColor(price, minPrice, maxPrice) {
+            if (price === null || price === undefined || minPrice === maxPrice) return '#CCCCCC'; // Grey for no data
+            const ratio = (price - minPrice) / (maxPrice - minPrice);
+            const hue = 120 - (ratio * 120); // From green (120) to red (0)
+            return `hsl(${hue}, 80%, 60%)`;
+        }
+
+        function calculateAllRoutes() {
+            const allRoutes = [];
+            if (!pricesData || !allRegionsData.length) return [];
+
+            for (const startId in pricesData) {
+                const startRegion = allRegionsData.find(r => r.id == startId);
+                if (!startRegion) continue;
+
+                for (const destId in pricesData[startId]) {
+                    const destRegion = allRegionsData.find(r => r.id == destId);
+                    if (!destRegion) continue;
+
+                    const priceData = pricesData[startId][destId];
+                    allRoutes.push({
+                        from: startRegion,
+                        to: destRegion,
+                        avgPrice: priceData.avg,
+                        medianPrice: priceData.median !== undefined ? priceData.median : null,
+                        offers: priceData.count !== undefined ? priceData.count : Math.floor(Math.random() * 20) + 5,
+                        incomplete: priceData.incomplete || false
+                    });
+                }
+            }
+            return allRoutes;
+        }
+
+        // --- SORTING METHODS ---
+        
+        /**
+         * Oblicza wskaźnik sortowania dla trasy według wybranej metody
+         * @param {object} route - Obiekt trasy z avgPrice i offers
+         * @param {string} method - Metoda sortowania: 'lcb', 'weighted', 'opportunities', 'bayesian'
+         * @param {object} globalStats - Statystyki globalne (dla metody bayesian)
+         * @returns {number} - Wskaźnik sortowania (wyższy = lepsza trasa)
+         */
+        function calculateSortScore(route, method, globalStats = {}) {
+            const price = route.avgPrice;
+            const count = route.offers;
+            
+            switch(method) {
+                case 'lcb': // Lower Confidence Bound (konserwatywne)
+                    // Karze kierunki z małą liczbą ofert
+                    // Wskaźnik = Cena - (k × σ / √n)
+                    // Zakładamy σ ≈ 20% średniej ceny jako przybliżenie odchylenia
+                    const k = 1.5; // Współczynnik pewności
+                    const estimatedStd = price * 0.2; // Przybliżone odchylenie standardowe
+                    const penalty = count > 0 ? (k * estimatedStd / Math.sqrt(count)) : price;
+                    return price - penalty;
+                    
+                case 'weighted': // Wyważona średnia z funkcją nasycenia
+                    // Premiuje kierunki z większą liczbą ofert do pewnego progu
+                    const saturationThreshold = 500; // Próg nasycenia
+                    const weight = Math.min(count / saturationThreshold, 1.0);
+                    return price * weight;
+                    
+                case 'opportunities': // Opportunities Score
+                    // Wykorzystuje logarytm do zrównoważenia ceny i liczby ofert
+                    return price * Math.log(1 + count);
+                    
+                case 'bayesian': // Bayesowskie podejście
+                    // Średnia bayesowska = (n × Średnia + m × Prior) / (n + m)
+                    const m = 50; // Siła prior
+                    const prior = globalStats.globalAvg || price; // Globalna średnia
+                    return (count * price + m * prior) / (count + m);
+                    
+                default:
+                    return price; // Fallback: prosta średnia
+            }
+        }
+        
+        /**
+         * Sortuje trasy według wybranej metody
+         * @param {array} routes - Tablica tras do posortowania
+         * @param {string} method - Metoda sortowania
+         * @returns {array} - Posortowana tablica tras (malejąco)
+         */
+        function sortRoutes(routes, method = null) {
+            if (!method) method = state.sortMethod;
+            
+            // Oblicz globalną średnią dla metody bayesian
+            let globalStats = {};
+            if (method === 'bayesian' && routes.length > 0) {
+                const totalPrice = routes.reduce((sum, r) => sum + r.avgPrice, 0);
+                globalStats.globalAvg = totalPrice / routes.length;
+            }
+            
+            // Dodaj wskaźnik sortowania do każdej trasy
+            const routesWithScore = routes.map(route => ({
+                ...route,
+                sortScore: calculateSortScore(route, method, globalStats)
+            }));
+            
+            // Sortuj malejąco według wskaźnika
+            return routesWithScore.sort((a, b) => b.sortScore - a.sortScore);
+        }
+
+        /**
+         * Zwraca opis metody sortowania
+         */
+        function getSortMethodDescription(method) {
+            const descriptions = {
+                'lcb': 'Karze kierunki z małą liczbą ofert - im więcej ofert, tym wyżej w rankingu.',
+                'opportunities': 'Balansuje cenę i liczbę ofert używając logarytmu.',
+                'weighted': 'Premiuje kierunki do progu 500 ofert, powyżej pełna waga.',
+                'bayesian': 'Używa globalnej średniej jako punktu odniesienia dla tras z małą próbką.'
+            };
+            return descriptions[method] || '';
+        }
+        
+        /**
+         * Zmienia metodę sortowania i odświeża widok
+         */
+        function changeSortMethod(method) {
+            state.sortMethod = method;
+            // Odśwież aktualną zakładkę
+            if (state.activeTab === 'regions' && state.selectedStartRegionId) {
+                renderRoutesFromRegion();
+            } else if (state.activeTab === 'top') {
+                renderTopRoutesTab();
+            }
+            // Odśwież kolorowanie na mapie
+            updateMapStyles();
+        }
+
+        // --- RENDER FUNCTIONS ---
+        function renderRegionsTab() {
+            if (state.selectedStartRegionId) {
+                renderRoutesFromRegion();
+            } else {
+                // Render the entire tab structure only once.
+                if (!DOMElements.regionsTab.querySelector('#region-search-container')) {
+                    DOMElements.regionsTab.innerHTML = `
+                        <div id="region-search-container" class="mb-4">
+                            ${renderAutocomplete('Wyszukaj region startowy', 'regionSearchQuery', 'Wpisz kod lub nazwę regionu...')}
+                        </div>
+                        <div class="text-xs text-gray-600 mb-3 bg-gray-50 p-3 rounded-lg">
+                            💡 Wybierz region, z którego chcesz zobaczyć dostępne relacje i stawki.
+                        </div>
+                        <div id="region-list-container" class="space-y-2"></div>
+                    `;
+                    // Attach listener programmatically after creation
+                    const regionSearchInput = document.getElementById('input-regionSearchQuery');
+                    if (regionSearchInput) {
+                        regionSearchInput.addEventListener('input', (e) => handleRegionSearch(e.target.value));
+                    }
+                }
+                // Always update only the list of regions
+                updateRegionList();
+            }
+        }
+
+        async function updateRegionList() {
+            const container = document.getElementById('region-list-container');
+            if (!container) return;
+
+            const query = state.regionSearchQuery;
+            const normalizedQuery = query.toLowerCase().replace(/\s|-/g, '');
+            
+            let filtered = [];
+            if (query) {
+                filtered = allRegionsData.filter(r => 
+                    r.identifier.toLowerCase().replace(/\s|-/g, '').includes(normalizedQuery)
+                );
+            } else {
+                filtered = allRegionsData.slice(0, 50); // Show first 50 by default
+            }
+
+            let content = '';
+            if (filtered.length > 0) {
+                content = filtered.map(region => `
+                    <div onclick="selectStartRegion(${region.id})" class="p-3 rounded-lg border border-gray-200 hover:border-blue-300 bg-white cursor-pointer transition-all hover:shadow-sm">
+                        <div class="font-semibold text-gray-900">${region.identifier}</div>
+                    </div>
+                `).join('');
+            } else if (query && isPotentialPostalCode(query)) {
+                // If no results, and it's a postal code, find closest region using precomputed mapping
+                const closestRegion = findClosestRegionByNumber(query);
+                if (closestRegion) {
+                    content = `
+                        <div onclick="selectStartRegion(${closestRegion.id})" class="p-3 rounded-lg border border-blue-400 bg-blue-50 hover:border-blue-500 cursor-pointer transition-all hover:shadow-sm">
+                            <div class="font-semibold text-gray-900">${closestRegion.identifier}</div>
+                            <div class="text-sm text-blue-700">Najbliższy region (zawiera ${query})</div>
+                        </div>
+                    `;
+                } else {
+                    content = `<div class="text-center py-8 text-gray-500">Nie znaleziono regionów dla "${query}"</div>`;
+                }
+            } else if (query) {
+                content = `<div class="text-center py-8 text-gray-500">Nie znaleziono regionów dla "${query}"</div>`;
+            }
+
+            container.innerHTML = content;
+        }
+
+        function renderRoutesFromRegion() {
+            const startRegion = allRegionsData.find(r => r.id === state.selectedStartRegionId);
+            if (!startRegion) return;
+
+            const regionPrices = pricesData[state.selectedStartRegionId] || {};
+            const routes = Object.entries(regionPrices).map(([destId, priceData]) => {
+                const destRegion = allRegionsData.find(r => r.id == destId);
+                if (!destRegion) return null;
+                return {
+                    dest: destRegion,
+                    avgPrice: priceData.avg,
+                    medianPrice: priceData.median !== undefined ? priceData.median : null,
+                    offers: priceData.count !== undefined ? priceData.count : Math.floor(Math.random() * 40) + 5,
+                    incomplete: priceData.incomplete || false
+                };
+            }).filter(Boolean);
+            
+            // Sortuj według wybranej metody
+            const sortedRoutes = sortRoutes(routes);
+
+            let content = `
+                <div class="flex items-center gap-2 bg-blue-50 border border-blue-200 rounded-lg px-4 py-3 mb-4">
+                    <i data-lucide="map-pin" class="w-5 h-5 text-blue-600"></i>
+                    <div class="flex-1">
+                        <div class="font-semibold text-gray-900">${startRegion.identifier}</div>
+                        <div class="text-sm text-gray-600">Region startowy</div>
+                    </div>
+                    <button onclick="unselectStartRegion()" class="text-blue-600 hover:text-blue-800 text-sm font-medium">Zmień</button>
+                </div>
+                <div class="mb-3">
+                    <label class="text-xs font-medium text-gray-700 block mb-2">Sortowanie tras:</label>
+                    <select class="w-full border border-gray-300 rounded px-2 py-1.5 text-xs" onchange="changeSortMethod(this.value)">
+                        <option value="lcb" ${state.sortMethod === 'lcb' ? 'selected' : ''}>LCB - Konserwatywne</option>
+                        <option value="opportunities" ${state.sortMethod === 'opportunities' ? 'selected' : ''}>Opportunities Score</option>
+                        <option value="weighted" ${state.sortMethod === 'weighted' ? 'selected' : ''}>Wyważona średnia</option>
+                        <option value="bayesian" ${state.sortMethod === 'bayesian' ? 'selected' : ''}>Bayesowska</option>
+                    </select>
+                </div>
+                <div class="text-xs font-medium text-gray-700 mb-3">Relacje z regionu ${startRegion.identifier} (${sortedRoutes.length} dostępnych)</div>
+                <div class="space-y-2">`;
+            
+            if (sortedRoutes.length > 0) {
+                 const scores = sortedRoutes.map(r => r.sortScore);
+                 const minScore = Math.min(...scores), maxScore = Math.max(...scores);
+
+                content += sortedRoutes.map(route => `
+                    <div onclick="selectDestRegion(${route.dest.id})" class="p-3 rounded-lg border cursor-pointer transition-all ${state.selectedDestRegionId == route.dest.id ? 'border-blue-600 bg-blue-50' : 'border-gray-200 hover:border-gray-300 bg-white'}">
+                        <div class="flex items-start justify-between mb-2">
+                            <div class="font-semibold text-gray-900">→ ${route.dest.identifier}</div>
+                            <div class="text-right">
+                                <div class="text-lg font-bold ${getPriceColorClass(route.sortScore, minScore, maxScore)}">${route.avgPrice.toFixed(2)}€</div>
+                                <div class="text-xs">za km</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between text-xs">
+                            <span class="text-gray-600">${route.offers} ofert${route.incomplete ? ' <span class="text-yellow-600" title="Dane niekompletne">⚠</span>' : ''}</span>
+                            ${route.medianPrice !== null ? `<span class="text-gray-500">Mediana: ${route.medianPrice.toFixed(2)}€</span>` : ''}
+                        </div>
+                    </div>
+                `).join('');
+            } else {
+                content += `<div class="text-center py-8 text-gray-500">Brak danych o cenach dla tego regionu.</div>`;
+            }
+
+            content += `</div>`;
+            DOMElements.regionsTab.innerHTML = content;
+            lucide.createIcons(); // Re-render icons
+        }
+
+        function renderCalculatorTab() {
+            // Render the calculator structure only once.
+            if (!state.isCalculatorRendered) {
+                DOMElements.calculatorTab.innerHTML = `
+                    <div class="space-y-4">
+                        ${renderAutocomplete('Skąd', 'routeFromId', 'Wpisz kod lub nazwę regionu...')}
+                        ${renderAutocomplete('Dokąd', 'routeToId', 'Wpisz kod lub nazwę regionu...')}
+                        <div id="calculator-results"></div>
+                        <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-3 mt-4">
+                            <div class="text-xs text-yellow-800">
+                                💡 To szacunkowa wartość. Rzeczywiste stawki mogą się różnić.
+                            </div>
+                        </div>
+                    </div>`;
+                state.isCalculatorRendered = true;
+                
+                // Always sync the UI with the current state when the tab is shown.
+            const fromInput = document.getElementById('input-routeFromId');
+            const toInput = document.getElementById('input-routeToId');
+            const regionSearchInput = document.getElementById('input-regionSearchQuery');
+            fromInput.value = state.routeFromIdInput || '';
+            toInput.value = state.routeToIdInput || '';
+            regionSearchInput.value = state.regionSearchQueryInput || '';
+                
+                // Attach event listeners programmatically (only once)
+                fromInput.addEventListener('input', (e) => handleAutocompleteInput('routeFromId', e.target.value));
+                toInput.addEventListener('input', (e) => handleAutocompleteInput('routeToId', e.target.value));
+                fromInput.addEventListener('focus', () => showSuggestions('routeFromId'));
+                toInput.addEventListener('focus', () => showSuggestions('routeToId'));
+                
+                // Pre-populate suggestions for regions tab only once
+                populateSuggestions('regionSearchQuery');
+            }
+
+            // Only update results, never touch the input fields after initial render
+            updateCalculatorResults();
+        }
+
+        function updateCalculatorResults() {
+            const resultsContainer = document.getElementById('calculator-results');
+            if (!resultsContainer) return;
+
+            const fromRegion = allRegionsData.find(r => r.id === state.routeFromId);
+            const toRegion = allRegionsData.find(r => r.id === state.routeToId);
+
+            if (!fromRegion || !toRegion) {
+                resultsContainer.innerHTML = '';
+                return;
+            }
+
+            const priceData = pricesData[fromRegion.id]?.[toRegion.id];
+            if (priceData) {
+                const distance = 850; // Placeholder
+                const reverseData = pricesData[toRegion.id]?.[fromRegion.id];
+                const totalOffers = (priceData.count || 20) + (reverseData?.count || 20);
+                const hasIncomplete = priceData.incomplete || reverseData?.incomplete || false;
+                resultsContainer.innerHTML = `
+                    <div class="bg-blue-50 border border-blue-200 rounded-lg p-4 space-y-3 mt-4">
+                        <div class="text-sm font-medium text-gray-700">Szacunkowe koszty:</div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-600">Średnia stawka:</span>
+                            <span class="text-lg font-bold text-blue-600">${priceData.avg.toFixed(2)}€/km</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-gray-600">Dystans (szac.):</span>
+                            <span class="font-semibold">${distance} km</span>
+                        </div>
+                        <div class="flex justify-between items-center pt-2 border-t border-blue-200">
+                            <span class="text-sm text-gray-600">Oferty:</span>
+                            <span class="font-semibold text-gray-900">${totalOffers} ogółem${hasIncomplete ? ' <span class="text-yellow-600" title="Dane niekompletne">⚠</span>' : ''}</span>
+                        </div>
+                        <div class="pt-3 border-t border-blue-200">
+                            <div class="flex justify-between items-center">
+                                <span class="font-medium text-gray-900">Razem (szac.):</span>
+                                <span class="text-2xl font-bold text-blue-600">~${(priceData.avg * distance).toFixed(0)}€</span>
+                            </div>
+                        </div>
+                    </div>`;
+            } else {
+                resultsContainer.innerHTML = `<div class="text-center py-4 text-gray-500 mt-4">Brak bezpośrednich danych o cenie dla tej relacji.</div>`;
+            }
+        }
+
+        function renderAutocomplete(label, stateKey, placeholder) {
+            // We no longer set the value via HTML attribute to prevent focus loss.
+            // The value will be set programmatically after the element is in the DOM.
+            return `
+                <div class="relative" id="autocomplete-wrapper-${stateKey}">
+                    <label class="block text-sm font-medium text-gray-700 mb-2">${label}</label>
+                    <input 
+                        type="text" 
+                        id="input-${stateKey}"
+                        placeholder="${placeholder}"
+                        class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-blue-500"
+                        value="${state[stateKey] || ''}"
+                    />
+                    <div id="suggestions-${stateKey}" class="hidden absolute z-10 w-full mt-1 bg-white border border-gray-300 rounded-lg shadow-lg max-h-60 overflow-y-auto"></div>
+                </div>
+            `;
+        }
+
+        function populateSuggestions(stateKey) {
+            const suggestionsContainer = document.getElementById(`suggestions-${stateKey}`);
+            
+            // Create ALL suggestion items once
+            suggestionsContainer.innerHTML = allRegionsData.map(region => `
+                <div data-region-id="${region.id}" data-identifier="${region.identifier}" class="suggestion-item px-3 py-2 hover:bg-blue-50 cursor-pointer" style="display: none;">
+                    <div class="font-semibold text-sm">${region.identifier}</div>
+                </div>
+            `).join('');
+            
+            // Click handlers are now added inline with onclick in the dynamically generated HTML.
+        }
+
+        async function handleAutocompleteInput(stateKey, value) {
+            const suggestionsContainer = document.getElementById(`suggestions-${stateKey}`);
+            state[stateKey + 'Input'] = value;
+
+            if (!value) {
+                state[stateKey] = null;
+                suggestionsContainer.classList.add('hidden');
+                updateCalculatorResults();
+                return;
+            }
+
+            const searchLower = value.toLowerCase().replace(/\s|-/g, '');
+            const filtered = allRegionsData.filter(r => 
+                r.identifier.toLowerCase().replace(/\s|-/g, '').includes(searchLower)
+            );
+
+            let content = '';
+            if (filtered.length > 0) {
+                content = filtered.map(region => `
+                    <div onclick="selectAutocompleteRegion('${stateKey}', ${region.id})" class="suggestion-item px-3 py-2 hover:bg-blue-50 cursor-pointer">
+                        <div class="font-semibold text-sm">${region.identifier}</div>
+                    </div>
+                `).join('');
+                suggestionsContainer.innerHTML = content;
+                suggestionsContainer.classList.remove('hidden');
+            } else if (isPotentialPostalCode(value)) {
+                const closestRegion = findClosestRegionByNumber(value);
+                if (closestRegion) {
+                    content = `
+                        <div onclick="selectAutocompleteRegion('${stateKey}', ${closestRegion.id})" class="suggestion-item px-3 py-2 hover:bg-blue-50 cursor-pointer">
+                            <div class="font-semibold text-sm">${closestRegion.identifier}</div>
+                            <div class="text-xs text-blue-700">Najbliższy region (zawiera ${value})</div>
+                        </div>
+                    `;
+                    suggestionsContainer.innerHTML = content;
+                } else {
+                    suggestionsContainer.classList.add('hidden');
+                }
+            } else {
+                suggestionsContainer.classList.add('hidden');
+            }
+        }
+
+        function selectAutocompleteRegion(stateKey, regionId) {
+            state[stateKey] = regionId;
+            const selectedRegion = allRegionsData.find(r => r.id === regionId);
+            if (selectedRegion) {
+                // Update the input field's value
+                const input = document.getElementById(`input-${stateKey}`);
+                input.value = selectedRegion.identifier;
+                state[stateKey + 'Input'] = selectedRegion.identifier;
+            }
+            
+            // Hide suggestions
+            document.getElementById(`suggestions-${stateKey}`).classList.add('hidden');
+
+            // Update only the results, not the whole tab
+            updateCalculatorResults();
+
+            // For region search, also update the visible list
+            if (stateKey === 'regionSearchQuery') {
+                renderRegionSelectionList();
+            }
+        }
+
+        function showSuggestions(stateKey) {
+            const suggestionsContainer = document.getElementById(`suggestions-${stateKey}`);
+            if (suggestionsContainer.innerHTML.trim() !== '') {
+                suggestionsContainer.classList.remove('hidden');
+            }
+        }
+
+        function setupGlobalClickListener() {
+            document.addEventListener('click', (event) => {
+                const fromWrapper = document.getElementById('autocomplete-wrapper-routeFromId');
+                const toWrapper = document.getElementById('autocomplete-wrapper-routeToId');
+                const regionSearchWrapper = document.getElementById('autocomplete-wrapper-regionSearchQuery');
+                if (fromWrapper && !fromWrapper.contains(event.target)) {
+                    document.getElementById('suggestions-routeFromId').classList.add('hidden');
+                }
+                if (toWrapper && !toWrapper.contains(event.target)) {
+                    document.getElementById('suggestions-routeToId').classList.add('hidden');
+                }
+                if (regionSearchWrapper && !regionSearchWrapper.contains(event.target)) {
+                    document.getElementById('suggestions-regionSearchQuery').classList.add('hidden');
+                }    
+            });
+        }
+
+
+        function renderTopRoutesTab() {
+            const allRoutes = calculateAllRoutes();
+            const sortedRoutes = sortRoutes(allRoutes);
+            const topRoutes = sortedRoutes.slice(0, 25);
+
+            let content = `
+                <div class="mb-4">
+                    <h3 class="font-semibold text-gray-900 mb-2">Najlepiej płatne kierunki</h3>
+                    <p class="text-xs text-gray-600 bg-green-50 p-3 rounded-lg border border-green-200">
+                        💰 Lista tras o najlepszym wskaźniku opłacalności.
+                    </p>
+                </div>
+                <div class="mb-4">
+                    <label class="text-xs font-medium text-gray-700 block mb-2">Metoda sortowania:</label>
+                    <select id="sort-method-select" class="w-full border border-gray-300 rounded px-3 py-2 text-sm" onchange="changeSortMethod(this.value)">
+                        <option value="lcb" ${state.sortMethod === 'lcb' ? 'selected' : ''}>LCB - Konserwatywne (polecane)</option>
+                        <option value="opportunities" ${state.sortMethod === 'opportunities' ? 'selected' : ''}>Opportunities Score</option>
+                        <option value="weighted" ${state.sortMethod === 'weighted' ? 'selected' : ''}>Wyważona średnia</option>
+                        <option value="bayesian" ${state.sortMethod === 'bayesian' ? 'selected' : ''}>Bayesowska</option>
+                    </select>
+                    <p class="text-xs text-gray-500 mt-1" id="sort-method-description">
+                        ${getSortMethodDescription(state.sortMethod)}
+                    </p>
+                </div>
+                <div class="space-y-2">
+            `;
+
+            if (topRoutes.length > 0) {
+                const scores = topRoutes.map(r => r.sortScore);
+                const minScore = Math.min(...scores), maxScore = Math.max(...scores);
+
+                content += topRoutes.map((route, idx) => `
+                    <div 
+                        key="${route.from.id}-${route.to.id}"
+                        class="p-3 rounded-lg border border-gray-200 bg-white hover:border-blue-300 transition-all cursor-pointer"
+                        onclick="navigateToCalculator(${route.from.id}, ${route.to.id})"
+                    >
+                        <div class="flex items-start justify-between mb-2">
+                            <div class="flex items-center gap-2 flex-1">
+                                <div class="flex items-center justify-center w-6 h-6 rounded-full bg-gradient-to-br from-yellow-400 to-orange-500 text-white text-xs font-bold">${idx + 1}</div>
+                                <div class="flex items-center gap-2 flex-1">
+                                    <div>
+                                        <div class="font-semibold text-gray-900 text-sm">${route.from.identifier}</div>
+                                    </div>
+                                    <i data-lucide="arrow-right" class="w-4 h-4 text-gray-400"></i>
+                                    <div>
+                                        <div class="font-semibold text-gray-900 text-sm">${route.to.identifier}</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-right ml-3">
+                                <div class="text-xl font-bold ${getPriceColorClass(route.sortScore, minScore, maxScore)}">${route.avgPrice.toFixed(2)}€</div>
+                                <div class="text-xs text-gray-500">za km</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between text-xs pl-8">
+                            <span class="text-gray-600">${route.offers} ofert${route.incomplete ? ' <span class="text-yellow-600" title="Dane niekompletne">⚠</span>' : ''}</span>
+                            ${route.medianPrice !== null ? `<span class="text-gray-500">Mediana: ${route.medianPrice.toFixed(2)}€</span>` : ''}
+                        </div>
+                    </div>
+                `).join('');
+            } else {
+                content += `<div class="text-center py-8 text-gray-500">Brak danych do wygenerowania topowych tras.</div>`;
+            }
+            
+            content += `</div>`;
+            DOMElements.topTab.innerHTML = content;
+            lucide.createIcons();
+        }
+
+        // --- MAP FUNCTIONS ---
+        function initializeMap() {
+            map = L.map('map').setView([54, 15], 5);
+            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap' }).addTo(map);
+            map.on('zoomend', () => map.getContainer().classList.toggle('zoomed-out', map.getZoom() <= 6));
+            map.getContainer().classList.toggle('zoomed-out', map.getZoom() <= 6);
+            
+            // Zamknij wszystkie tooltips podczas przesuwania mapy
+            map.on('movestart', () => {
+                map.eachLayer((layer) => {
+                    if (layer.getTooltip && layer.getTooltip()) {
+                        layer.closeTooltip();
+                    }
+                });
+            });
+        }
+
+        function onEachFeature(feature, layer) {
+            const regionIdentifier = getRegionIdentifier(feature.properties);
+            
+            // Dodaj tooltip z kodem regionu
+            layer.bindTooltip(regionIdentifier, {
+                permanent: false,
+                direction: 'center',
+                className: 'region-tooltip'
+            });
+            
+            layer.on('click', () => selectStartRegion(feature.properties.id));
+        }
+
+        function updateMapStyles() {
+            if (!voronoiLayer) return;
+
+            if (!state.selectedStartRegionId) {
+                // Reset all styles to default
+                voronoiLayer.eachLayer(l => voronoiLayer.resetStyle(l));
+                return;
+            }
+            
+            const regionPrices = pricesData[state.selectedStartRegionId] || {};
+            
+            // Przygotuj trasy dla obliczenia wskaźników
+            const routes = Object.entries(regionPrices).map(([destId, priceData]) => ({
+                id: parseInt(destId),
+                avgPrice: priceData.avg,
+                offers: priceData.count !== undefined ? priceData.count : 10
+            })).filter(r => r.avgPrice !== null);
+            
+            // Oblicz wskaźniki sortowania dla wszystkich tras
+            let globalStats = {};
+            if (state.sortMethod === 'bayesian' && routes.length > 0) {
+                const totalPrice = routes.reduce((sum, r) => sum + r.avgPrice, 0);
+                globalStats.globalAvg = totalPrice / routes.length;
+            }
+            
+            const routesWithScore = routes.map(route => ({
+                ...route,
+                sortScore: calculateSortScore(route, state.sortMethod, globalStats)
+            }));
+            
+            // Znajdź min/max dla wskaźników (nie cen!)
+            const scores = routesWithScore.map(r => r.sortScore);
+            const minScore = Math.min(...scores);
+            const maxScore = Math.max(...scores);
+            
+            // Stwórz mapę: regionId -> sortScore
+            const scoreMap = {};
+            routesWithScore.forEach(route => {
+                scoreMap[route.id] = route.sortScore;
+            });
+
+            voronoiLayer.eachLayer(layer => {
+                const props = layer.feature.properties;
+                if (props.id === state.selectedStartRegionId) {
+                    layer.setStyle({ fillColor: '#facc15', weight: 2, color: '#fbbf24', fillOpacity: 0.8 });
+                } else {
+                    const score = scoreMap[props.id];
+                    if (score !== undefined) {
+                        layer.setStyle({ 
+                            fillColor: getMapColor(score, minScore, maxScore), 
+                            fillOpacity: 0.7, 
+                            weight: 1, 
+                            color: 'white' 
+                        });
+                    } else {
+                        layer.setStyle({ fillColor: '#E5E7EB', fillOpacity: 0.5, weight: 1, color: '#F9FAFB' });
+                    }
+                }
+            });
+        }
+
+        // --- DATA LOADING ---
+        async function loadPostalCodeMapping() {
+            const mappingFile = dataSources[state.currentSource].postalCodeMapping;
+            try {
+                const response = await fetch(`${mappingFile}?v=${new Date().getTime()}`);
+                if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+                postalCodeMapping = await response.json();
+                console.log(`✓ Załadowano mapowanie ${Object.keys(postalCodeMapping).length} kodów pocztowych`);
+            } catch (error) {
+                console.error(`Nie udało się załadować mapowania kodów pocztowych z ${mappingFile}`, error);
+                postalCodeMapping = {};
+            }
+        }
+
+        async function loadVoronoiLayer() {
+            if (voronoiLayer) map.removeLayer(voronoiLayer);
+            const voronoiFile = dataSources[state.currentSource].voronoi;
+            const response = await fetch(`${voronoiFile}?v=${new Date().getTime()}`);
+            const voronoiData = await response.json();
+
+            allRegionsData = voronoiData.features.map(feature => {
+                const centroid = turf.centroid(feature.geometry);
+                return {
+                    id: feature.properties.id,
+                    identifier: getRegionIdentifier(feature.properties),
+                    feature: feature,
+                    centroid: centroid
+                };
+            });
+
+            voronoiLayer = L.geoJson(voronoiData, {
+                style: { fillColor: '#3b82f6', weight: 1, opacity: 1, color: 'white', fillOpacity: 0.3 },
+                onEachFeature
+            }).addTo(map);
+            
+            // Załaduj mapowanie kodów pocztowych
+            await loadPostalCodeMapping();
+            
+            renderRegionsTab();
+        }
+
+        async function loadPriceData() {
+            const { currentSource, currentVehicle, currentPeriod } = state;
+            const priceFileName = `prices_${currentSource}_${currentVehicle}_${currentPeriod}.json`;
+            try {
+                const response = await fetch(`${priceFileName}?v=${new Date().getTime()}`);
+                if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+                pricesData = await response.json();
+            } catch (error) {
+                console.error(`Failed to load prices from ${priceFileName}.`, error);
+                pricesData = {};
+            }
+            // Odśwież aktualną zakładkę
+            if (state.activeTab === 'regions') {
+                renderRegionsTab();
+            } else if (state.activeTab === 'top') {
+                renderTopRoutesTab();
+            } else if (state.activeTab === 'calculator') {
+                renderCalculatorTab();
+            }
+            updateMapStyles();
+        }
+
+        // --- EVENT HANDLERS & CONTROLLERS ---
+        function handleRegionSearch(query) {
+            state.regionSearchQuery = query;
+            updateRegionList();
+        }
+
+        function selectStartRegion(regionId) {
+            state.selectedStartRegionId = regionId;
+            state.selectedDestRegionId = null;
+            state.regionSearchQuery = '';
+            if (state.activeTab !== 'regions') {
+                switchTab('regions');
+            }
+            renderRegionsTab();
+            updateMapStyles();
+            
+            const region = allRegionsData.find(r => r.id === regionId);
+        }
+
+        function unselectStartRegion() {
+            state.selectedStartRegionId = null;
+            state.selectedDestRegionId = null;
+            renderRegionsTab();
+            updateMapStyles();
+            map.setView([54, 15], 5);
+        }
+
+        function selectDestRegion(regionId) {
+            state.selectedDestRegionId = regionId;
+            renderRegionsTab();
+            // Optional: highlight destination region on map
+        }
+
+        function navigateToCalculator(fromId, toId) {
+            state.routeFromId = fromId;
+            state.routeToId = toId;
+            switchTab('calculator');
+        }
+        
+        function switchTab(tabId) {
+            state.activeTab = tabId;
+            document.querySelectorAll('[data-tab]').forEach(btn => {
+                const isSelected = btn.dataset.tab === tabId;
+                btn.classList.toggle('border-blue-600', isSelected);
+                btn.classList.toggle('text-blue-600', isSelected);
+                btn.classList.toggle('text-gray-600', !isSelected);
+                btn.classList.toggle('hover:text-gray-900', !isSelected);
+            });
+
+            Object.values(DOMElements).forEach(el => {
+                if (el.id && el.id.startsWith('tab-content-')) {
+                    el.classList.toggle('hidden', !el.id.includes(tabId));
+                }
+            });
+
+            if (tabId === 'regions') renderRegionsTab();
+            else if (tabId === 'calculator') renderCalculatorTab();
+            else if (tabId === 'top') renderTopRoutesTab();
+        }
+
+        function updateVehicleSelector() {
+            const vehicles = dataSources[state.currentSource].vehicles;
+            DOMElements.vehicleSelect.innerHTML = Object.keys(vehicles).map(key =>
+                `<option value="${key}">${vehicles[key].label}</option>`
+            ).join('');
+
+            if (!vehicles[state.currentVehicle]) {
+                state.currentVehicle = Object.keys(vehicles)[0];
+            }
+            DOMElements.vehicleSelect.value = state.currentVehicle;
+        }
+
+        async function switchDataSource(source) {
+            state.currentSource = source;
+            state.selectedStartRegionId = null;
+            state.selectedDestRegionId = null;
+            pricesData = {};
+
+            DOMElements.dataSourceSwitcher.querySelectorAll('button').forEach(btn => {
+                const isSelected = btn.dataset.source === source;
+                btn.classList.toggle('bg-white', isSelected);
+                btn.classList.toggle('text-blue-600', isSelected);
+                btn.classList.toggle('shadow-sm', isSelected);
+                btn.classList.toggle('text-gray-600', !isSelected);
+            });
+            DOMElements.dataSourceIndicator.querySelector('span').textContent = source === 'transeu' ? 'Trans.eu' : 'Timocom';
+
+            updateVehicleSelector();
+            await loadVoronoiLayer();
+            await loadPriceData();
+        }
+
+        async function switchTimePeriod(period) {
+            state.currentPeriod = period;
+            DOMElements.timePeriodSwitcher.querySelectorAll('button').forEach(btn => {
+                const isSelected = btn.dataset.period === period;
+                btn.classList.toggle('bg-blue-600', isSelected);
+                btn.classList.toggle('text-white', isSelected);
+                btn.classList.toggle('bg-gray-100', !isSelected);
+                btn.classList.toggle('text-gray-700', !isSelected);
+            });
+            await loadPriceData();
+        }
+
+        function setupControls() {
+            document.querySelectorAll('[data-tab]').forEach(btn => btn.addEventListener('click', () => switchTab(btn.dataset.tab)));
+            DOMElements.dataSourceSwitcher.querySelectorAll('button').forEach(btn => btn.addEventListener('click', () => switchDataSource(btn.dataset.source)));
+            DOMElements.timePeriodSwitcher.querySelectorAll('button').forEach(btn => btn.addEventListener('click', () => switchTimePeriod(btn.dataset.period)));
+            DOMElements.vehicleSelect.addEventListener('change', async (e) => {
+                state.currentVehicle = e.target.value;
+                await loadPriceData();
+            });
+            setupGlobalClickListener();
+        }
+
+        // --- INITIALIZATION ---
+        async function initializeApp() {
+            initializeMap();
+            lucide.createIcons();
+            setupControls();
+            updateVehicleSelector();
+            await loadVoronoiLayer();
+            await loadPriceData();
+        }
+
+        // Run the app
+        document.addEventListener('DOMContentLoaded', initializeApp);
+
+    </script>
+
+</body>
+</html>
